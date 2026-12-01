@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "index": "11-1-2",
+  "subtype": "匹配型",
+  "question": "Q15",
+  "image": "11-1-2-匹配型-Q15.png",
+  "enabled": true,
+  "audioLinked": true,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "87385dd9-da94-400c-899e-8e5df00fb039",
+    "ce25affa-20fe-4f3d-b214-141f4b57bca0",
+    "77f3bffa-0e7d-408b-95cd-f9b8c4b15174"
+  ],
+  "strokes": [
+    {
+      "id": "87385dd9-da94-400c-899e-8e5df00fb039",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.31544966809129765,
+        0.7800828605249194,
+        0.460659725379649,
+        0.7783889138332177
+      ],
+      "appearAt": 119.103
+    },
+    {
+      "id": "ce25affa-20fe-4f3d-b214-141f4b57bca0",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "square",
+      "bounds": [
+        0.4700031826861871,
+        0.6810482060492264,
+        0.5750734418424698,
+        0.7754194048736683
+      ],
+      "appearAt": 119.989
+    },
+    {
+      "id": "77f3bffa-0e7d-408b-95cd-f9b8c4b15174",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.6168727834864054,
+        0.5591146577411323,
+        0.6168727834864054,
+        0.7130597167231315
+      ],
+      "appearAt": 121.686
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "b426d13a-e3c6-459e-bb3d-0d646929d846",
+      "strokeIds": [
+        "87385dd9-da94-400c-899e-8e5df00fb039"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-定位词（已给地标）",
+      "text": "in the car park",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "660f0386-82dd-49c4-bd0a-50dee8378816",
+      "strokeIds": [
+        "ce25affa-20fe-4f3d-b214-141f4b57bca0",
+        "77f3bffa-0e7d-408b-95cd-f9b8c4b15174"
+      ],
+      "mode": "sequential",
+      "label": "特殊-形状",
+      "text": " in the corner beside the main path,",
+      "showOnTimeline": true
+    }
+  ]
+}
