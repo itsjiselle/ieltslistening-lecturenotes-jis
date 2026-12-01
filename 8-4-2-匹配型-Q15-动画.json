@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "index": "8-4-2",
+  "subtype": "匹配型",
+  "question": "Q15",
+  "image": "8-4-2-匹配型-Q15.jpg",
+  "enabled": true,
+  "audioLinked": true,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "c946415f-9a69-42f8-9d1e-a67d8b134365",
+    "515a5b35-fcfa-4752-aa8b-c3ff263a0daa",
+    "18c16ba7-aa8c-4652-8ef9-d3218157dbf1"
+  ],
+  "strokes": [
+    {
+      "id": "c946415f-9a69-42f8-9d1e-a67d8b134365",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.08812869639709395,
+        0.6043103800155109,
+        0.46118680087642705,
+        0.933548308094208
+      ],
+      "appearAt": 109.949
+    },
+    {
+      "id": "515a5b35-fcfa-4752-aa8b-c3ff263a0daa",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.645994299929161,
+        0.6044634474876526,
+        0.3864598606283257,
+        0.865688395444712
+      ],
+      "appearAt": 111.10900000000001
+    },
+    {
+      "id": "18c16ba7-aa8c-4652-8ef9-d3218157dbf1",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "square",
+      "bounds": [
+        0.3159667880265564,
+        0.6261275970447774,
+        0.44134644272011747,
+        0.7812971958039103
+      ],
+      "appearAt": 112.731
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "0f016f01-3a11-46fc-bc8e-11cfbfef01af",
+      "strokeIds": [
+        "c946415f-9a69-42f8-9d1e-a67d8b134365",
+        "515a5b35-fcfa-4752-aa8b-c3ff263a0daa",
+        "18c16ba7-aa8c-4652-8ef9-d3218157dbf1"
+      ],
+      "mode": "sequential",
+      "label": "特殊-形状",
+      "text": "on the corner of Carberry and Thomas Street ",
+      "showOnTimeline": true
+    }
+  ]
+}
