@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "index": "11-2-2",
+  "subtype": "匹配型",
+  "question": "Q17",
+  "image": "11-2-2-匹配型-Q17.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "934a50a6-360e-40f7-90e3-ca3667e25df9",
+    "429a2571-f560-4d99-8b8a-8fe5bc02701e",
+    "55733165-1935-4210-b981-a343315f8117"
+  ],
+  "strokes": [
+    {
+      "id": "934a50a6-360e-40f7-90e3-ca3667e25df9",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.43281168586161667,
+        0.7880423690762888,
+        0.5297446862029933,
+        0.7880423690762888
+      ],
+      "appearAt": 213.734
+    },
+    {
+      "id": "429a2571-f560-4d99-8b8a-8fe5bc02701e",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.8926280611603212,
+        0.7189783256459448,
+        0.9492336992651419,
+        0.7859096289644475
+      ],
+      "appearAt": 227.565
+    },
+    {
+      "id": "55733165-1935-4210-b981-a343315f8117",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.7624557557899276,
+        0.925660231029838,
+        0.9322726701043894,
+        0.925660231029838
+      ],
+      "appearAt": 229.912
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "af78f2a7-4f11-43eb-8944-1110b8c717b8",
+      "strokeIds": [
+        "934a50a6-360e-40f7-90e3-ca3667e25df9"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-定位词（已给地标）",
+      "text": "foyer",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "4b2ba439-4794-4315-bef1-323cf3970ad8",
+      "strokeIds": [
+        "429a2571-f560-4d99-8b8a-8fe5bc02701e",
+        "55733165-1935-4210-b981-a343315f8117"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 特殊-实物图形",
+      "text": "Although it's part of this building, it's next door with a separate entrance from the road.",
+      "showOnTimeline": true
+    }
+  ]
+}
