@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "index": "8-4-2",
+  "subtype": "匹配型",
+  "question": "Q14",
+  "image": "8-4-2-匹配型-Q14.jpg",
+  "enabled": true,
+  "audioLinked": true,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "44361471-0632-4b7c-935b-46a42d720fe0",
+    "e5a26339-423b-4043-bac2-c408ccd568f1"
+  ],
+  "strokes": [
+    {
+      "id": "44361471-0632-4b7c-935b-46a42d720fe0",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.6877069570517784,
+        0.20592677252132743,
+        0.7807367259188481,
+        0.3079717539491408
+      ],
+      "appearAt": 104.105
+    },
+    {
+      "id": "e5a26339-423b-4043-bac2-c408ccd568f1",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "ellipse",
+      "bounds": [
+        0.784542264542594,
+        0.43813012776031673,
+        0.990346122798636,
+        0.609902444997755
+      ],
+      "appearAt": 104.105
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": true,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "84c1a255-c167-4bbd-be60-554d1450d048",
+      "strokeIds": [
+        "44361471-0632-4b7c-935b-46a42d720fe0",
+        "e5a26339-423b-4043-bac2-c408ccd568f1"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": " to the right of the supermarket in Days Road",
+      "showOnTimeline": true
+    }
+  ]
+}
