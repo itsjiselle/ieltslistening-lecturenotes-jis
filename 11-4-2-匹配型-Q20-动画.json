@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "index": "11-4-2",
+  "subtype": "匹配型",
+  "question": "Q20",
+  "image": "11-4-2-匹配型-Q20.png",
+  "enabled": true,
+  "audioLinked": true,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "a580ebf2-cd7f-44cc-8eac-1bbff6e3997e",
+    "f5f80ac0-dd05-449e-9c39-33b7d6e8d8dd",
+    "6947e0ca-ae67-47bf-a961-e9077a4bdea9"
+  ],
+  "strokes": [
+    {
+      "id": "a580ebf2-cd7f-44cc-8eac-1bbff6e3997e",
+      "color": "#fa7027",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.014944745234740042,
+        0.3811278011347402,
+        0.20960345125961086,
+        0.6700273480550226
+      ],
+      "appearAt": 207.84
+    },
+    {
+      "id": "f5f80ac0-dd05-449e-9c39-33b7d6e8d8dd",
+      "color": "#fa7027",
+      "fillColor": "#c9adf0",
+      "opacity": 0.61,
+      "outlineEnabled": false,
+      "fillEnabled": true,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.19531385201117457,
+        0.1677007224784685,
+        0.23111819822492521,
+        0.3772398873423405
+      ],
+      "appearAt": 212.109
+    },
+    {
+      "id": "6947e0ca-ae67-47bf-a961-e9077a4bdea9",
+      "color": "#354bed",
+      "fillColor": "#354bed",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.15221019061039828,
+        0.4128433813625046,
+        0.19012830972335534,
+        0.4959692232336014
+      ],
+      "appearAt": 212.109
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": true,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": {
+    "x": 39.834402193618565,
+    "y": 18.760102370689655
+  },
+  "pointCues": [
+    {
+      "entryId": "7b51599e-5749-4577-9430-71ee157aa79b",
+      "strokeIds": [
+        "a580ebf2-cd7f-44cc-8eac-1bbff6e3997e"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "is on the left hand side of the sitting area.  ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "a8d391cf-6f48-41c6-90b3-3a107f3529a3",
+      "strokeIds": [
+        "f5f80ac0-dd05-449e-9c39-33b7d6e8d8dd",
+        "6947e0ca-ae67-47bf-a961-e9077a4bdea9"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": " It's through the last door before you come to the corridor.",
+      "showOnTimeline": true
+    }
+  ]
+}
