@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "index": "8-4-2",
+  "subtype": "匹配型",
+  "question": "Q20",
+  "image": "8-4-2-匹配型-Q20.jpg",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "d40a33de-b316-4719-a977-512faed0eb11",
+    "c6d34618-e578-4aee-93f8-7464c3735575",
+    "489db72b-cc3f-4526-b742-858aaf6dc4b0"
+  ],
+  "strokes": [
+    {
+      "id": "d40a33de-b316-4719-a977-512faed0eb11",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.19681718587832162,
+        0.5860239193436467,
+        0.673506202533731,
+        0.20026327605208377
+      ],
+      "appearAt": 183.011
+    },
+    {
+      "id": "c6d34618-e578-4aee-93f8-7464c3735575",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.0638457356550963,
+        0.47666231274745907,
+        0.1655903527124759,
+        0.6006673741785379
+      ],
+      "appearAt": 184.773
+    },
+    {
+      "id": "489db72b-cc3f-4526-b742-858aaf6dc4b0",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.02691883165021993,
+        0.5842993591575166,
+        0.39781881682344605,
+        0.8777909302420507
+      ],
+      "appearAt": 184.773
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": true,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": {
+    "x": 57.99945612762871,
+    "y": 18.034415409482758
+  },
+  "pointCues": [
+    {
+      "entryId": "74946f73-6d45-4af4-aa65-9e76d3933b30",
+      "strokeIds": [
+        "d40a33de-b316-4719-a977-512faed0eb11",
+        "c6d34618-e578-4aee-93f8-7464c3735575",
+        "489db72b-cc3f-4526-b742-858aaf6dc4b0"
+      ],
+      "mode": "sequential",
+      "label": "特殊-实物图形",
+      "text": " at the other end of Hill Street close to the intersection with Carberry Street.",
+      "showOnTimeline": true
+    }
+  ]
+}
