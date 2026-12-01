@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "index": "8-4-2",
+  "subtype": "匹配型",
+  "question": "Q18",
+  "image": "8-4-2-匹配型-Q18.jpg",
+  "enabled": true,
+  "audioLinked": true,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "f2844020-2bf7-4dab-904d-d163e3d907aa",
+    "05aad618-615c-43b8-b9f4-e1270a5f4f85",
+    "7ce4a28b-f511-4114-8e41-a8110aad6739"
+  ],
+  "strokes": [
+    {
+      "id": "f2844020-2bf7-4dab-904d-d163e3d907aa",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.1819245152468658,
+        0.6217192538470958,
+        0.6711339187163309,
+        0.19443650761255563
+      ],
+      "appearAt": 153.339
+    },
+    {
+      "id": "05aad618-615c-43b8-b9f4-e1270a5f4f85",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.7893362547569233,
+        0.7018143597697866,
+        0.34015090360949574,
+        0.27005183885056533
+      ],
+      "appearAt": 155.105
+    },
+    {
+      "id": "7ce4a28b-f511-4114-8e41-a8110aad6739",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "ellipse",
+      "bounds": [
+        0.3209255201726495,
+        0.2776541899669374,
+        0.45542083326469085,
+        0.4374260173884648
+      ],
+      "appearAt": 155.105
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "559466a2-0bba-4319-970d-cb61fddd3e71",
+      "strokeIds": [
+        "f2844020-2bf7-4dab-904d-d163e3d907aa",
+        "05aad618-615c-43b8-b9f4-e1270a5f4f85",
+        "7ce4a28b-f511-4114-8e41-a8110aad6739"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "half way down Hill Street where it crosses Days Road.",
+      "showOnTimeline": true
+    }
+  ]
+}
