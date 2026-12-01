@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "index": "9-2-2",
+  "subtype": "匹配型",
+  "question": "Q19",
+  "image": "9-2-2-匹配型-Q19.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "1b678ba0-caee-4dc3-bdde-8cf1168d1ecf"
+  ],
+  "strokes": [
+    {
+      "id": "1b678ba0-caee-4dc3-bdde-8cf1168d1ecf",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "square",
+      "bounds": [
+        0.15994825990477146,
+        0.32849299971427404,
+        0.3439935770916268,
+        0.6653487891346019
+      ],
+      "appearAt": 225.734
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "0a127cca-82f8-4145-8d0e-9c5a19ec43fa",
+      "strokeIds": [
+        "1b678ba0-caee-4dc3-bdde-8cf1168d1ecf"
+      ],
+      "mode": "sequential",
+      "label": "特殊-形状",
+      "text": "circular area on the map surrounded by paths.",
+      "showOnTimeline": true
+    }
+  ]
+}
