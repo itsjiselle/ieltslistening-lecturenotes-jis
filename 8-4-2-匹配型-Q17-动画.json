@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "index": "8-4-2",
+  "subtype": "匹配型",
+  "question": "Q17",
+  "image": "8-4-2-匹配型-Q17.jpg",
+  "enabled": true,
+  "audioLinked": true,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "19557156-c646-432e-9676-4255c4c6d3f9",
+    "d438dbc8-452f-4fe3-9eee-1fcd498b36dd",
+    "8df0eb0f-7703-4a28-82b9-7443ac772f52"
+  ],
+  "strokes": [
+    {
+      "id": "19557156-c646-432e-9676-4255c4c6d3f9",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.6865372893362548,
+        0.07334993265031226,
+        0.9000428329022586,
+        0.21630474713253603
+      ],
+      "appearAt": 142.063
+    },
+    {
+      "id": "d438dbc8-452f-4fe3-9eee-1fcd498b36dd",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.49101332762227967,
+        0.37376015347565206,
+        0.6305167954399433,
+        0.23954038940364913
+      ],
+      "appearAt": 143.279
+    },
+    {
+      "id": "8df0eb0f-7703-4a28-82b9-7443ac772f52",
+      "color": "#ed5e33",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "ellipse",
+      "bounds": [
+        0.6168926376830695,
+        0.06356381893138495,
+        0.7429202154824468,
+        0.21324339768970163
+      ],
+      "appearAt": 144.022
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "daf9b637-234e-4fab-adb5-b6aac9c735dd",
+      "strokeIds": [
+        "19557156-c646-432e-9676-4255c4c6d3f9",
+        "d438dbc8-452f-4fe3-9eee-1fcd498b36dd",
+        "8df0eb0f-7703-4a28-82b9-7443ac772f52"
+      ],
+      "mode": "sequential",
+      "label": "跟题干定位词",
+      "text": "increase signage = new sign\nA 'keep clear' sign will be erected  = new sign",
+      "showOnTimeline": true
+    }
+  ]
+}
