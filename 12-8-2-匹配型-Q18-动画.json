@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "index": "12-8-2",
+  "subtype": "匹配型",
+  "question": "Q18",
+  "image": "12-8-2-匹配型-Q18.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "9f190c5d-1a5a-4d41-9b6e-f8e5962d9e5a",
+    "e7faf621-f929-4129-94e8-6f31c04f09df",
+    "618be3cc-3750-412c-bacf-de015abf7bdd"
+  ],
+  "strokes": [
+    {
+      "id": "9f190c5d-1a5a-4d41-9b6e-f8e5962d9e5a",
+      "color": "#fa7027",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.2863015023534722,
+        0.8362076003102168,
+        0.2330582242568831,
+        0.9065370015102657
+      ],
+      "appearAt": 174.305
+    },
+    {
+      "id": "e7faf621-f929-4129-94e8-6f31c04f09df",
+      "color": "#fa7027",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.3379972918950287,
+        0.6870790644516103,
+        0.5822667483396737,
+        0.8479631821707009
+      ],
+      "appearAt": 174.305
+    },
+    {
+      "id": "618be3cc-3750-412c-bacf-de015abf7bdd",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.5452076213811335,
+        0.6947936650475529,
+        0.5925108001805404,
+        0.7617555818604841
+      ],
+      "appearAt": 179.905
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "adfebd4f-f270-4ac5-b22f-df11572d12bd",
+      "strokeIds": [
+        "9f190c5d-1a5a-4d41-9b6e-f8e5962d9e5a",
+        "e7faf621-f929-4129-94e8-6f31c04f09df"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位 · 图中已知信息-定位词（已给地标）",
+      "text": " is on a little road that leads off Station Square, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "098cfc87-de49-451b-a58c-d64d0089c976",
+      "strokeIds": [
+        "618be3cc-3750-412c-bacf-de015abf7bdd"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "The road ends at the gallery ",
+      "showOnTimeline": true
+    }
+  ]
+}
