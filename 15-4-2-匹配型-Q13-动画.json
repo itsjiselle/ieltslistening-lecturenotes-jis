@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "index": "15-4-2",
+  "subtype": "匹配型",
+  "question": "Q13",
+  "image": "15-4-2-匹配型-Q13.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "00238e29-a26e-415f-9580-5b86a417e70f",
+    "75c88313-a37a-4871-ba93-a9c9b8df4cf5",
+    "fe849533-0661-45b0-b019-496b6d50be0c",
+    "d4c1e463-920e-4e68-838c-8885dd14ea6c"
+  ],
+  "strokes": [
+    {
+      "id": "00238e29-a26e-415f-9580-5b86a417e70f",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.5005565111808156,
+        0.9514367933385036,
+        0.5463566586201414,
+        1
+      ],
+      "appearAt": 72.773
+    },
+    {
+      "id": "75c88313-a37a-4871-ba93-a9c9b8df4cf5",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.06848701232997499,
+        0.8801991918037471,
+        0.4315924892672844,
+        0.87595412057635
+      ],
+      "appearAt": 75.052
+    },
+    {
+      "id": "fe849533-0661-45b0-b019-496b6d50be0c",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.4831817984706784,
+        0.7634903465447569,
+        0.20739075757794773,
+        0.4771929466508837
+      ],
+      "control": [
+        0.024992411211170698,
+        0.755694109963672
+      ],
+      "appearAt": 79.345
+    },
+    {
+      "id": "d4c1e463-920e-4e68-838c-8885dd14ea6c",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.2477486593139735,
+        0.7587044369157925,
+        0.29760338821352683,
+        0.8285746356994163
+      ],
+      "appearAt": 79.907
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "264201b9-3cb4-4248-9be5-cd1678f8b445",
+      "strokeIds": [
+        "00238e29-a26e-415f-9580-5b86a417e70f"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "but we've now used the space near the south gate, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "7e0d8bae-badf-4e63-a706-2ce638669349",
+      "strokeIds": [
+        "75c88313-a37a-4871-ba93-a9c9b8df4cf5"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "between the park boundary ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "0b6b1835-8810-43aa-b0b4-57aa59d25fe3",
+      "strokeIds": [
+        "fe849533-0661-45b0-b019-496b6d50be0c",
+        "d4c1e463-920e-4e68-838c-8885dd14ea6c"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "and the path that goes past the lake towards the old museum. ",
+      "showOnTimeline": true
+    }
+  ]
+}
