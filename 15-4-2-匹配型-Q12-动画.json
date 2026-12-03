@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "index": "15-4-2",
+  "subtype": "匹配型",
+  "question": "Q12",
+  "image": "15-4-2-匹配型-Q12.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "6eaff83d-9614-40ae-8fa4-ff33d8ecd449",
+    "0a2b0354-38cf-406e-b063-8b0ad16d4ffb",
+    "5392e8a2-dccd-42e1-a4a4-95c820fa09a0"
+  ],
+  "strokes": [
+    {
+      "id": "6eaff83d-9614-40ae-8fa4-ff33d8ecd449",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.49253407727555254,
+        0.2364484264663864,
+        0.584423468871511,
+        0.320421241683334
+      ],
+      "appearAt": 55.573
+    },
+    {
+      "id": "0a2b0354-38cf-406e-b063-8b0ad16d4ffb",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "square",
+      "bounds": [
+        0.6939766698949134,
+        0.1418425241846606,
+        0.8422182391118949,
+        0.35085152516943874
+      ],
+      "appearAt": 57.498
+    },
+    {
+      "id": "5392e8a2-dccd-42e1-a4a4-95c820fa09a0",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.7228140674462642,
+        0.26130658394220174,
+        0.7768462439109004,
+        0.341422098861178
+      ],
+      "appearAt": 57.498
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": []
+}
