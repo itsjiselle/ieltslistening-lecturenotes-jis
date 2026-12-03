@@ -1,0 +1,13 @@
+地图题 · 备课记录与灵感
+
+16-1-2: 先确定大致范围，再跟上具体路线（Q16）16-1-2 · Q16 · warehouse
+直接指哪打哪， 要求你反应迅速（red hill 改造）
+常规指路
+
+
+
+
+13-1-2可作为例题，主要讲“提到方位/路线”就要跟上，因为题干词的路线可能是以刚才提过的路线为基础的。13-1-2 · Q14 · New traffic lights
+
+--- JISELLE MAP JOURNAL HTML V1 ---
+{"html":"16-1-2: 先确定大致范围，再跟上具体路线（Q16）<a data-map-id=\"map-f3f8be42-b16b-47c0-a983-9ba7c34b795d\" data-q=\"16\" href=\"#map-f3f8be42-b16b-47c0-a983-9ba7c34b795d/Q16\">16-1-2 · Q16 · warehouse</a><div>直接指哪打哪， 要求你反应迅速（red hill 改造）</div><div>常规指路</div><div><br></div><div><br></div><div>13-1-2可作为例题，主要讲“提到方位/路线”就要跟上，因为题干词的路线可能是以刚才提过的路线为基础的。<a data-map-id=\"map-8ff94453-c439-463e-892f-761a0eb6dbb8\" data-q=\"14\" href=\"#map-8ff94453-c439-463e-892f-761a0eb6dbb8/Q14\">13-1-2 · Q14 · New traffic lights</a></div>"}
