@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "index": "15-4-2",
+  "subtype": "匹配型",
+  "question": "Q16",
+  "image": "15-4-2-匹配型-Q16.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "b4420ff6-f076-41da-b89b-17c59bf0888d",
+    "0674bc5f-ad1c-4712-8000-913987dc42ca",
+    "f0a97bcc-8a55-4989-b246-7a909365ae09",
+    "65a3dcd2-899b-46bc-bf4d-dbb05bff15e9",
+    "9157bdd1-2968-4f94-a875-17437538007f",
+    "49674f65-6985-4dff-931f-12cea1e530b2"
+  ],
+  "strokes": [
+    {
+      "id": "b4420ff6-f076-41da-b89b-17c59bf0888d",
+      "color": "#fa7027",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 2,
+      "kind": "rect",
+      "bounds": [
+        0.5395195212558361,
+        0.2763582187028042,
+        0.758821063586823,
+        0.5077554185885138
+      ],
+      "appearAt": 134.553
+    },
+    {
+      "id": "0674bc5f-ad1c-4712-8000-913987dc42ca",
+      "color": "#fa7027",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.38295919399835215,
+        0.6225458181966611,
+        0.4302987814573366,
+        0.7006102289889383
+      ],
+      "appearAt": 137.669
+    },
+    {
+      "id": "f0a97bcc-8a55-4989-b246-7a909365ae09",
+      "color": "#fa7027",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.4199346641418887,
+        0.5661047389689375,
+        0.4987424292797155,
+        0.5661047389689375
+      ],
+      "control": [
+        0.4593385467108021,
+        0.5661047389689375
+      ],
+      "appearAt": 137.669
+    },
+    {
+      "id": "65a3dcd2-899b-46bc-bf4d-dbb05bff15e9",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.49843887772654344,
+        0.2395505939017919,
+        0.5578699353868837,
+        0.30443079309359566
+      ],
+      "appearAt": 140.447
+    },
+    {
+      "id": "9157bdd1-2968-4f94-a875-17437538007f",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.609386970410951,
+        0.24979591003714438,
+        0.6089605527529235,
+        0.3709335074901016
+      ],
+      "control": [
+        0.6091737615819373,
+        0.310364708763623
+      ],
+      "appearAt": 140.447
+    },
+    {
+      "id": "49674f65-6985-4dff-931f-12cea1e530b2",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.6526502941559098,
+        0.39100575533695253,
+        0.7033723132073836,
+        0.46485570839626106
+      ],
+      "appearAt": 140.447
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "0449cd96-3f0b-477d-ba96-e186d4e8223b",
+      "strokeIds": [
+        "b4420ff6-f076-41da-b89b-17c59bf0888d"
+      ],
+      "mode": "sequential",
+      "label": "特殊-形状",
+      "text": "It's on a bend in the path",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "c9378bb6-eae2-44dd-92f6-7c31458be234",
+      "strokeIds": [
+        "0674bc5f-ad1c-4712-8000-913987dc42ca",
+        "f0a97bcc-8a55-4989-b246-7a909365ae09"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": " that goes round the east side of the lake, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "fbcff98e-996b-4669-8f7a-d160bdb452b4",
+      "strokeIds": [
+        "49674f65-6985-4dff-931f-12cea1e530b2",
+        "9157bdd1-2968-4f94-a875-17437538007f",
+        "65a3dcd2-899b-46bc-bf4d-dbb05bff15e9"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "just south of the adventure playground.",
+      "showOnTimeline": true
+    }
+  ]
+}
