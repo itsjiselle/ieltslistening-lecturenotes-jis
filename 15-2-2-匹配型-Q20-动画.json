@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "index": "15-2-2",
+  "subtype": "匹配型",
+  "question": "Q20",
+  "image": "15-2-2-匹配型-Q20.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "76e2bdc8-903b-452c-a80c-2bf45b9d6155",
+    "5eda9bcc-c9ce-42be-a81b-47b9c1e090b7",
+    "47374f85-97be-4837-aa4a-c9b65965a83e"
+  ],
+  "strokes": [
+    {
+      "id": "76e2bdc8-903b-452c-a80c-2bf45b9d6155",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "triangle",
+      "bounds": [
+        0.4395401477245652,
+        0.6326278623617291,
+        0.509222857596696,
+        0.7047940732274787
+      ],
+      "appearAt": 280.816
+    },
+    {
+      "id": "5eda9bcc-c9ce-42be-a81b-47b9c1e090b7",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "star",
+      "bounds": [
+        0.3342566118656183,
+        0.6214845503898119,
+        0.40610356603923436,
+        0.7005898199926528
+      ],
+      "appearAt": 283.143
+    },
+    {
+      "id": "47374f85-97be-4837-aa4a-c9b65965a83e",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "triangle",
+      "bounds": [
+        0.022466444285600826,
+        0.6015653700151027,
+        0.10909578270192995,
+        0.6781399240785339
+      ],
+      "appearAt": 283.143
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "7acc5126-9861-4c3e-9df8-1de03c4474bc",
+      "strokeIds": [
+        "76e2bdc8-903b-452c-a80c-2bf45b9d6155"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 图中已知信息-定位词（已给地标）",
+      "text": "This is right next to the lily pond ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "a7f73ec2-6885-4113-a9a8-f089cb4ceebf",
+      "strokeIds": [
+        "5eda9bcc-c9ce-42be-a81b-47b9c1e090b7",
+        "47374f85-97be-4837-aa4a-c9b65965a83e"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 图中已知信息-定位词（已给地标）",
+      "text": "on the same side as the west gate.",
+      "showOnTimeline": true
+    }
+  ]
+}
