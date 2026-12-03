@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "index": "15-2-2",
+  "subtype": "匹配型",
+  "question": "Q19",
+  "image": "15-2-2-匹配型-Q19.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "32f60d7b-44d8-479c-9ddc-2a0793c8336a",
+    "36dd591f-c13e-4e19-a8ee-03b52b6a2ab5"
+  ],
+  "strokes": [
+    {
+      "id": "32f60d7b-44d8-479c-9ddc-2a0793c8336a",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "rect",
+      "bounds": [
+        0.00847827813517592,
+        0.6469039552634801,
+        0.35724922563736,
+        0.98404016490469
+      ],
+      "appearAt": 269.817
+    },
+    {
+      "id": "36dd591f-c13e-4e19-a8ee-03b52b6a2ab5",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "rect",
+      "bounds": [
+        0.09173218965928044,
+        0.7268664027103147,
+        0.2735882773409578,
+        0.8937813788317891
+      ],
+      "appearAt": 272.862
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "12f9092a-287a-4ae9-bf83-d8110e49744d",
+      "strokeIds": [
+        "32f60d7b-44d8-479c-9ddc-2a0793c8336a"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位 · 特殊-形状",
+      "text": "They're still in the south-west corner of the park,（大致范围）\n",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "35588190-5c1d-4406-9a41-450fbb03a0d1",
+      "strokeIds": [
+        "36dd591f-c13e-4e19-a8ee-03b52b6a2ab5"
+      ],
+      "mode": "sequential",
+      "label": "特殊-形状",
+      "text": "where there's a right-angle bend in the path.",
+      "showOnTimeline": true
+    }
+  ]
+}
