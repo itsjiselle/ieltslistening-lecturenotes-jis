@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "index": "16-4-2",
+  "subtype": "匹配型",
+  "question": "Q20",
+  "image": "16-4-2-匹配型-Q20.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "ee452d4e-2561-41b1-96b1-646666f022df",
+    "8e52a13f-0b8e-473a-bdf2-ac730d90dd92",
+    "50a65498-6711-4e6a-b9fb-d9c87e2713fa"
+  ],
+  "strokes": [
+    {
+      "id": "ee452d4e-2561-41b1-96b1-646666f022df",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.3764527216049876,
+        0.9527021511082086,
+        0.377475821277276,
+        0.8078492999714274
+      ],
+      "control": [
+        0.3769642714411318,
+        0.8802757255398179
+      ],
+      "appearAt": 251.55
+    },
+    {
+      "id": "8e52a13f-0b8e-473a-bdf2-ac730d90dd92",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.3942610502757573,
+        0.8177476631699253,
+        0.43699144752617697,
+        0.8151353116453732
+      ],
+      "control": [
+        0.4156262489009671,
+        0.8164414874076493
+      ],
+      "appearAt": 251.55
+    },
+    {
+      "id": "50a65498-6711-4e6a-b9fb-d9c87e2713fa",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.5123091679322197,
+        0.9312216825176538,
+        0.5573415394452882,
+        0.9924690803706274
+      ],
+      "appearAt": 252.481
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "237b3450-75b2-40da-b816-073b8cc38377",
+      "strokeIds": [
+        "ee452d4e-2561-41b1-96b1-646666f022df",
+        "8e52a13f-0b8e-473a-bdf2-ac730d90dd92",
+        "50a65498-6711-4e6a-b9fb-d9c87e2713fa"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "as they go from the road into the recreation ground.",
+      "showOnTimeline": true
+    }
+  ]
+}
