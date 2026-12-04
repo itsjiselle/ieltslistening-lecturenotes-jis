@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "index": "19-1-2",
+  "subtype": "匹配型",
+  "question": "Q20",
+  "image": "19-1-2-匹配型-Q20.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "ad810abe-d523-4a4a-9a26-604fb0d535ae",
+    "60d672f2-140e-44c7-8644-aa17fd6f5a97",
+    "0d405be3-12dd-4285-9460-5d9ab226a180",
+    "817669aa-a0a8-4990-bec6-ad6ba2b2f0e0",
+    "cdcd9e22-6f44-47d0-ade7-4b564578df06",
+    "57928a2b-4928-419a-9db5-8079cbc62e12",
+    "c21d8df8-df2c-45e0-8df1-9730ae22aeba",
+    "3d503a7c-e3f1-4159-a189-d2513b1816f7"
+  ],
+  "strokes": [
+    {
+      "id": "ad810abe-d523-4a4a-9a26-604fb0d535ae",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "arrow",
+      "bounds": [
+        0.4308169356424142,
+        0.900363280133883,
+        0.42973567100959736,
+        0.8336156577819502
+      ],
+      "control": [
+        0.43027630332600575,
+        0.8669894689579166
+      ],
+      "appearAt": 273.254
+    },
+    {
+      "id": "60d672f2-140e-44c7-8644-aa17fd6f5a97",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "arrow",
+      "bounds": [
+        0.4090576019158937,
+        0.8334727948079513,
+        0.2609600915053706,
+        0.8300849014245479
+      ],
+      "control": [
+        0.33500884671063214,
+        0.8317788481162497
+      ],
+      "appearAt": 277.156
+    },
+    {
+      "id": "0d405be3-12dd-4285-9460-5d9ab226a180",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "arrow",
+      "bounds": [
+        0.24925383804264292,
+        0.8022266214947549,
+        0.24925383804264292,
+        0.6191987428058288
+      ],
+      "control": [
+        0.24925383804264292,
+        0.7107126821502918
+      ],
+      "appearAt": 277.156
+    },
+    {
+      "id": "c21d8df8-df2c-45e0-8df1-9730ae22aeba",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "rect",
+      "bounds": [
+        0.11128983253802298,
+        0.10608596269235479,
+        0.4566957982592533,
+        0.2536838238295441
+      ],
+      "appearAt": 286.207
+    },
+    {
+      "id": "3d503a7c-e3f1-4159-a189-d2513b1816f7",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "star",
+      "bounds": [
+        0.5465658677818884,
+        0.11409649373443814,
+        0.6195110181759691,
+        0.19796726396995795
+      ],
+      "appearAt": 288.67
+    },
+    {
+      "id": "817669aa-a0a8-4990-bec6-ad6ba2b2f0e0",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 0.42,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 10,
+      "kind": "line",
+      "bounds": [
+        0.29210320771451037,
+        0.7363111440773092,
+        0.2926483080665916,
+        0.36316636967325194
+      ],
+      "appearAt": 278.323
+    },
+    {
+      "id": "cdcd9e22-6f44-47d0-ade7-4b564578df06",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 5,
+      "kind": "rect",
+      "bounds": [
+        0.24276248034064304,
+        0.2650636728795053,
+        0.3441556138634211,
+        0.3723630939017919
+      ],
+      "appearAt": 280.607
+    },
+    {
+      "id": "57928a2b-4928-419a-9db5-8079cbc62e12",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "arrow",
+      "bounds": [
+        0.2993135700945436,
+        0.3360216073870362,
+        0.522461234205494,
+        0.18273115101636803
+      ],
+      "control": [
+        0.4957037044483763,
+        0.2886195610024899
+      ],
+      "appearAt": 282.472
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "bdc97fac-4958-4efa-8cb1-d14b1f7dcfdb",
+      "strokeIds": [
+        "ad810abe-d523-4a4a-9a26-604fb0d535ae",
+        "60d672f2-140e-44c7-8644-aa17fd6f5a97",
+        "0d405be3-12dd-4285-9460-5d9ab226a180"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "Take the path from the car park and go past the western sides of the stables and the house.\n",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "7f727d60-8c35-4d4b-8a7c-5bea50af99ff",
+      "strokeIds": [
+        "817669aa-a0a8-4990-bec6-ad6ba2b2f0e0",
+        "cdcd9e22-6f44-47d0-ade7-4b564578df06"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "Then when the path forks, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "41de3387-7175-4107-9ff4-05da087921e1",
+      "strokeIds": [
+        "57928a2b-4928-419a-9db5-8079cbc62e12",
+        "cdcd9e22-6f44-47d0-ade7-4b564578df06"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "take the right-hand path. ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "e8b6698f-767e-4586-9b0b-fb3a11b9243f",
+      "strokeIds": [
+        "3d072947-fd05-4a6f-bb59-4c8f2e8b9d7b",
+        "c21d8df8-df2c-45e0-8df1-9730ae22aeba"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位 · 特殊-实物图形",
+      "text": "Go up there with the woods on your left ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "aff99174-0082-46b0-948a-5994e3467939",
+      "strokeIds": [
+        "3d503a7c-e3f1-4159-a189-d2513b1816f7"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "and the temple is right at the end.",
+      "showOnTimeline": true
+    }
+  ]
+}
