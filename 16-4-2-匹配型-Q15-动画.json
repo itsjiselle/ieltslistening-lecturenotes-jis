@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "index": "16-4-2",
+  "subtype": "匹配型",
+  "question": "Q15",
+  "image": "16-4-2-匹配型-Q15.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "da3e3199-1e22-498a-8876-48149ef550a3",
+    "0cbfb528-66e4-44b9-bb99-4c7d92d33557",
+    "b82bd5c2-82e8-4037-b08e-9d6d9595afde",
+    "d1536854-8b89-497a-bb90-9f2b69cc57ad",
+    "bf813abb-19cf-4b3e-bb10-b6783b23a737"
+  ],
+  "strokes": [
+    {
+      "id": "da3e3199-1e22-498a-8876-48149ef550a3",
+      "color": "#ca0c0c",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.46443130045559905,
+        0.6676394954896118,
+        0.5263608024938055,
+        0.7409077921547819
+      ],
+      "appearAt": 167.703
+    },
+    {
+      "id": "0cbfb528-66e4-44b9-bb99-4c7d92d33557",
+      "color": "#ca0c0c",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.44257853089281435,
+        0.6010653496061064,
+        0.5445527935416833,
+        0.7878586881097188
+      ],
+      "appearAt": 171.7
+    },
+    {
+      "id": "b82bd5c2-82e8-4037-b08e-9d6d9595afde",
+      "color": "#fa7027",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.3262409080009592,
+        0.7184578962406629,
+        0.3819838542082967,
+        0.7760418792603779
+      ],
+      "appearAt": 174.613
+    },
+    {
+      "id": "d1536854-8b89-497a-bb90-9f2b69cc57ad",
+      "color": "#fa7027",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.4872192470625849,
+        0.6103514429160374,
+        0.2507313564063624,
+        0.624086697416221
+      ],
+      "control": [
+        0.34572775957157703,
+        0.3520960039185273
+      ],
+      "appearAt": 174.613
+    },
+    {
+      "id": "bf813abb-19cf-4b3e-bb10-b6783b23a737",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.21938294301015107,
+        0.7078248091758848,
+        0.27618895372072577,
+        0.7828176660271848
+      ],
+      "appearAt": 176.307
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "a97b708f-419f-4379-a2e2-e16222e6f4a9",
+      "strokeIds": [
+        "da3e3199-1e22-498a-8876-48149ef550a3",
+        "0cbfb528-66e4-44b9-bb99-4c7d92d33557"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "（干扰项❌）between the Community Hall and that line of trees to the east, but this is quite dangerous for pedestrians ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "b4700a9e-8997-4a11-9372-87b7dfd332e4",
+      "strokeIds": [
+        "b82bd5c2-82e8-4037-b08e-9d6d9595afde",
+        "d1536854-8b89-497a-bb90-9f2b69cc57ad"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "on the opposite side of the Community Hall, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "ed8d1212-792b-4a69-85ac-2cd109047c82",
+      "strokeIds": [
+        "bf813abb-19cf-4b3e-bb10-b6783b23a737"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "right next to it.",
+      "showOnTimeline": true
+    }
+  ]
+}
