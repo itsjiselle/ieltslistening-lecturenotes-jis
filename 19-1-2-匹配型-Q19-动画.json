@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "index": "19-1-2",
+  "subtype": "匹配型",
+  "question": "Q19",
+  "image": "19-1-2-匹配型-Q19.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "ac109aa1-f10d-4883-8726-806b59db2b4c",
+    "8da99736-2826-4b95-bc6c-330c39332ca3",
+    "d2f4f522-fb03-42a6-9f3e-321b595321ec",
+    "dbb580f6-5be9-433f-82fc-ba40d768d96c"
+  ],
+  "strokes": [
+    {
+      "id": "ac109aa1-f10d-4883-8726-806b59db2b4c",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "star",
+      "bounds": [
+        0.6544778653512769,
+        0.1917629290991469,
+        0.713804443014673,
+        0.2664496510061635
+      ],
+      "appearAt": 251.873
+    },
+    {
+      "id": "8da99736-2826-4b95-bc6c-330c39332ca3",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "arrow",
+      "bounds": [
+        0.9028559684020517,
+        0.1830278786889261,
+        0.9527192465104641,
+        0.11418833421772318
+      ],
+      "control": [
+        0.9277876074562579,
+        0.14860810645332462
+      ],
+      "appearAt": 255.491
+    },
+    {
+      "id": "d2f4f522-fb03-42a6-9f3e-321b595321ec",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "arrow",
+      "bounds": [
+        0.4383232355727128,
+        0.451651087799502,
+        0.5577180848211892,
+        0.31486999469366095
+      ],
+      "control": [
+        0.498020660196951,
+        0.3832605412465815
+      ],
+      "appearAt": 256.166
+    },
+    {
+      "id": "dbb580f6-5be9-433f-82fc-ba40d768d96c",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "triangle",
+      "bounds": [
+        0.7948278019051704,
+        0.3283399322421323,
+        0.8400621950565653,
+        0.3796379444058941
+      ],
+      "appearAt": 258.498
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "6b97bddd-2e2c-45e3-a983-b6be2af331f2",
+      "strokeIds": [
+        "ac109aa1-f10d-4883-8726-806b59db2b4c"
+      ],
+      "mode": "sequential",
+      "label": "特殊-形状",
+      "text": "are rectangular and surrounded by a wall.",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "b34584de-b9ed-4f99-875c-55d6ad98b4e0",
+      "strokeIds": [
+        "8da99736-2826-4b95-bc6c-330c39332ca3",
+        "d2f4f522-fb03-42a6-9f3e-321b595321ec"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "They're to the north-east of the house, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "14995826-73f7-47ac-b48b-4931757d1fcc",
+      "strokeIds": [
+        "dbb580f6-5be9-433f-82fc-ba40d768d96c"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 图中已知信息-定位词（已给地标）",
+      "text": "quite near the smaller lake.",
+      "showOnTimeline": true
+    }
+  ]
+}
