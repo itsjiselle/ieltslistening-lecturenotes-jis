@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "index": "18-2-2",
+  "subtype": "匹配型",
+  "question": "Q19",
+  "image": "18-2-2-匹配型-Q19.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "27d0489f-daa7-4e25-a371-d41b35755cd4",
+    "ce928041-b862-4e08-9d8c-2da735d9e196",
+    "774d1e73-216c-4797-8dd2-bd6fa0805f1c",
+    "66c31f2b-2a18-45e1-a3ee-e322a2905ad5",
+    "387d1e16-f547-43c2-97fc-842bd9a9fd9a",
+    "b58e4386-0109-4de9-9cc8-75d44c09e425"
+  ],
+  "strokes": [
+    {
+      "id": "27d0489f-daa7-4e25-a371-d41b35755cd4",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.04834827649302574,
+        0.4690191436385159,
+        0.09336073303587766,
+        0.5315625127556227
+      ],
+      "appearAt": 272.576
+    },
+    {
+      "id": "ce928041-b862-4e08-9d8c-2da735d9e196",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.6983264599490479,
+        0.963039307726846,
+        0.743008149534815,
+        1
+      ],
+      "appearAt": 272.576
+    },
+    {
+      "id": "774d1e73-216c-4797-8dd2-bd6fa0805f1c",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.1274086168311118,
+        0.41166986407608475,
+        0.7297985840359199,
+        0.9632433976897016
+      ],
+      "appearAt": 273.576
+    },
+    {
+      "id": "66c31f2b-2a18-45e1-a3ee-e322a2905ad5",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.1658620349909215,
+        0.5198681578839953,
+        0.23214914070967108,
+        0.6964876117392547
+      ],
+      "appearAt": 277.324
+    },
+    {
+      "id": "387d1e16-f547-43c2-97fc-842bd9a9fd9a",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.19817867045758442,
+        0.6774664272011103,
+        0.19817867045758442,
+        0.7594595697783583
+      ],
+      "control": [
+        0.19817867045758442,
+        0.7184629984897343
+      ],
+      "appearAt": 281.82
+    },
+    {
+      "id": "b58e4386-0109-4de9-9cc8-75d44c09e425",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.24416935268202739,
+        0.7195395730437977,
+        0.2932847270116965,
+        0.7921343728315441
+      ],
+      "appearAt": 282.421
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "175834b0-0c15-4547-9850-4d96d82daf0c",
+      "strokeIds": [
+        "27d0489f-daa7-4e25-a371-d41b35755cd4",
+        "ce928041-b862-4e08-9d8c-2da735d9e196",
+        "774d1e73-216c-4797-8dd2-bd6fa0805f1c"
+      ],
+      "mode": "sequential",
+      "label": "(听中)大致范围 · 图中已知信息-定位词（已给地标）",
+      "text": "between the two entrances to the development.",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "3452f54e-f111-4f3c-ba9b-6ab9b1671866",
+      "strokeIds": [
+        "66c31f2b-2a18-45e1-a3ee-e322a2905ad5"
+      ],
+      "mode": "sequential",
+      "label": "特殊-实物图形",
+      "text": "We're planning to leave the three large trees near London Road, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "ced28629-bd8a-4ed8-b2e9-2e5b98db5493",
+      "strokeIds": [
+        "387d1e16-f547-43c2-97fc-842bd9a9fd9a",
+        "b58e4386-0109-4de9-9cc8-75d44c09e425"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "and it'll be just to the south of these.",
+      "showOnTimeline": true
+    }
+  ]
+}
