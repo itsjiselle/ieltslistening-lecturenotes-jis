@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "index": "18-2-2",
+  "subtype": "匹配型",
+  "question": "Q17",
+  "image": "18-2-2-匹配型-Q17.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "e36b110e-3b0b-4a1f-8bfb-5cb4d4b9897a",
+    "57e04485-3b5b-426b-b932-6e21d79e4a55",
+    "38debc2f-eb8c-42f1-ac7b-7905b19b57db"
+  ],
+  "strokes": [
+    {
+      "id": "e36b110e-3b0b-4a1f-8bfb-5cb4d4b9897a",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.4316368038059313,
+        0.2553165435323891,
+        0.5844300251945895,
+        0.3573513204620597
+      ],
+      "appearAt": 238.339
+    },
+    {
+      "id": "57e04485-3b5b-426b-b932-6e21d79e4a55",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.5014567821301392,
+        0.34916731295154907,
+        0.5008867369487804,
+        0.416884362627046
+      ],
+      "control": [
+        0.5011717595394598,
+        0.38302583778929755
+      ],
+      "appearAt": 241.873
+    },
+    {
+      "id": "38debc2f-eb8c-42f1-ac7b-7905b19b57db",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.521302799555224,
+        0.4034858565655741,
+        0.564527707010852,
+        0.4034858565655741
+      ],
+      "control": [
+        0.5429152532830379,
+        0.4034858565655741
+      ],
+      "appearAt": 244.729
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "20e9c4db-c961-4870-93c5-be6a433b2e9d",
+      "strokeIds": [
+        "a243e35f-5903-4f71-b865-bb5d88d780e3",
+        "e36b110e-3b0b-4a1f-8bfb-5cb4d4b9897a"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-定位词（已给地标）",
+      "text": "Can you see the lake towards the top of the map?\n",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "763d4245-b142-4368-8acd-03df8bd3d62e",
+      "strokeIds": [
+        "57e04485-3b5b-426b-b932-6e21d79e4a55"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "The clinic will be just below this, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "ef68daa7-cb42-4ba5-8426-385c61e9e460",
+      "strokeIds": [
+        "38debc2f-eb8c-42f1-ac7b-7905b19b57db"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位 · 特殊-图例",
+      "text": "to the right of a street of houses.",
+      "showOnTimeline": true
+    }
+  ]
+}
