@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "index": "19-1-2",
+  "subtype": "匹配型",
+  "question": "Q16",
+  "image": "19-1-2-匹配型-Q16.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "7a41b4b2-b477-4a86-a0b1-c5a4057949ee",
+    "435a3d8b-603e-4450-8249-620d0e749729",
+    "5a1fe136-c438-474c-a367-2e5dc3a47bde"
+  ],
+  "strokes": [
+    {
+      "id": "7a41b4b2-b477-4a86-a0b1-c5a4057949ee",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "rect",
+      "bounds": [
+        0.3013064536307258,
+        0.6166782317645618,
+        0.5146194127213912,
+        0.817808890158782
+      ],
+      "appearAt": 196.496
+    },
+    {
+      "id": "435a3d8b-603e-4450-8249-620d0e749729",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "triangle",
+      "bounds": [
+        0.36594999374475007,
+        0.9140168986489244,
+        0.41441030865190426,
+        0.9624168333401363
+      ],
+      "appearAt": 188.217
+    },
+    {
+      "id": "5a1fe136-c438-474c-a367-2e5dc3a47bde",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "arrow",
+      "bounds": [
+        0.43644666059013815,
+        0.8633821788644435,
+        0.3404821904098082,
+        0.6725580635944324
+      ],
+      "control": [
+        0.3884644254999732,
+        0.7679701212294379
+      ],
+      "appearAt": 205.893
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "6a0e0cf1-529b-440c-8611-851b6d9661da",
+      "strokeIds": [
+        "435a3d8b-603e-4450-8249-620d0e749729"
+      ],
+      "mode": "sequential",
+      "label": "(听中)口述起点",
+      "text": "⚠️ 默认起点：You can see the car park at the bottom of the map. ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "a91ea563-c930-4509-a854-a5ac58ea9b63",
+      "strokeIds": [
+        "7a41b4b2-b477-4a86-a0b1-c5a4057949ee"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-定位词（已给地标）",
+      "text": " it's in the old stables, which is the first building you come to.\n",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "a0691fa4-bde4-4be2-bac9-059b58a9564d",
+      "strokeIds": [
+        "5a1fe136-c438-474c-a367-2e5dc3a47bde"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位",
+      "text": "They're built round a courtyard, and the shop's in the far corner on the left.",
+      "showOnTimeline": true
+    }
+  ]
+}
