@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "index": "20-3-2",
+  "subtype": "匹配型",
+  "question": "Q18",
+  "image": "20-3-2-匹配型-Q18.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "336f467c-67f5-4de4-b7cc-34bc92b881d9",
+    "1a2bfdb4-7cab-44d6-b7ee-69a75acd35d3",
+    "224bd88b-83fc-4cf6-94e7-d6f2613702a1"
+  ],
+  "strokes": [
+    {
+      "id": "336f467c-67f5-4de4-b7cc-34bc92b881d9",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.7660335303808509,
+        0.8291460875954121,
+        0.7105339664696192,
+        0.7602555206334952
+      ],
+      "control": [
+        0.738283748425235,
+        0.7947008041144537
+      ],
+      "appearAt": 232.084
+    },
+    {
+      "id": "1a2bfdb4-7cab-44d6-b7ee-69a75acd35d3",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.02861711406144006,
+        0.08193191558839136,
+        0.38100591142552576,
+        0.5426548022368259
+      ],
+      "appearAt": 232.084
+    },
+    {
+      "id": "224bd88b-83fc-4cf6-94e7-d6f2613702a1",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.11642601027231322,
+        0.4769072207028859,
+        0.19131698808024034,
+        0.5576248010122863
+      ],
+      "appearAt": 230.569
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "7a341716-e666-41dc-a3d7-c57f1eb57b61",
+      "strokeIds": [
+        "336f467c-67f5-4de4-b7cc-34bc92b881d9",
+        "1a2bfdb4-7cab-44d6-b7ee-69a75acd35d3",
+        "224bd88b-83fc-4cf6-94e7-d6f2613702a1"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位",
+      "text": "This is very near the castle walls in the northwest corner of the site.",
+      "showOnTimeline": true
+    }
+  ]
+}
