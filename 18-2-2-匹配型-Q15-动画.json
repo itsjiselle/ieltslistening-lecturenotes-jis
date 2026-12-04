@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "index": "18-2-2",
+  "subtype": "匹配型",
+  "question": "Q15",
+  "image": "18-2-2-匹配型-Q15.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "e06e7152-e9a6-46a5-ad55-3b5d0684680a",
+    "d214f1a8-f97f-4a3b-bcf1-2a174facf6f7",
+    "b13e1c53-92bc-43cc-9e3e-8cd98fb134b7"
+  ],
+  "strokes": [
+    {
+      "id": "e06e7152-e9a6-46a5-ad55-3b5d0684680a",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.7314524188213436,
+        0.9265276133719743,
+        0.7778935071150084,
+        0.9957957467651741
+      ],
+      "appearAt": 198.986
+    },
+    {
+      "id": "d214f1a8-f97f-4a3b-bcf1-2a174facf6f7",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 0.54,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 8,
+      "kind": "line",
+      "bounds": [
+        0.6739341562627557,
+        0.4777439895505939,
+        0.6722732838825003,
+        0.8283195232458468
+      ],
+      "appearAt": 204.718
+    },
+    {
+      "id": "b13e1c53-92bc-43cc-9e3e-8cd98fb134b7",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.5847256041775163,
+        0.59865708804441,
+        0.6727518403310485,
+        0.6960284093228295
+      ],
+      "appearAt": 211.188
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "cbb938b9-72e1-451d-9edf-70c7b0f757f0",
+      "strokeIds": [
+        "e06e7152-e9a6-46a5-ad55-3b5d0684680a"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位",
+      "text": "If you look at the South Entrance at the bottom of the map, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "34d4f2a4-5b6e-4aed-a070-0c5b02923847",
+      "strokeIds": [
+        "78d5e119-e1fc-4352-a250-db3ed7690fb3",
+        "d214f1a8-f97f-4a3b-bcf1-2a174facf6f7"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "there's a road from there that goes right up through the development.\n",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "9342c6ab-0018-4b35-a62b-4078a8d9646a",
+      "strokeIds": [
+        "b13e1c53-92bc-43cc-9e3e-8cd98fb134b7"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 特殊-形状",
+      "text": "at the corner of the second turning to the left.",
+      "showOnTimeline": true
+    }
+  ]
+}
