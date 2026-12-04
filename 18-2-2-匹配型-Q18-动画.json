@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "index": "18-2-2",
+  "subtype": "匹配型",
+  "question": "Q18",
+  "image": "18-2-2-匹配型-Q18.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "65777126-2b40-4e54-92c0-b8ec379231fd",
+    "6f98ea19-1ed2-47d7-b2be-fa437d704b67",
+    "6210cf3b-756b-442a-b9d3-1aa7424c29af",
+    "9a192664-7b27-4208-93eb-ccc1b9227446"
+  ],
+  "strokes": [
+    {
+      "id": "65777126-2b40-4e54-92c0-b8ec379231fd",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.8858853998057624,
+        0.08715661863749541,
+        0.9363308795586021,
+        0.01981713539328136
+      ],
+      "control": [
+        0.9111081396821823,
+        0.05348687701538839
+      ],
+      "appearAt": 253.81
+    },
+    {
+      "id": "6f98ea19-1ed2-47d7-b2be-fa437d704b67",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.9609765366588314,
+        0.42353769541613945,
+        0.6321871437217617,
+        0.15187354585901466
+      ],
+      "appearAt": 253.81
+    },
+    {
+      "id": "6210cf3b-756b-442a-b9d3-1aa7424c29af",
+      "color": "#c9adf0",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.7447464354582178,
+        0.22225396954977755,
+        0.7883091474657621,
+        0.28410343279317524
+      ],
+      "appearAt": 260.575
+    },
+    {
+      "id": "9a192664-7b27-4208-93eb-ccc1b9227446",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "square",
+      "bounds": [
+        0.6739834194265768,
+        0.25823503000122455,
+        0.7369487803848157,
+        0.3494772632435812
+      ],
+      "appearAt": 264.447
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "0af30fc9-17d3-4473-a748-82b559327308",
+      "strokeIds": [
+        "65777126-2b40-4e54-92c0-b8ec379231fd",
+        "6f98ea19-1ed2-47d7-b2be-fa437d704b67",
+        "6210cf3b-756b-442a-b9d3-1aa7424c29af"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位 · (听中)大致范围",
+      "text": "On the northeast side of the development, （there'll be a row of specially designed houses specifically for residents over 65=图中定位词 同义替换 housing for elderly ）, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "76185596-7869-4f2a-b6f8-ef0db72644bc",
+      "strokeIds": [
+        "9a192664-7b27-4208-93eb-ccc1b9227446"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "and the community centre will be adjoining this.【adjoining: 毗邻的，相接】",
+      "showOnTimeline": true
+    }
+  ]
+}
