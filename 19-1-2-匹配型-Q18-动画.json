@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "index": "19-1-2",
+  "subtype": "匹配型",
+  "question": "Q18",
+  "image": "19-1-2-匹配型-Q18.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "e5b5dd05-9494-43d1-a379-722b45d4d1fa",
+    "24cfc658-eef4-4da1-b3d7-8d76fa340577",
+    "f7dc8aac-f908-4a56-9ca4-fafbc7aaadf7",
+    "49968165-1026-4765-be50-0db5c5624533"
+  ],
+  "strokes": [
+    {
+      "id": "e5b5dd05-9494-43d1-a379-722b45d4d1fa",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "triangle",
+      "bounds": [
+        0.08873518846174468,
+        0.39899587738275033,
+        0.17504870158883348,
+        0.48073390750642886
+      ],
+      "appearAt": 237.984
+    },
+    {
+      "id": "24cfc658-eef4-4da1-b3d7-8d76fa340577",
+      "color": "#ca0c0c",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "line",
+      "bounds": [
+        0.7712008292674208,
+        0.2641128209314666,
+        0.8945632941933408,
+        0.4057818686476999
+      ],
+      "appearAt": 237.984
+    },
+    {
+      "id": "f7dc8aac-f908-4a56-9ca4-fafbc7aaadf7",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "rect",
+      "bounds": [
+        0.029783925794863546,
+        0.11355565533287074,
+        0.3711150429825032,
+        0.40010816768031354
+      ],
+      "appearAt": 237.999
+    },
+    {
+      "id": "49968165-1026-4765-be50-0db5c5624533",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "rect",
+      "bounds": [
+        0.19712973388379532,
+        0.2511939262827054,
+        0.3256840562615052,
+        0.3570145720233479
+      ],
+      "appearAt": 238.982
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": []
+}
