@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "index": "18-2-2",
+  "subtype": "匹配型",
+  "question": "Q20",
+  "image": "18-2-2-匹配型-Q20.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "a9198a73-7583-49cf-afac-d3d0559afd9e",
+    "1a990e83-3b0a-4baf-a9fe-b624326cc2c6",
+    "80c486fc-45f4-4c85-b1cf-2929ee194ec2",
+    "402d4397-7d77-4e96-a53b-ada8e449623f"
+  ],
+  "strokes": [
+    {
+      "id": "a9198a73-7583-49cf-afac-d3d0559afd9e",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.7248863428434699,
+        0.9429058328911384,
+        0.7709685138007235,
+        0.99691824156088
+      ],
+      "appearAt": 291.679
+    },
+    {
+      "id": "1a990e83-3b0a-4baf-a9fe-b624326cc2c6",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 0.48,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 9,
+      "kind": "line",
+      "bounds": [
+        0.6710487423818036,
+        0.8080737989305686,
+        0.6690430278548003,
+        0.2747152945018164
+      ],
+      "appearAt": 291.679
+    },
+    {
+      "id": "80c486fc-45f4-4c85-b1cf-2929ee194ec2",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 0.48,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 9,
+      "kind": "arrow",
+      "bounds": [
+        0.6651090123439414,
+        0.25424507122739703,
+        0.5024701957858883,
+        0.2159986121882526
+      ],
+      "control": [
+        0.5974495756330317,
+        0.1161373933629944
+      ],
+      "appearAt": 294.629
+    },
+    {
+      "id": "402d4397-7d77-4e96-a53b-ada8e449623f",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "star",
+      "bounds": [
+        0.5996241924359931,
+        0.21983550348993836,
+        0.6413149042183344,
+        0.2880525735744316
+      ],
+      "appearAt": 299.885
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "5b34c0e4-cb39-443b-817c-66e1101121b1",
+      "strokeIds": [
+        "a9198a73-7583-49cf-afac-d3d0559afd9e",
+        "1a990e83-3b0a-4baf-a9fe-b624326cc2c6"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "If you look at the road that goes up from the South Entrance, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "e5d9e580-8fb0-4e6c-8127-2d0b0090d4fa",
+      "strokeIds": [
+        "80c486fc-45f4-4c85-b1cf-2929ee194ec2"
+      ],
+      "mode": "sequential",
+      "label": "特殊-形状 · 听中-相对位置关系&路标",
+      "text": "you'll see it curves round to the left at the top, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "c0739bd8-8ea0-42f6-8517-7872c398a3dd",
+      "strokeIds": [
+        "402d4397-7d77-4e96-a53b-ada8e449623f"
+      ],
+      "mode": "sequential",
+      "label": "特殊-形状 · 听中-相对位置关系&路标",
+      "text": "and the playground will be in that curve,",
+      "showOnTimeline": true
+    }
+  ]
+}
