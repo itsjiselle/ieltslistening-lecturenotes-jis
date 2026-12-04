@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "index": "18-2-2",
+  "subtype": "匹配型",
+  "question": "Q16",
+  "image": "18-2-2-匹配型-Q16.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "efa9f633-5d95-4997-bae9-73d3a75de24c",
+    "b562f484-3c1a-4cec-8a3f-5104899b0cbe",
+    "204cf59b-5f69-42ca-b999-8693ffe0775b"
+  ],
+  "strokes": [
+    {
+      "id": "efa9f633-5d95-4997-bae9-73d3a75de24c",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.025391642152378,
+        0.03316461896403935,
+        0.43967373710360746,
+        0.919221192701743
+      ],
+      "appearAt": 223.886
+    },
+    {
+      "id": "b562f484-3c1a-4cec-8a3f-5104899b0cbe",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.19064844398778275,
+        0.19079350177558269,
+        0.1916266696693738,
+        0.40340422058043185
+      ],
+      "appearAt": 227.985
+    },
+    {
+      "id": "204cf59b-5f69-42ca-b999-8693ffe0775b",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.1217855785606711,
+        0.3566676190864933,
+        0.24442974369079623,
+        0.5228580758398302
+      ],
+      "appearAt": 227.028
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "82654747-fb1e-49e5-9499-0eba978a9a05",
+      "strokeIds": [
+        "efa9f633-5d95-4997-bae9-73d3a75de24c"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位 · (听中)大致范围",
+      "text": "This will be on the western side of the development, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "da77b83a-f82d-44a1-9f79-fbedbc3758f2",
+      "strokeIds": [
+        "b562f484-3c1a-4cec-8a3f-5104899b0cbe",
+        "204cf59b-5f69-42ca-b999-8693ffe0775b"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位 · 听中-相对位置关系&路标",
+      "text": "just below the road that branches off from London Road.",
+      "showOnTimeline": true
+    }
+  ]
+}
