@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "index": "16-4-2",
+  "subtype": "匹配型",
+  "question": "Q19",
+  "image": "16-4-2-匹配型-Q19.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "786dca33-3bf1-4742-812d-44e7fb6befc6",
+    "309a9daa-5a23-49ad-9ee6-fee1c0f8de08",
+    "1e844bef-da50-49ba-bbb1-9d5e596e9f70",
+    "c5863e52-bb0b-47c1-863f-8d7e5ab79ede",
+    "0f646c00-c293-4d0a-b081-5e818ccf7919"
+  ],
+  "strokes": [
+    {
+      "id": "786dca33-3bf1-4742-812d-44e7fb6befc6",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.6335864439293422,
+        0.21356994163027063,
+        0.7195587882663257,
+        0.7614596514143435
+      ],
+      "appearAt": 238.246
+    },
+    {
+      "id": "309a9daa-5a23-49ad-9ee6-fee1c0f8de08",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.46597394293022143,
+        0.7521327401118413,
+        0.6044360962353129,
+        0.8724335687170905
+      ],
+      "appearAt": 238.246
+    },
+    {
+      "id": "1e844bef-da50-49ba-bbb1-9d5e596e9f70",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.4985213012548957,
+        0.1870586554553247,
+        0.5494524818160019,
+        0.24591820074288748
+      ],
+      "appearAt": 239.356
+    },
+    {
+      "id": "c5863e52-bb0b-47c1-863f-8d7e5ab79ede",
+      "color": "#ca0c0c",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.40397250419630726,
+        0.7277133760561656,
+        0.6983934137958596,
+        0.9391403730764522
+      ],
+      "appearAt": 241.169
+    },
+    {
+      "id": "0f646c00-c293-4d0a-b081-5e818ccf7919",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.5181040684197906,
+        0.2978488917915017,
+        0.5901446726880345,
+        0.3859749377525613
+      ],
+      "appearAt": 241.169
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "90617cc6-e988-43b9-8a43-6a6da598d9fa",
+      "strokeIds": [
+        "786dca33-3bf1-4742-812d-44e7fb6befc6",
+        "309a9daa-5a23-49ad-9ee6-fee1c0f8de08"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 特殊-图例",
+      "text": "It will stay where it is now – to the left of the line of trees ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "7f6e3045-eb4c-41ec-9214-07422eca69a7",
+      "strokeIds": [
+        "1e844bef-da50-49ba-bbb1-9d5e596e9f70",
+        "c5863e52-bb0b-47c1-863f-8d7e5ab79ede",
+        "0f646c00-c293-4d0a-b081-5e818ccf7919"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 特殊-图例",
+      "text": "and near to the river",
+      "showOnTimeline": true
+    }
+  ]
+}
