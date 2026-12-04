@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "index": "19-1-2",
+  "subtype": "匹配型",
+  "question": "Q17",
+  "image": "19-1-2-匹配型-Q17.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "ad4ee022-9ec3-4454-98e8-8021195737c8",
+    "d53fd438-7510-4594-9005-75ed1fea4c47"
+  ],
+  "strokes": [
+    {
+      "id": "ad4ee022-9ec3-4454-98e8-8021195737c8",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "triangle",
+      "bounds": [
+        0.39370543134416386,
+        0.5163884240173068,
+        0.453139241863707,
+        0.5805543083391159
+      ],
+      "appearAt": 227.046
+    },
+    {
+      "id": "d53fd438-7510-4594-9005-75ed1fea4c47",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 3,
+      "kind": "arrow",
+      "bounds": [
+        0.43477561524851216,
+        0.8890464916935386,
+        0.4432559469554805,
+        0.3672802971549859
+      ],
+      "control": [
+        0.43901578110199635,
+        0.6281633944242622
+      ],
+      "appearAt": 227.046
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "b6613dbc-d89a-4ee6-bbc5-eb3c7dcc1443",
+      "strokeIds": [
+        "ad4ee022-9ec3-4454-98e8-8021195737c8",
+        "d9d91e78-ac1b-4b38-bb43-4b4e451d78e4",
+        "d53fd438-7510-4594-9005-75ed1fea4c47"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位 · 图中已知信息-定位词（已给地标）",
+      "text": "This is on the far side of the house from the car park.",
+      "showOnTimeline": true
+    }
+  ]
+}
