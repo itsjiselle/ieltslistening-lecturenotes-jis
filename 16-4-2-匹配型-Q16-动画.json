@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "index": "16-4-2",
+  "subtype": "匹配型",
+  "question": "Q16",
+  "image": "16-4-2-匹配型-Q16.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "873cf8c6-7d45-414e-a277-bee2aff9baff",
+    "f659a840-0a76-43c6-83d8-749f8a4525f9",
+    "92f741d8-d690-4051-805b-29c850753553",
+    "fe0105f2-cfb4-41f5-82b0-f27fc1c58916",
+    "660aa806-382c-4d0b-a0fd-f1785f54c2c4"
+  ],
+  "strokes": [
+    {
+      "id": "873cf8c6-7d45-414e-a277-bee2aff9baff",
+      "color": "#ca0c0c",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.663687954599952,
+        0.8106555369606923,
+        0.7240188634002078,
+        0.8665455732887056
+      ],
+      "appearAt": 191.792
+    },
+    {
+      "id": "f659a840-0a76-43c6-83d8-749f8a4525f9",
+      "color": "#ca0c0c",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.6377427863480137,
+        0.7903791991509858,
+        0.7659819358964112,
+        0.8974958161557615
+      ],
+      "appearAt": 192.498
+    },
+    {
+      "id": "92f741d8-d690-4051-805b-29c850753553",
+      "color": "#fa7027",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.608448565262569,
+        0.1077186823951998,
+        0.9877787546958676,
+        0.9859892240499613
+      ],
+      "appearAt": 185.349
+    },
+    {
+      "id": "fe0105f2-cfb4-41f5-82b0-f27fc1c58916",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.7271920709775398,
+        0.8202783787093351,
+        0.7478379026456718,
+        0.517408873831585
+      ],
+      "control": [
+        0.7902006234513628,
+        0.6749255071635577
+      ],
+      "appearAt": 194.856
+    },
+    {
+      "id": "660aa806-382c-4d0b-a0fd-f1785f54c2c4",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.7558708336663736,
+        0.3878627699089759,
+        0.8190152665654225,
+        0.48274419364055676
+      ],
+      "appearAt": 194.856
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "aecbac11-15ff-4c14-9389-ef2b95b83342",
+      "strokeIds": [
+        "92f741d8-d690-4051-805b-29c850753553"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "（暗示新位置）As we've now purchased additional space to the east of the recreation ground, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "8116f9e6-3fc1-40c6-a4c3-6ff82c43ba97",
+      "strokeIds": [
+        "873cf8c6-7d45-414e-a277-bee2aff9baff",
+        "f659a840-0a76-43c6-83d8-749f8a4525f9"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 图中已知信息-定位词（已给地标）",
+      "text": "（干扰项❌）we plan to move it away from its current location, which is rather near the road, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "400f6196-f060-4819-95bc-2e55007d6b34",
+      "strokeIds": [
+        "fe0105f2-cfb4-41f5-82b0-f27fc1c58916",
+        "660aa806-382c-4d0b-a0fd-f1785f54c2c4"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 特殊-图例",
+      "text": "into this new area beyond the line of trees.（beyond： 在（或向）……较远的一边）",
+      "showOnTimeline": true
+    }
+  ]
+}
