@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "index": "21-2-2",
+  "subtype": "匹配型",
+  "question": "Q20",
+  "image": "21-2-2-匹配型-Q20.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "51af4594-20f8-44c9-99be-4b415b08f353",
+    "90c1748a-3804-4175-8c3a-c3f27210232a",
+    "fc287c7f-6915-48fe-85c6-ed16d54de237",
+    "9f90deaf-5abf-493e-b8d6-22d482361843",
+    "52a4448c-1dc6-4379-8065-972d3ba04b9c"
+  ],
+  "strokes": [
+    {
+      "id": "51af4594-20f8-44c9-99be-4b415b08f353",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.6035122343438774,
+        0.873576472509082,
+        0.662655556164684,
+        0.9422425405118576
+      ],
+      "appearAt": 323.227
+    },
+    {
+      "id": "90c1748a-3804-4175-8c3a-c3f27210232a",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.486888511229282,
+        0.8189926119433446,
+        0.5493485371781518,
+        0.881138005632883
+      ],
+      "appearAt": 323.59
+    },
+    {
+      "id": "fc287c7f-6915-48fe-85c6-ed16d54de237",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.4567092447416991,
+        0.5961875994938569,
+        0.5473292765382015,
+        0.6890383280950243
+      ],
+      "appearAt": 323.59
+    },
+    {
+      "id": "9f90deaf-5abf-493e-b8d6-22d482361843",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.6163587522613891,
+        0.8019511000448998,
+        0.6174734572300495,
+        0.6511082084983061
+      ],
+      "control": [
+        0.6169161047457193,
+        0.7265296542716029
+      ],
+      "appearAt": 326.316
+    },
+    {
+      "id": "52a4448c-1dc6-4379-8065-972d3ba04b9c",
+      "color": "#ca0c0c",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "line",
+      "bounds": [
+        0.45034994426475156,
+        0.7726233723825462,
+        0.5790526835151582,
+        0.9292726233723826
+      ],
+      "appearAt": 326.316
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "d2db7817-329c-42c2-a9ae-d23135aa4b80",
+      "strokeIds": [
+        "51af4594-20f8-44c9-99be-4b415b08f353",
+        "90c1748a-3804-4175-8c3a-c3f27210232a",
+        "fc287c7f-6915-48fe-85c6-ed16d54de237"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标 · 图中已知信息-定位词（已给地标）",
+      "text": "The centre is connected to the ticket office ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "c51023f6-73c0-4d7d-bf56-418c7ea97ad3",
+      "strokeIds": [
+        "9f90deaf-5abf-493e-b8d6-22d482361843",
+        "52a4448c-1dc6-4379-8065-972d3ba04b9c"
+      ],
+      "mode": "sequential",
+      "label": "特殊-图例",
+      "text": "via a short section of covered walkway.",
+      "showOnTimeline": true
+    }
+  ]
+}
