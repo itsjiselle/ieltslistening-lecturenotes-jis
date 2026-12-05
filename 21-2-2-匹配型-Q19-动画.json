@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "index": "21-2-2",
+  "subtype": "匹配型",
+  "question": "Q19",
+  "image": "21-2-2-匹配型-Q19.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "659af4fe-af59-4727-aafa-986ade6ff2d8",
+    "a34dd969-5941-463a-83c2-e5e9ef3aafbb",
+    "74c99a85-bd4d-417b-b38a-36cf5dbe764a"
+  ],
+  "strokes": [
+    {
+      "id": "659af4fe-af59-4727-aafa-986ade6ff2d8",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.1678087824132449,
+        0.19696722315196538,
+        0.21853699541326316,
+        0.1359953467488469
+      ],
+      "control": [
+        0.19317288891325402,
+        0.16648128495040615
+      ],
+      "appearAt": 302.615
+    },
+    {
+      "id": "a34dd969-5941-463a-83c2-e5e9ef3aafbb",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.5133216380680884,
+        0.2776541899669374,
+        0.9583447544907991,
+        0.6298318298706069
+      ],
+      "appearAt": 303.64
+    },
+    {
+      "id": "74c99a85-bd4d-417b-b38a-36cf5dbe764a",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.7637190943478976,
+        0.45163067880321645,
+        0.8321089852530015,
+        0.5344197722356014
+      ],
+      "appearAt": 306.321
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "6f541896-90d8-4717-ac7c-9ee2cf88d4c7",
+      "strokeIds": [
+        "659af4fe-af59-4727-aafa-986ade6ff2d8",
+        "a34dd969-5941-463a-83c2-e5e9ef3aafbb"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位",
+      "text": " on the north-eastern boundary of the site, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "bd520ddd-efbd-4e27-be6d-e03c7bd38a20",
+      "strokeIds": [
+        "74c99a85-bd4d-417b-b38a-36cf5dbe764a"
+      ],
+      "mode": "sequential",
+      "label": "听中-辅助定位",
+      "text": "not approached via a covered walkway.",
+      "showOnTimeline": true
+    }
+  ]
+}
