@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "index": "21-2-2",
+  "subtype": "匹配型",
+  "question": "Q15",
+  "image": "21-2-2-匹配型-Q15.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "b0a4e896-b3a4-4e8b-aead-a89a100b2e11",
+    "736231f2-8f59-4e08-885a-51d780e57b3b",
+    "ef99e93a-b3e0-42e8-9491-b32d73dafe3c",
+    "15a29e93-2f1c-4afa-b438-5edefe27d5b6"
+  ],
+  "strokes": [
+    {
+      "id": "b0a4e896-b3a4-4e8b-aead-a89a100b2e11",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.7729017049503865,
+        0.844595697783583,
+        0.8337993165579373,
+        0.9042307849299971
+      ],
+      "appearAt": 230.408
+    },
+    {
+      "id": "736231f2-8f59-4e08-885a-51d780e57b3b",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.4773038758839976,
+        0.8114310788195437,
+        0.5146099446302286,
+        0.8602493979346095
+      ],
+      "appearAt": 233.964
+    },
+    {
+      "id": "ef99e93a-b3e0-42e8-9491-b32d73dafe3c",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.7372585567311734,
+        0.8314420996775379,
+        0.5271914916945343,
+        0.8300746969264051
+      ],
+      "control": [
+        0.6322250242128538,
+        0.8307583983019715
+      ],
+      "appearAt": 236.227
+    },
+    {
+      "id": "15a29e93-2f1c-4afa-b438-5edefe27d5b6",
+      "color": "#354bed",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.3382581364325786,
+        0.8317890526143924,
+        0.397675566032564,
+        0.9131903342993591
+      ],
+      "appearAt": 245.091
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "8ccd39df-7e8f-429e-8bfc-66c0c1d523b9",
+      "strokeIds": [
+        "b0a4e896-b3a4-4e8b-aead-a89a100b2e11"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-定位词（已给地标）",
+      "text": " To see that, you go from the car park, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "2e2e21bc-b401-4c63-ac30-2195546cb3df",
+      "strokeIds": [
+        "736231f2-8f59-4e08-885a-51d780e57b3b"
+      ],
+      "mode": "sequential",
+      "label": "特殊-图例",
+      "text": "via a covered walkway to the Main Visitor Centre.",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "9e88644a-fde2-405f-8eba-060cbd3b6b8b",
+      "strokeIds": [
+        "ef99e93a-b3e0-42e8-9491-b32d73dafe3c"
+      ],
+      "mode": "sequential",
+      "label": "听中-下一步行动",
+      "text": "Go through the ticket office to an area where there are lockers to leave heavy bags in, and where you can borrow raincoats.",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "9e926339-231c-488b-9888-f67374618658",
+      "strokeIds": [
+        "15a29e93-2f1c-4afa-b438-5edefe27d5b6"
+      ],
+      "mode": "sequential",
+      "label": "听中-相对位置关系&路标",
+      "text": "Beyond that room is the exhibition.（that room 有一个连读） ",
+      "showOnTimeline": true
+    }
+  ]
+}
