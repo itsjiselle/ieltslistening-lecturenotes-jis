@@ -1,8 +1,10 @@
 地图题 · 备课记录与灵感
 
-16-1-2: 先确定大致范围，再跟上具体路线（Q16）16-1-2 · Q16 · warehouse
+16-1-2: 
+先确定大致范围，再跟上具体路线（Q16）16-1-2 · Q16 · warehouse
 直接指哪打哪， 要求你反应迅速（red hill 改造）
 常规指路
+（2026.12.5. 更新： 参考summary 总结的 指路方式） 
 
 
 
@@ -16,8 +18,28 @@ Q14， 再讲一遍 go past the lake, 是看见lake绕道走，不穿过lake， 
 
 
 16-4-2
-⭐️审题时 要强调 靠近road的入口， 作为“实物图形”，没有标注entrance，但需要审到。 
+⭐️审题时 要强调 靠近road的入口， 作为“实物图形”，没有标注entrance，但需要审到（Q20）。 
 Q15，Q16 会结合“干扰项”考点—— 先说原有位置，然后再说新位置， 需要结合标题含义（after proposed changes，预测到 可能会先说原有、再说新位置，主体题干中new字样）
 
+
+18-2-2
+1.比较少见，图中定位词 有 同义替换（Q18， over 65 = housing for the elderly）
+2.有同一起点（south entrance）， 也有题目属于“指哪打哪” / 大致范围➡️具体
+
+
+21-2-2
+除了纯干货（方位、相对位置关系等等）， 地图题会带有对每个地点的“简介”， 如何识别出 说到“方位”了：
+跟信号词： You can see that ... / You'll find it ... .
+
+
+——————
+Summary：
+所谓口述起点， 其实一些情况下就= 指哪打哪—— “you can see that ..." 就是开始指路。 
+两种给答案方式：
+1.“上帝视角型”，零帧起手，开始描述目的地附近的参照物
+   1.1 大致范围——具体范围  
+   1.2 稍难一点点，没有大致范围描述， 直接说到图中定位词+参照物。  要求你对【图中定位词】读法   反应迅速。
+2.指路型： 你现在在xx地，你往哪边走，看见啥了，再怎么走，最后xxx就到了。
+
 --- JISELLE MAP JOURNAL HTML V1 ---
-{"html":"16-1-2: 先确定大致范围，再跟上具体路线（Q16）<a data-map-id=\"map-f3f8be42-b16b-47c0-a983-9ba7c34b795d\" data-q=\"16\" href=\"#map-f3f8be42-b16b-47c0-a983-9ba7c34b795d/Q16\">16-1-2 · Q16 · warehouse</a><div>直接指哪打哪， 要求你反应迅速（red hill 改造）</div><div>常规指路</div><div><br></div><div><br></div><div>13-1-2</div><div><ul><li>可作为例题，主要讲“提到方位/路线”就要跟上，因为题干词的路线可能是以刚才提过的路线为基础的。<a data-map-id=\"map-8ff94453-c439-463e-892f-761a0eb6dbb8\" data-q=\"14\" href=\"#map-8ff94453-c439-463e-892f-761a0eb6dbb8/Q14\">13-1-2 · Q14 · New traffic lights</a></li><li>定位词，题干词不一定完全原词重现，但仅少量（but we're planning to have another set = new traffic lights）</li></ul><div><br></div></div><div>15-4-2</div><div>Q14， 再讲一遍 <b>go past</b> the lake, 是看见lake绕道走，不穿过lake， 但你沿途能看见这个lake </div><div><br></div><div>16-4-2</div><div>⭐️审题时 要强调 靠近road的入口， 作为“实物图形”，没有标注entrance，但需要审到。 </div><div>Q15，Q16 会结合“干扰项”考点—— 先说原有位置，然后再说新位置， 需要结合标题含义（after proposed changes，预测到 可能会先说原有、再说新位置，主体题干中new字样）</div>"}
+{"html":"16-1-2: <div>先确定大致范围，再跟上具体路线（Q16）<a data-map-id=\"map-f3f8be42-b16b-47c0-a983-9ba7c34b795d\" data-q=\"16\" href=\"#map-f3f8be42-b16b-47c0-a983-9ba7c34b795d/Q16\">16-1-2 · Q16 · warehouse</a><div>直接指哪打哪， 要求你反应迅速（red hill 改造）</div><div>常规指路</div><div>（2026.12.5. 更新： 参考summary 总结的 指路方式） </div><div><br></div><div><br></div><div>13-1-2</div><div><ul><li>可作为例题，主要讲“提到方位/路线”就要跟上，因为题干词的路线可能是以刚才提过的路线为基础的。<a data-map-id=\"map-8ff94453-c439-463e-892f-761a0eb6dbb8\" data-q=\"14\" href=\"#map-8ff94453-c439-463e-892f-761a0eb6dbb8/Q14\">13-1-2 · Q14 · New traffic lights</a></li><li>定位词，题干词不一定完全原词重现，但仅少量（but we're planning to have another set = new traffic lights）</li></ul><div><br></div></div><div>15-4-2</div><div>Q14， 再讲一遍 <b>go past</b> the lake, 是看见lake绕道走，不穿过lake， 但你沿途能看见这个lake </div><div><br></div><div>16-4-2</div><div>⭐️审题时 要强调 靠近road的入口， 作为“实物图形”，没有标注entrance，但需要审到（Q20）。 </div><div>Q15，Q16 会结合“干扰项”考点—— 先说原有位置，然后再说新位置， 需要结合标题含义（after proposed changes，预测到 可能会先说原有、再说新位置，主体题干中new字样）</div><div><br></div><div>18-2-2</div><div>1.比较少见，图中定位词 有 同义替换（Q18， over 65 = housing for the elderly）</div><div>2.有同一起点（south entrance）， 也有题目属于“指哪打哪” / 大致范围➡️具体</div><div><br></div><div>21-2-2</div><div>除了纯干货（方位、相对位置关系等等）， 地图题会带有对每个地点的“简介”， 如何识别出 说到“方位”了：</div><div>跟信号词： You can see that ... / You'll find it ... .</div><div><br></div><div>——————</div><div>Summary：</div><div>所谓口述起点， 其实一些情况下就= 指哪打哪—— “you can see that ...\" 就是开始指路。 </div><div>两种给答案方式：</div><div>1.“上帝视角型”，零帧起手，开始描述目的地附近的参照物</div><div>   1.1 大致范围——具体范围  </div><div>   1.2 稍难一点点，没有大致范围描述， 直接说到图中定位词+参照物。  要求你对【图中定位词】读法   反应迅速。</div><div>2.指路型： 你现在在xx地，你往哪边走，看见啥了，再怎么走，最后xxx就到了。</div><div><br></div><div><br></div></div>"}
