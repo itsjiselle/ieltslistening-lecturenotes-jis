@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "index": "21-2-2",
+  "subtype": "匹配型",
+  "question": "Q17",
+  "image": "21-2-2-匹配型-Q17.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "8f37317b-0b83-4517-bea8-748d49d53cfb",
+    "f11c8ca4-9581-4dbd-96bf-80f88db9335a",
+    "2a34f28d-afd8-4954-b998-83d912218d1c",
+    "68a27dd9-3fb0-4d9b-bf2f-459205a7759b"
+  ],
+  "strokes": [
+    {
+      "id": "8f37317b-0b83-4517-bea8-748d49d53cfb",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.4785830455201652,
+        0.398965263888322,
+        0.5496409188092758,
+        0.4739785297359076
+      ],
+      "appearAt": 270.445
+    },
+    {
+      "id": "f11c8ca4-9581-4dbd-96bf-80f88db9335a",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.5141896460354878,
+        0.6755785950446958,
+        0.5745481790106537,
+        0.7382546226376587
+      ],
+      "appearAt": 270.445
+    },
+    {
+      "id": "2a34f28d-afd8-4954-b998-83d912218d1c",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.3105915245874678,
+        0.25662271929466507,
+        0.6500831460263509,
+        0.9885913710763705
+      ],
+      "appearAt": 271.831
+    },
+    {
+      "id": "68a27dd9-3fb0-4d9b-bf2f-459205a7759b",
+      "color": "#c9adf0",
+      "fillColor": "#ed5e33",
+      "opacity": 0.55,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 14,
+      "kind": "line",
+      "bounds": [
+        0.2538420773714891,
+        0.28971590677170495,
+        0.728697257094823,
+        0.28425650026531696
+      ],
+      "appearAt": 272.77
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "d67e27e4-2ab7-4245-b339-35b952ab5829",
+      "strokeIds": [
+        "8f37317b-0b83-4517-bea8-748d49d53cfb",
+        "f11c8ca4-9581-4dbd-96bf-80f88db9335a"
+      ],
+      "mode": "sequential",
+      "label": "特殊-形状",
+      "text": "You can find that in a small L-shaped building ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "4403ebbc-e2c5-437e-a991-f4f7e4b4e6f9",
+      "strokeIds": [
+        "2a34f28d-afd8-4954-b998-83d912218d1c",
+        "68a27dd9-3fb0-4d9b-bf2f-459205a7759b"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "in the middle of the northern boundary of the site.",
+      "showOnTimeline": true
+    }
+  ]
+}
