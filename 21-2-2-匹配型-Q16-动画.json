@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "index": "21-2-2",
+  "subtype": "匹配型",
+  "question": "Q16",
+  "image": "21-2-2-匹配型-Q16.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "7f37ee8e-afb7-4ef9-86f0-3d83c9de6d41",
+    "4cabd14e-c940-4b69-8e4e-e8cdd21a3696"
+  ],
+  "strokes": [
+    {
+      "id": "7f37ee8e-afb7-4ef9-86f0-3d83c9de6d41",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.12195968788260877,
+        0.5312257643169109,
+        0.1870237377336769,
+        0.600146944773256
+      ],
+      "appearAt": 255.723
+    },
+    {
+      "id": "4cabd14e-c940-4b69-8e4e-e8cdd21a3696",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.10829084662756062,
+        0.4693967100697988,
+        0.10772435721725783,
+        0.38247479488958736
+      ],
+      "control": [
+        0.10800760192240923,
+        0.42593575247969306
+      ],
+      "appearAt": 254.936
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "54560861-b379-4278-805c-d6364265d20b",
+      "strokeIds": [
+        "7f37ee8e-afb7-4ef9-86f0-3d83c9de6d41",
+        "4cabd14e-c940-4b69-8e4e-e8cdd21a3696"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位",
+      "text": "You can see that in the building directly to the north of the engine house.",
+      "showOnTimeline": true
+    }
+  ]
+}
