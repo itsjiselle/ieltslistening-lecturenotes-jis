@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "index": "21-2-2",
+  "subtype": "匹配型",
+  "question": "Q18",
+  "image": "21-2-2-匹配型-Q18.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "4287e975-1545-4ce4-937a-914fbadabb21",
+    "5c38242c-f98c-46b7-b574-1bb7d7389006",
+    "8283f8e8-165f-4ec1-bf38-9c81f448935e",
+    "79632c13-6205-4345-acee-cdebfcdc7868"
+  ],
+  "strokes": [
+    {
+      "id": "4287e975-1545-4ce4-937a-914fbadabb21",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.16197942364270965,
+        0.19868157883995266,
+        0.09590117500868008,
+        0.2790317972162129
+      ],
+      "control": [
+        0.12894029932569487,
+        0.2388566880280828
+      ],
+      "appearAt": 291.638
+    },
+    {
+      "id": "5c38242c-f98c-46b7-b574-1bb7d7389006",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.013604882773239771,
+        0.5945854932854402,
+        0.3379657548014546,
+        0.9833156455365525
+      ],
+      "appearAt": 292.522
+    },
+    {
+      "id": "8283f8e8-165f-4ec1-bf38-9c81f448935e",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.3139356394934488,
+        0.7051308216661905,
+        0.26581145039562887,
+        0.670149802032736
+      ],
+      "control": [
+        0.2898735449445389,
+        0.6876403118494632
+      ],
+      "appearAt": 295.751
+    },
+    {
+      "id": "79632c13-6205-4345-acee-cdebfcdc7868",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.2439011019132723,
+        0.6727315400628597,
+        0.15080496317818834,
+        0.6774868361973958
+      ],
+      "control": [
+        0.19735303254573033,
+        0.6751091881301278
+      ],
+      "appearAt": 295.751
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "b5d25360-a837-4e3b-98ca-aa86e99de32c",
+      "strokeIds": [
+        "4287e975-1545-4ce4-937a-914fbadabb21",
+        "5c38242c-f98c-46b7-b574-1bb7d7389006"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位",
+      "text": "is in the southwest corner of the site, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "8877dc01-457f-494f-89f2-1ec5a872c75f",
+      "strokeIds": [
+        "8283f8e8-165f-4ec1-bf38-9c81f448935e",
+        "79632c13-6205-4345-acee-cdebfcdc7868"
+      ],
+      "mode": "sequential",
+      "label": "特殊-图例",
+      "text": "and can be accessed via a covered walkway.",
+      "showOnTimeline": true
+    }
+  ]
+}
