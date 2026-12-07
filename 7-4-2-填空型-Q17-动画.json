@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "index": "7-4-2",
+  "subtype": "填空型",
+  "question": "Q17",
+  "image": "7-4-2-填空型-Q17.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "3328177a-6ed3-4589-a9a8-4fe4e90bc436",
+    "17f09773-8be1-4404-adac-18692190253d",
+    "6ea085fd-78d7-4dd6-8f2c-d3d16b33d0ba",
+    "217cd4f6-f105-4619-8595-9f74dcb3b145",
+    "bf6a6cfb-b876-4574-a8c3-acca5bc403a3"
+  ],
+  "strokes": [
+    {
+      "id": "3328177a-6ed3-4589-a9a8-4fe4e90bc436",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.19424808900325438,
+        0.5772684599371403,
+        0.19409672292439265,
+        0.42761949467325194
+      ],
+      "control": [
+        0.1941724059638235,
+        0.5024439773051961
+      ],
+      "appearAt": 149.675
+    },
+    {
+      "id": "17f09773-8be1-4404-adac-18692190253d",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.6078256262771513,
+        0.5725029593044614,
+        0.6111783849239385,
+        0.4047716233315646
+      ],
+      "control": [
+        0.6095020056005449,
+        0.488637291318013
+      ],
+      "appearAt": 149.675
+    },
+    {
+      "id": "6ea085fd-78d7-4dd6-8f2c-d3d16b33d0ba",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.5463255884356316,
+        0.2237540307767664,
+        0.695004919397563,
+        0.3075941875178579
+      ],
+      "appearAt": 154.118
+    },
+    {
+      "id": "217cd4f6-f105-4619-8595-9f74dcb3b145",
+      "color": "#0b32f4",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "star",
+      "bounds": [
+        0.31798985847271627,
+        0.4301195967182334,
+        0.38783016725951713,
+        0.5251132699293849
+      ],
+      "appearAt": 161.218
+    },
+    {
+      "id": "bf6a6cfb-b876-4574-a8c3-acca5bc403a3",
+      "kind": "text",
+      "bounds": [
+        0.4978808748959358,
+        0.3376566390464917,
+        0.7309109279681333,
+        0.40935514117649036
+      ],
+      "opacity": 1,
+      "text": "cafe / café",
+      "fontFamily": "Arial Black",
+      "fontSize": 30,
+      "color": "#0b32f4",
+      "appearAt": 162.704
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "56c729fd-6708-4d84-a798-a2b32b6cf0a9",
+      "strokeIds": [
+        "3328177a-6ed3-4589-a9a8-4fe4e90bc436",
+        "17f09773-8be1-4404-adac-18692190253d"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-方位",
+      "text": "and finally up to the north, if you look in front of you now, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "d74d2c10-4b59-4ac2-9bc2-33b0fc90a85c",
+      "strokeIds": [
+        "6ea085fd-78d7-4dd6-8f2c-d3d16b33d0ba"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-定位词（已给地标）",
+      "text": "there's a lake with a small island in the centre,  you can .......",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "a7e20486-16cb-46d0-bd64-ff2e5d259724",
+      "strokeIds": [
+        "217cd4f6-f105-4619-8595-9f74dcb3b145"
+      ],
+      "mode": "sequential",
+      "label": "特殊-实物图形 · 图中已知信息-方位",
+      "text": "but if you look through the trees, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "89751ac0-6306-48e1-aaee-e428b44360db",
+      "strokeIds": [
+        "bf6a6cfb-b876-4574-a8c3-acca5bc403a3"
+      ],
+      "mode": "sequential",
+      "label": "(填空型地图) 答案句",
+      "text": "you can see the café, which ......",
+      "showOnTimeline": true
+    }
+  ]
+}
