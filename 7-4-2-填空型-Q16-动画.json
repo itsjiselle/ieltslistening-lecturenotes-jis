@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "index": "7-4-2",
+  "subtype": "填空型",
+  "question": "Q16",
+  "image": "7-4-2-填空型-Q16.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "85c6e00b-6399-4601-8ef1-8da6947e8ddd",
+    "24e2c994-6f7e-4a6c-b830-6415c4467d7c",
+    "2e684b31-1e5e-4706-9e5e-4050a6b6b00e",
+    "a8bba97e-8047-491e-ab5b-da32152e4312",
+    "205a096c-5ea3-40fe-a9cd-53292a38c5ca",
+    "9070dfdb-7ace-48c9-96a0-ab302d73d940",
+    "e56348dc-7d61-4989-8dfc-d4b426d6329d"
+  ],
+  "strokes": [
+    {
+      "id": "85c6e00b-6399-4601-8ef1-8da6947e8ddd",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 5,
+      "kind": "rect",
+      "bounds": [
+        0.03356542798758798,
+        0.018419119147720316,
+        0.42120638764852797,
+        0.24954079758357484
+      ],
+      "appearAt": 134.938
+    },
+    {
+      "id": "24e2c994-6f7e-4a6c-b830-6415c4467d7c",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 5,
+      "kind": "rect",
+      "bounds": [
+        0.2252327253462499,
+        0.7623270337564798,
+        0.4804435026110649,
+        0.973774439773052
+      ],
+      "appearAt": 134.938
+    },
+    {
+      "id": "2e684b31-1e5e-4706-9e5e-4050a6b6b00e",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 5,
+      "kind": "arrow",
+      "bounds": [
+        0.7654052826761523,
+        0.13306665578186866,
+        0.7622947097555438,
+        0.28365443487489284
+      ],
+      "control": [
+        0.763849996215848,
+        0.20836054532838075
+      ],
+      "appearAt": 137.813
+    },
+    {
+      "id": "a8bba97e-8047-491e-ab5b-da32152e4312",
+      "color": "#ca0c0c",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 5,
+      "kind": "line",
+      "bounds": [
+        0.014092181942026792,
+        0.008673823421364137,
+        0.47404828577915686,
+        0.26849055063471977
+      ],
+      "appearAt": 138.256
+    },
+    {
+      "id": "205a096c-5ea3-40fe-a9cd-53292a38c5ca",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 5,
+      "kind": "triangle",
+      "bounds": [
+        0.38888972981154923,
+        0.8424731621698844,
+        0.44556118973737985,
+        0.9069247724396914
+      ],
+      "appearAt": 140.462
+    },
+    {
+      "id": "9070dfdb-7ace-48c9-96a0-ab302d73d940",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 5,
+      "kind": "triangle",
+      "bounds": [
+        0.16342238704306364,
+        0.6177701130658394,
+        0.21700597896011503,
+        0.6886403526674558
+      ],
+      "appearAt": 145.99
+    },
+    {
+      "id": "e56348dc-7d61-4989-8dfc-d4b426d6329d",
+      "kind": "text",
+      "bounds": [
+        0.07685612654204188,
+        0.7641944569166088,
+        0.3428011175429049,
+        0.8358929590466074
+      ],
+      "opacity": 1,
+      "text": "rose garden",
+      "fontFamily": "Arial Black",
+      "fontSize": 30,
+      "color": "#0b32f4",
+      "appearAt": 147.79
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "e5bfa3e2-c451-4bca-a534-9da4b5c0d326",
+      "strokeIds": [
+        "85c6e00b-6399-4601-8ef1-8da6947e8ddd",
+        "24e2c994-6f7e-4a6c-b830-6415c4467d7c"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-定位词（已给地标）",
+      "text": "The formal park has some specially-created water features. 【对应图中 lake ， pond】 ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "776092bf-5c4a-4028-a5cd-097ce036a8de",
+      "strokeIds": [
+        "2e684b31-1e5e-4706-9e5e-4050a6b6b00e",
+        "a8bba97e-8047-491e-ab5b-da32152e4312",
+        "205a096c-5ea3-40fe-a9cd-53292a38c5ca"
+      ],
+      "mode": "sequential",
+      "label": "图中已知信息-定位词（已给地标） · 特殊-形状",
+      "text": "If you look out here to the south, you can see a circular ornamental pond.",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "cbcd7d76-be5f-4c67-af7b-667eaf1af9a6",
+      "strokeIds": [
+        "9070dfdb-7ace-48c9-96a0-ab302d73d940",
+        "e56348dc-7d61-4989-8dfc-d4b426d6329d"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位 · 图中已知信息-定位词（已给地标）",
+      "text": " And around to the west, you can relax and sit on a bench to smell the flowers in the rose garden,",
+      "showOnTimeline": true
+    }
+  ]
+}
