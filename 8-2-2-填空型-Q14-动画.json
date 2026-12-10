@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "index": "8-2-2",
+  "subtype": "填空型",
+  "question": "Q14",
+  "image": "8-2-2-填空型-Q14.png",
+  "enabled": false,
+  "audioLinked": false,
+  "timeUnit": "seconds-from-track-start",
+  "order": [
+    "633a3625-3dd8-4f42-813a-d52e801ef4c1",
+    "1efd7b22-d283-44ed-b84c-b71275246da9",
+    "19208d5c-48b5-456e-801c-47db4a826c2a",
+    "9bf497a3-acce-4439-be7b-6a72dd787475",
+    "19485555-0f6e-45c3-a8d8-5e07febb807d"
+  ],
+  "strokes": [
+    {
+      "id": "633a3625-3dd8-4f42-813a-d52e801ef4c1",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.4666654452851621,
+        0.6339238336258622,
+        0.6112617481633476,
+        0.636362708681987
+      ],
+      "control": [
+        0.5389635967242548,
+        0.6351432711539247
+      ],
+      "appearAt": 88.727
+    },
+    {
+      "id": "1efd7b22-d283-44ed-b84c-b71275246da9",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "triangle",
+      "bounds": [
+        0.6351428100324277,
+        0.6552716437405608,
+        0.690471392191708,
+        0.7058961590268991
+      ],
+      "appearAt": 89.865
+    },
+    {
+      "id": "19208d5c-48b5-456e-801c-47db4a826c2a",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "arrow",
+      "bounds": [
+        0.890002381693934,
+        0.1849769378341973,
+        0.947428686587399,
+        0.26483734029960404
+      ],
+      "control": [
+        0.9187155341406665,
+        0.22490713906690069
+      ],
+      "appearAt": 95.137
+    },
+    {
+      "id": "9bf497a3-acce-4439-be7b-6a72dd787475",
+      "color": "#ed7f35",
+      "fillColor": "#ed5e33",
+      "opacity": 1,
+      "outlineEnabled": true,
+      "fillEnabled": false,
+      "width": 4,
+      "kind": "rect",
+      "bounds": [
+        0.43010644339812765,
+        0.719713049512225,
+        0.9444973709763113,
+        0.9771827421527409
+      ],
+      "appearAt": 95.818
+    },
+    {
+      "id": "19485555-0f6e-45c3-a8d8-5e07febb807d",
+      "kind": "text",
+      "bounds": [
+        0.5710935639301613,
+        0.7705212457651335,
+        0.9015712438099972,
+        0.8306894125921226
+      ],
+      "opacity": 1,
+      "text": "Market Garden",
+      "fontFamily": "Arial Black",
+      "fontSize": 30,
+      "color": "#0b32f4",
+      "appearAt": 98.379
+    }
+  ],
+  "effect": "appear",
+  "unit": "one-stroke",
+  "showTimelineText": false,
+  "timelineTextMode": "progressive",
+  "timelineTextPosition": null,
+  "pointCues": [
+    {
+      "entryId": "2992ae27-6116-4145-ba0e-34f9623220de",
+      "strokeIds": [
+        "633a3625-3dd8-4f42-813a-d52e801ef4c1",
+        "1efd7b22-d283-44ed-b84c-b71275246da9"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位 · 图中已知信息-定位词（已给地标）",
+      "text": "To the east of those is the marsh area which attracts a great many migrant birds.",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "f4bd1e90-c95c-4394-aa9d-4f61c17ba23d",
+      "strokeIds": [
+        "19208d5c-48b5-456e-801c-47db4a826c2a",
+        "9bf497a3-acce-4439-be7b-6a72dd787475"
+      ],
+      "mode": "sequential",
+      "label": "听中-方位 · 特殊-形状",
+      "text": "In the south-eastern corner, ",
+      "showOnTimeline": true
+    },
+    {
+      "entryId": "5c210b0d-bbb5-4d39-9ac3-9bbc7da566b7",
+      "strokeIds": [
+        "19485555-0f6e-45c3-a8d8-5e07febb807d"
+      ],
+      "mode": "sequential",
+      "label": "(填空型地图) 答案句",
+      "text": "is our Market Garden area, growing vegetables and flowers.",
+      "showOnTimeline": true
+    }
+  ]
+}
