@@ -1,0 +1,145 @@
+16-3-2
+话题分类：未分类
+Questions 15-20
+What information does Megan give about each of the following job opportunities?
+Choose SIX answers from the box and write the correct letter, A-H, next to questions 15-20.
+
+
+15 Fresh food commercial manager
+16 Agronomist
+17 Fresh produce buyer
+18 Garden centre sales manager
+19 Tree technician
+20 Farm worker
+
+Information
+A. not a permanent job
+B. involves leading a team
+C. experience not essential
+D. intensive work but also fun
+E. chance to earn more through overtime
+F. chance for rapid promotion
+G. accommodation available
+H. local travel involved
+
+话题分类：未分类
+正确选项：
+Q15 D
+Q16 F
+Q17 A
+Q18 H
+Q19 C
+Q20 G
+
+Q15 存疑：未标记
+Q15 答案句：[Q15答案句:D： intensive work but also fun, past-paced = intensive,play hard = fun] They operate in a very fast-paced environment with low profit margins – the staff there work hard, but they play hard as well, so if you've a sociable personality this may be for you.
+判断理由 / 干扰项：
+其他讲解备注：
+题干词：原词重现
+选项同义替换：fast-paced → intensive · D（近义词/平行替换）
+选项同义替换：but they play hard → but also fun · D（近义词/平行替换）
+本题原文：(Q15（Matching）) Now let me tell you about some of the exciting jobs that we have on our books right now.
+One is for a fresh food commercial manager.
+Our client here is a very large fresh food producer supplying a range of top supermarkets.
+[Q15答案句:D： intensive work but also fun, past-paced = intensive,play hard = fun] They operate in a very fast-paced environment with low profit margins – the staff there work hard, but they play hard as well, so if you've a sociable personality this may be for you.
+
+Q16 存疑：未标记
+Q16 答案句：[Q16答案句F： chance for rapid promotion, 晋升的表达] There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.
+判断理由 / 干扰项：
+其他讲解备注：
+题干词：原词重现
+选项同义替换：opportunities → chance · F（近义词/平行替换）
+选项同义替换：quickly → rapid · F（近义词/平行替换）
+选项同义替换：make one's way up the career ladder → promotion · F（解释型）
+本题原文：(Q16) We have an exciting post as an agronomist advising farmers on issues such as crop nutrition, protection against pests, and the latest legislation on farming and agricultural practices.
+[Q16答案句F： chance for rapid promotion, 晋升的表达] There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.
+
+Q17 存疑：未标记
+Q17 答案句：(Q17) [Q17答案句A：] A leading supermarket is looking for a fresh produce buyer who is available for a 12-month maternity cover contract.
+判断理由 / 干扰项：
+其他讲解备注：
+题干词：原词重现
+选项同义替换：a 12-month maternity cover contract → not a permanent job · A（反向替换、解释型）
+干扰项所在句：You need to have experience in administration, planning and buying in the fresh produce industry, and in return will receive a very competitive salary.
+干扰方式备注：
+干扰项：competitive salary → E · chance to earn more（含义相近，但其他部分不符合（偷换概念））
+本题原文：(Q17) [Q17答案句A： 12-month contract = not permanent 非永久的工作] A leading supermarket is looking for a fresh produce buyer who is available for a 12-month maternity cover contract.
+[Q17干扰项：可能选成E， 因为 competitive salary 会误导成 earn more] You need to have experience in administration, planning and buying in the fresh produce industry, and in return will receive a very competitive salary.
+
+Q18 存疑：未标记
+Q18 答案句：[Q18答案句] You will be visiting centres in the region to ensure their high levels of customer service are maintained.
+判断理由 / 干扰项：
+其他讲解备注：
+题干原词语序调换：sales manager for a chain of garden centres.
+选项同义替换：visit ... in the region → local travel · H（解释型）
+干扰项所在句：[Q 18干扰项G？] This post is only suitable for someone who is prepared to live in the region.
+干扰方式备注：
+干扰项：who is prepared to live in the region → G · accommodation（含义相近，但其他部分不符合（偷换概念））
+本题原文：(Q18) We have also received a request for a sales manager for a chain of garden centres.
+[Q18答案句： you'll be visiting xxx = local travel involved] You will be visiting centres in the region to ensure their high levels of customer service are maintained.
+[Q 18干扰项G？ live there 就想选accommodation 不对] This post is only suitable for someone who is prepared to live in the region.
+
+Q19 存疑：未标记
+Q19 答案句：[Q19答案句C： 一年经验优先， but company 也 might consider刚结束training的人， 所以➡️experience not essential] A year's experience would be preferred but the company might be prepared to consider someone who has just completed an appropriate training course.
+判断理由 / 干扰项：
+其他讲解备注：
+题干词：原词重现
+本题原文：(Q19) There is also a vacancy for a tree technician to carry out tree cutting, forestry and conservation work.
+Candidates must have a clean driving licence and have training in safety procedures.
+[Q19答案句C： 一年经验优先， but company 也 might consider刚结束training的人， 所以➡️experience not essential] A year's experience would be preferred but the company might be prepared to consider someone who has just completed an appropriate training course.
+
+Q20 存疑：未标记
+Q20 答案句：[Q20答案句G： possibility to rent cottage = accommodation 上下义替换。      至于为啥不是E earn more : through Overtime加班， 没提及加班的事] Perks of the job include the possibility of renting a small cottage on the estate, and the chance to earn a competitive salary.
+判断理由 / 干扰项：
+其他讲解备注：学生可能认为 available表示100%， possibility只是一种可能性不是100%，所以不能选G。
+解释： 从各自主体出发， 举例：汽车牌照+摇号。 gov角度觉得牌照是available的，没不让你买车，但消费者角度， 确实是有possibility能得到牌照的。 
+题干词：原词重现
+选项同义替换：a small cottage on the estate → accommodation · G（近义词/平行替换）
+选项同义替换：the possibility of renting ... → available · G（解释型）
+干扰项所在句： and the chance to earn a competitive salary.
+[Q20可能干扰项H： 听到需要driver license，就觉得需要 local travel，其实需要的是tractor 拖拉机， 而且这俩也没啥关系] A driving licence and tractor driving experience are essential.
+干扰方式备注：
+干扰项：the chance to earn a competitive salary. → E · chance（选项中原词重现）
+干扰项：A driving licence → H · local travel（含义相近，但其他部分不符合（偷换概念））
+干扰项：tractor driving experience are essential. → C · experience（选项中原词重现）
+本题原文：(Q20) Finally, we have a position for a farm worker.
+This will involve a wide range of farm duties including crop sowing and harvesting, machine maintenance and animal care.
+[Q20答案句G： possibility to rent cottage = accommodation 上下义替换。      至于为啥不是E earn more : through Overtime加班， 没提及加班的事] Perks of the job include the possibility of renting a small cottage on the estate, and the chance to earn a competitive salary.
+[Q20可能干扰项H： 听到需要driver license，就觉得需要 local travel，其实需要的是tractor 拖拉机， 而且这俩也没啥关系] A driving licence and tractor driving experience are essential.
+
+整套原文：
+(Q11&12（多选）) Hello everyone.
+My name's Megan Baker and I'm a recruitment consultant at AVT Recruitment specialists.
+Now, our company specialises in positions that involve working in the agriculture and horticulture sectors, so that's fresh food production, garden and park maintenance and so on.
+And these sectors do provide some very special career opportunities.
+[Q11&12答案句C： flexible 工作机会] For a start, they often offer opportunities for those who don't want to be stuck with a 40-hour week, but need to juggle work with other responsibilities such as child care – and this is very important for many of our recruits.
+[Q11&12干扰项E： 排除， cannot guarantee] Some people like working in a rural setting, surrounded by plants and trees instead of buildings, although we can't guarantee that.
+[Q11&12答案句A： healthy lifestyle = active] But there are certainly health benefits, especially in jobs where you're not sitting all day looking at a screen, a big plus for many people.
+[Q11&12干扰项B： 高于平均薪资：排除：although ... variety] Salaries can sometimes be good too, although there's a lot of variety here.
+[Q11&12干扰项D： 出国工作机会，排除：depend on job] And you may have the opportunity in some types of jobs for travel overseas, although that obviously depends on the job, and not everyone is keen to do it.
+(Q13&14) Of course, working outdoors does have its challenges.
+[Q13&14答案句C： difficult weather conditions] It's fine in summer, but can be extremely unpleasant when it's cold and windy.
+[Q13&14干扰项E： physical fitness：排除：that's not as important] You may need to be pretty fit for some jobs, though with modern technology that's not as important as it once was.
+[Q13&14干扰项A： increasing risk，排除： fewer work accident] And standards of health and safety are much higher now than they used to be, so there are fewer work-related accidents.
+[Q13&14答案句B： remote = quiet] But if you like a lively city environment surrounded by lots of people, these jobs are probably not for you – they're often in pretty remote areas.
+[Q13&14干扰项D： cost of housing,首先cost没提及， 其次， 就算提到了housing， 最后都turns out fine] And some people worry about finding a suitable place to live, but in our experience, this usually turns out fine.
+(Q15（Matching）) Now let me tell you about some of the exciting jobs that we have on our books right now.
+One is for a fresh food commercial manager.
+Our client here is a very large fresh food producer supplying a range of top supermarkets.
+[Q15答案句:D： intensive work but also fun, past-paced = intensive,play hard = fun] They operate in a very fast-paced environment with low profit margins – the staff there work hard, but they play hard as well, so if you've a sociable personality this may be for you.
+(Q16) We have an exciting post as an agronomist advising farmers on issues such as crop nutrition, protection against pests, and the latest legislation on farming and agricultural practices.
+[Q16答案句F： chance for rapid promotion, 晋升的表达] There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.
+(Q17) [Q17答案句A： 12-month contract = not permanent 非永久的工作] A leading supermarket is looking for a fresh produce buyer who is available for a 12-month maternity cover contract.
+[Q17干扰项：可能选成E， 因为 competitive salary 会误导成 earn more] You need to have experience in administration, planning and buying in the fresh produce industry, and in return will receive a very competitive salary.
+(Q18) We have also received a request for a sales manager for a chain of garden centres.
+[Q18答案句： you'll be visiting xxx = local travel involved] You will be visiting centres in the region to ensure their high levels of customer service are maintained.
+[Q 18干扰项G？ live there 就想选accommodation 不对] This post is only suitable for someone who is prepared to live in the region.
+(Q19) There is also a vacancy for a tree technician to carry out tree cutting, forestry and conservation work.
+Candidates must have a clean driving licence and have training in safety procedures.
+[Q19答案句C： 一年经验优先， but company 也 might consider刚结束training的人， 所以➡️experience not essential] A year's experience would be preferred but the company might be prepared to consider someone who has just completed an appropriate training course.
+(Q20) Finally, we have a position for a farm worker.
+This will involve a wide range of farm duties including crop sowing and harvesting, machine maintenance and animal care.
+[Q20答案句G： possibility to rent cottage = accommodation 上下义替换。      至于为啥不是E earn more : through Overtime加班， 没提及加班的事] Perks of the job include the possibility of renting a small cottage on the estate, and the chance to earn a competitive salary.
+[Q20可能干扰项H： 听到需要driver license，就觉得需要 local travel，其实需要的是tractor 拖拉机， 而且这俩也没啥关系] A driving licence and tractor driving experience are essential.
+--- JISELLE MATCHING DATA V1 ---
+{"id":"matching-f17ce73b-ff1e-4cfa-99bb-7e117298e062","index":"16-3-2","part":2,"title":"","question":"What information does Megan give about each of the following job opportunities?","questionNumbers":[15,16,17,18,19,20],"stemTitle":"","optionTitle":"Information","stems":[{"id":15,"text":"Fresh food commercial manager"},{"id":16,"text":"Agronomist"},{"id":17,"text":"Fresh produce buyer"},{"id":18,"text":"Garden centre sales manager"},{"id":19,"text":"Tree technician"},{"id":20,"text":"Farm worker"}],"options":[{"id":"A","text":"not a permanent job","strokes":[]},{"id":"B","text":"involves leading a team","strokes":[]},{"id":"C","text":"experience not essential","strokes":[]},{"id":"D","text":"intensive work but also fun","strokes":[]},{"id":"E","text":"chance to earn more through overtime","strokes":[]},{"id":"F","text":"chance for rapid promotion","strokes":[]},{"id":"G","text":"accommodation available","strokes":[]},{"id":"H","text":"local travel involved","strokes":[]}],"answers":{"15":"D","16":"F","17":"A","18":"H","19":"C","20":"G"},"attempts":{},"notes":{"15":{"evidence":"[Q15答案句:D： intensive work but also fun, past-paced = intensive,play hard = fun] They operate in a very fast-paced environment with low profit margins – the staff there work hard, but they play hard as well, so if you've a sociable personality this may be for you.","reason":"","teaching":"","transcript":"(Q15（Matching）) Now let me tell you about some of the exciting jobs that we have on our books right now.\nOne is for a fresh food commercial manager.\nOur client here is a very large fresh food producer supplying a range of top supermarkets.\n[Q15答案句:D： intensive work but also fun, past-paced = intensive,play hard = fun] They operate in a very fast-paced environment with low profit margins – the staff there work hard, but they play hard as well, so if you've a sociable personality this may be for you.","stemRepeated":true,"stemParaphrased":false,"stemParaphrases":[""],"evidenceFormats":[{"start":103,"end":113,"kind":"underline"},{"start":103,"end":113,"kind":"underline"},{"start":179,"end":197,"kind":"underline"}],"optionParaphrases":[{"source":"fast-paced","option":"D","target":"intensive","type":"3ff272bb-5a7b-412b-99ea-6bfbfd27a7b7"},{"source":"but they play hard","option":"D","target":"but also fun","type":"3ff272bb-5a7b-412b-99ea-6bfbfd27a7b7"}]},"16":{"evidence":"[Q16答案句F： chance for rapid promotion, 晋升的表达] There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.","reason":"","teaching":"","transcript":"(Q16) We have an exciting post as an agronomist advising farmers on issues such as crop nutrition, protection against pests, and the latest legislation on farming and agricultural practices.\n[Q16答案句F： chance for rapid promotion, 晋升的表达] There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.","stemRepeated":true,"evidenceFormats":[{"start":60,"end":73,"kind":"underline"},{"start":98,"end":105,"kind":"underline"},{"start":106,"end":141,"kind":"underline"}],"optionParaphrases":[{"source":"opportunities","option":"F","target":"chance","type":"3ff272bb-5a7b-412b-99ea-6bfbfd27a7b7","wordSelection":{"text":"chance for rapid promotion","indices":[0]}},{"source":"quickly","option":"F","target":"rapid","type":"3ff272bb-5a7b-412b-99ea-6bfbfd27a7b7","wordSelection":{"text":"chance for rapid promotion","indices":[2]}},{"source":"make one's way up the career ladder","option":"F","target":"promotion","type":"e19a92c1-45f3-48d5-b5b3-9ba27c795ce3","wordSelection":{"text":"chance for rapid promotion","indices":[3]}}]},"17":{"evidence":"(Q17) [Q17答案句A：] A leading supermarket is looking for a fresh produce buyer who is available for a 12-month maternity cover contract.","reason":"","teaching":"","transcript":"(Q17) [Q17答案句A： 12-month contract = not permanent 非永久的工作] A leading supermarket is looking for a fresh produce buyer who is available for a 12-month maternity cover contract.\n[Q17干扰项：可能选成E， 因为 competitive salary 会误导成 earn more] You need to have experience in administration, planning and buying in the fresh produce industry, and in return will receive a very competitive salary.","transcriptFormats":[{"start":97,"end":117,"kind":"highlight"}],"stemRepeated":true,"evidenceFormats":[{"start":97,"end":132,"kind":"underline"}],"optionParaphrases":[{"source":"a 12-month maternity cover contract","option":"A","target":"not a permanent job","typeIds":["2460e7a4-256f-4c80-8ced-36144267cf2a","e19a92c1-45f3-48d5-b5b3-9ba27c795ce3"],"wordSelection":{"text":"not a permanent job","indices":[0,1,2,3]}}],"hasDistractor":true,"distractorSentenceFormats":[],"distractorSentence":"You need to have experience in administration, planning and buying in the fresh produce industry, and in return will receive a very competitive salary.","stemReordered":false,"distractorEntries":[{"source":"competitive salary","option":"E","target":"chance to earn more","type":"00b19048-f79f-4a69-ac99-de26cdce192b","wordSelection":{"text":"chance to earn more through overtime","indices":[0,1,2,3]},"distractorWordMark":{"mode":"strike","text":"chance to earn more through overtime","indices":[4,5]}}]},"18":{"evidence":"[Q18答案句] You will be visiting centres in the region to ensure their high levels of customer service are maintained.","reason":"","teaching":"","transcript":"(Q18) We have also received a request for a sales manager for a chain of garden centres.\n[Q18答案句： you'll be visiting xxx = local travel involved] You will be visiting centres in the region to ensure their high levels of customer service are maintained.\n[Q 18干扰项G？ live there 就想选accommodation 不对] This post is only suitable for someone who is prepared to live in the region.","evidenceFormats":[],"stemRepeated":false,"stemParaphrased":false,"stemParaphrases":["原词语序调换 "],"optionParaphrases":[{"source":"visit ... in the region","option":"H","target":"local travel","type":"e19a92c1-45f3-48d5-b5b3-9ba27c795ce3","wordSelection":{"text":"local travel involved","indices":[0,1]}}],"hasDistractor":true,"distractorSentence":"[Q 18干扰项G？] This post is only suitable for someone who is prepared to live in the region.","stemReordered":true,"stemReorderRemarks":["sales manager for a chain of garden centres."],"distractorSentenceFormats":[],"distractorEntries":[{"source":"who is prepared to live in the region","option":"G","target":"accommodation","type":"00b19048-f79f-4a69-ac99-de26cdce192b","wordSelection":{"text":"accommodation available","indices":[0]},"distractorWordMark":{"mode":"strike","text":"accommodation available","indices":[1]}}]},"19":{"evidence":"[Q19答案句C： 一年经验优先， but company 也 might consider刚结束training的人， 所以➡️experience not essential] A year's experience would be preferred but the company might be prepared to consider someone who has just completed an appropriate training course.","reason":"","teaching":"","transcript":"(Q19) There is also a vacancy for a tree technician to carry out tree cutting, forestry and conservation work.\nCandidates must have a clean driving licence and have training in safety procedures.\n[Q19答案句C： 一年经验优先， but company 也 might consider刚结束training的人， 所以➡️experience not essential] A year's experience would be preferred but the company might be prepared to consider someone who has just completed an appropriate training course.","transcriptFormats":[{"start":36,"end":51,"kind":"underline"},{"start":287,"end":434,"kind":"highlight"}],"stemRepeated":true},"20":{"evidence":"[Q20答案句G： possibility to rent cottage = accommodation 上下义替换。      至于为啥不是E earn more : through Overtime加班， 没提及加班的事] Perks of the job include the possibility of renting a small cottage on the estate, and the chance to earn a competitive salary.","reason":"","teaching":"学生可能认为 available表示100%， possibility只是一种可能性不是100%，所以不能选G。\n解释： 从各自主体出发， 举例：汽车牌照+摇号。 gov角度觉得牌照是available的，没不让你买车，但消费者角度， 确实是有possibility能得到牌照的。 ","transcript":"(Q20) Finally, we have a position for a farm worker.\nThis will involve a wide range of farm duties including crop sowing and harvesting, machine maintenance and animal care.\n[Q20答案句G： possibility to rent cottage = accommodation 上下义替换。      至于为啥不是E earn more : through Overtime加班， 没提及加班的事] Perks of the job include the possibility of renting a small cottage on the estate, and the chance to earn a competitive salary.\n[Q20可能干扰项H： 听到需要driver license，就觉得需要 local travel，其实需要的是tractor 拖拉机， 而且这俩也没啥关系] A driving licence and tractor driving experience are essential.","stemRepeated":true,"teachingFormats":[],"optionParaphrases":[{"source":"a small cottage on the estate","option":"G","target":"accommodation","typeIds":["3ff272bb-5a7b-412b-99ea-6bfbfd27a7b7"],"wordSelection":{"text":"accommodation available","indices":[0]}},{"source":"the possibility of renting ...","option":"G","target":"available","typeIds":["e19a92c1-45f3-48d5-b5b3-9ba27c795ce3"],"wordSelection":{"text":"accommodation available","indices":[1]}}],"hasDistractor":true,"distractorSentence":" and the chance to earn a competitive salary.\n[Q20可能干扰项H： 听到需要driver license，就觉得需要 local travel，其实需要的是tractor 拖拉机， 而且这俩也没啥关系] A driving licence and tractor driving experience are essential.","distractorSentenceFormats":[],"distractorEntries":[{"source":"the chance to earn a competitive salary.","option":"E","target":"chance","type":"8d6cf402-a77e-4f3b-808a-383f4dd4f9b0","wordSelection":{"text":"chance to earn more through overtime","indices":[0]},"distractorWordMark":{"mode":"repeat","text":"chance to earn more through overtime","indices":[0]}},{"source":"A driving licence","option":"H","target":"local travel","type":"00b19048-f79f-4a69-ac99-de26cdce192b","wordSelection":{"text":"local travel involved","indices":[0,1]},"distractorWordMark":{"mode":"strike","text":"local travel involved","indices":[2]}},{"source":"tractor driving experience are essential.","option":"C","target":"experience","type":"8d6cf402-a77e-4f3b-808a-383f4dd4f9b0","wordSelection":{"text":"experience not essential","indices":[0]},"distractorWordMark":{"mode":"repeat","text":"experience not essential","indices":[0]}}]}},"transcript":"(Q11&12（多选）) Hello everyone.\nMy name's Megan Baker and I'm a recruitment consultant at AVT Recruitment specialists.\nNow, our company specialises in positions that involve working in the agriculture and horticulture sectors, so that's fresh food production, garden and park maintenance and so on.\nAnd these sectors do provide some very special career opportunities.\n[Q11&12答案句C： flexible 工作机会] For a start, they often offer opportunities for those who don't want to be stuck with a 40-hour week, but need to juggle work with other responsibilities such as child care – and this is very important for many of our recruits.\n[Q11&12干扰项E： 排除， cannot guarantee] Some people like working in a rural setting, surrounded by plants and trees instead of buildings, although we can't guarantee that.\n[Q11&12答案句A： healthy lifestyle = active] But there are certainly health benefits, especially in jobs where you're not sitting all day looking at a screen, a big plus for many people.\n[Q11&12干扰项B： 高于平均薪资：排除：although ... variety] Salaries can sometimes be good too, although there's a lot of variety here.\n[Q11&12干扰项D： 出国工作机会，排除：depend on job] And you may have the opportunity in some types of jobs for travel overseas, although that obviously depends on the job, and not everyone is keen to do it.\n(Q13&14) Of course, working outdoors does have its challenges.\n[Q13&14答案句C： difficult weather conditions] It's fine in summer, but can be extremely unpleasant when it's cold and windy.\n[Q13&14干扰项E： physical fitness：排除：that's not as important] You may need to be pretty fit for some jobs, though with modern technology that's not as important as it once was.\n[Q13&14干扰项A： increasing risk，排除： fewer work accident] And standards of health and safety are much higher now than they used to be, so there are fewer work-related accidents.\n[Q13&14答案句B： remote = quiet] But if you like a lively city environment surrounded by lots of people, these jobs are probably not for you – they're often in pretty remote areas.\n[Q13&14干扰项D： cost of housing,首先cost没提及， 其次， 就算提到了housing， 最后都turns out fine] And some people worry about finding a suitable place to live, but in our experience, this usually turns out fine.\n(Q15（Matching）) Now let me tell you about some of the exciting jobs that we have on our books right now.\nOne is for a fresh food commercial manager.\nOur client here is a very large fresh food producer supplying a range of top supermarkets.\n[Q15答案句:D： intensive work but also fun, past-paced = intensive,play hard = fun] They operate in a very fast-paced environment with low profit margins – the staff there work hard, but they play hard as well, so if you've a sociable personality this may be for you.\n(Q16) We have an exciting post as an agronomist advising farmers on issues such as crop nutrition, protection against pests, and the latest legislation on farming and agricultural practices.\n[Q16答案句F： chance for rapid promotion, 晋升的表达] There are good opportunities for the right person to quickly make their way up the career ladder, but a deep knowledge of the agricultural sector is expected of applicants.\n(Q17) [Q17答案句A： 12-month contract = not permanent 非永久的工作] A leading supermarket is looking for a fresh produce buyer who is available for a 12-month maternity cover contract.\n[Q17干扰项：可能选成E， 因为 competitive salary 会误导成 earn more] You need to have experience in administration, planning and buying in the fresh produce industry, and in return will receive a very competitive salary.\n(Q18) We have also received a request for a sales manager for a chain of garden centres.\n[Q18答案句： you'll be visiting xxx = local travel involved] You will be visiting centres in the region to ensure their high levels of customer service are maintained.\n[Q 18干扰项G？ live there 就想选accommodation 不对] This post is only suitable for someone who is prepared to live in the region.\n(Q19) There is also a vacancy for a tree technician to carry out tree cutting, forestry and conservation work.\nCandidates must have a clean driving licence and have training in safety procedures.\n[Q19答案句C： 一年经验优先， but company 也 might consider刚结束training的人， 所以➡️experience not essential] A year's experience would be preferred but the company might be prepared to consider someone who has just completed an appropriate training course.\n(Q20) Finally, we have a position for a farm worker.\nThis will involve a wide range of farm duties including crop sowing and harvesting, machine maintenance and animal care.\n[Q20答案句G： possibility to rent cottage = accommodation 上下义替换。      至于为啥不是E earn more : through Overtime加班， 没提及加班的事] Perks of the job include the possibility of renting a small cottage on the estate, and the chance to earn a competitive salary.\n[Q20可能干扰项H： 听到需要driver license，就觉得需要 local travel，其实需要的是tractor 拖拉机， 而且这俩也没啥关系] A driving licence and tractor driving experience are essential.","createdAt":"2026-12-11T06:22:13.642Z","topicCategory":"","topicUpdatedAt":"2026-12-11T06:40:17.725Z","answerRaw":"15. D16. F17. A 18. H19. C;c;20. G;g;","cloud":{"questions":{"sha":"43b28d1b147a61c5fe1089287cfe3ac3f130cb01","path":"16-3-2 匹配题 题目原文.txt"},"answers":{"sha":"8fdb986f5867ca3999396db2df6ece7617805ccc","path":"16-3-2 匹配题 答案词.txt"}},"teacherVocabulary":[{"id":"8f371c15-2bd3-4f96-822b-479247f6bd27","q":16,"target":"transcript","start":37,"end":47,"term":"agronomist","location":"原文核对","meaning":"/əˈɡrɒnəmɪst/ n.农学家","root":""}],"topicCatalog":["生物&环境类"],"matchingTypes":[{"id":"3ff272bb-5a7b-412b-99ea-6bfbfd27a7b7","name":"近义词/平行替换","deleted":false,"updated":1796975932590},{"id":"be536ca4-a21c-4c7b-bca9-60c4bbc20735","name":"上下义替换","deleted":false,"updated":1796975938926},{"id":"2460e7a4-256f-4c80-8ced-36144267cf2a","name":"反向替换","deleted":false,"updated":1796975945132},{"id":"e19a92c1-45f3-48d5-b5b3-9ba27c795ce3","name":"解释型","deleted":false,"updated":1796975954918}],"matchingDistractorTypes":[{"id":"8d6cf402-a77e-4f3b-808a-383f4dd4f9b0","name":"选项中原词重现","deleted":false,"updated":1797167350627},{"id":"00b19048-f79f-4a69-ac99-de26cdce192b","name":"含义相近，但其他部分不符合（偷换概念）","deleted":false,"updated":1797167367181}]}
