@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "data": {
+    "rows": 2,
+    "columns": 1,
+    "fields": {
+      "A:option": {
+        "text": "It has a good place to stop and rest",
+        "formats": [
+          {
+            "start": 23,
+            "end": 36,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "A:0:0": {
+        "text": "停下来、休息",
+        "formats": []
+      },
+      "B:option": {
+        "text": "It is suitable for all abilities.",
+        "formats": [
+          {
+            "start": 19,
+            "end": 22,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "B:0:0": {
+        "text": "ALL ",
+        "formats": []
+      },
+      "C:option": {
+        "text": "lt involves crossing a river.",
+        "formats": [
+          {
+            "start": 12,
+            "end": 20,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "C:0:0": {
+        "text": "穿过 河流",
+        "formats": []
+      },
+      "D:option": {
+        "text": "It demands a lot of skill.",
+        "formats": [
+          {
+            "start": 11,
+            "end": 25,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "D:0:0": {
+        "text": "很多技能",
+        "formats": []
+      },
+      "E:option": {
+        "text": "It may be closed in bad weather.",
+        "formats": [
+          {
+            "start": 3,
+            "end": 16,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "E:0:0": {
+        "text": "可能关闭、坏天气",
+        "formats": []
+      },
+      "F:option": {
+        "text": "It has some very narrow sections.",
+        "formats": [
+          {
+            "start": 17,
+            "end": 32,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "F:0:0": {
+        "text": "狭窄",
+        "formats": []
+      }
+    }
+  }
+}
