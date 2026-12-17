@@ -1,0 +1,111 @@
+13-4-2
+话题分类：未分类
+Questions 17-20
+What information does Annie give about skiing on each of the following mountain trails?
+Choose FOUR answers from the box and write the correct letter, A-F, next to questions 17-20.
+
+Mountain trails
+17 Highland Trail
+18 Pine Trail
+19 Stony Trail
+20 Loser's Trail
+
+Information
+A. It has a good place to stop and rest
+B. It is suitable for all abilities.
+C. lt involves crossing a river.
+D. It demands a lot of skill.
+E. It may be closed in bad weather.
+F. It has some very narrow sections.
+
+话题分类：未分类
+正确选项：
+Q17 B
+Q18 D
+Q19 A
+Q20 E
+
+Q17 存疑：未标记
+Q17 答案句：[Q17答案句] This trail's been designed to give first-timers an experience they'll enjoy regardless of their age or skill, but it's also ideal for experts to practise their technique.
+判断理由 / 干扰项：
+其他讲解备注：
+题干词：原词重现
+选项同义替换：regardless of their age or skill, but it's also ideal for experts to practise their technique. → suitable for all abilities · B（解释型）
+本题原文：(Q17（配对）) Now, let me tell you something about the different ski trails you can follow during your stay here.
+Highland Trail's directly accessible from where we are now.
+[Q17答案句] This trail's been designed to give first-timers an experience they'll enjoy regardless of their age or skill, but it's also ideal for experts to practise their technique.
+
+Q18 存疑：未标记
+Q18 答案句：[Q18答案句] But if you've fully mastered the techniques needed for hills, it's great fun.
+判断理由 / 干扰项：
+其他讲解备注：
+题干词：原词重现
+选项同义替换：But if you've fully mastered the techniques needed for hills, it's great fun. → demands a lot of skill · D（反向替换）
+本题原文：(Q18) Then there's Pine Trail ... if you're nervous about skiing, leave this one to the experts!
+You follow a steep valley looking right down on the river below - scary!
+[Q18答案句] But if you've fully mastered the techniques needed for hills, it's great fun.
+
+Q19 存疑：未标记
+Q19 答案句：[Q19答案句] There's a shelter half-way where you can sit and take a break and enjoy the afternoon sunshine.
+判断理由 / 干扰项：
+其他讲解备注：
+题干词：原词重现
+选项同义替换：shelter → place · A（近义词/平行替换）
+选项同义替换：where you can sit and take a break and enjoy the afternoon sunshine → rest · A（解释型）
+本题原文：(Q19) Stony Trail's a good choice once you've got a general idea of the basics.
+There are one or two tricky sections, but nothing too challenging.
+[Q19答案句] There's a shelter half-way where you can sit and take a break and enjoy the afternoon sunshine.
+
+Q20 存疑：未标记
+Q20 答案句：[Q20答案句] This starts off following a gentle river valley but the last part is quite exposed so the snow conditions can be challenging - if it's snowing or windy, check with us before you set out to make sure the trail's open that day.
+判断理由 / 干扰项：
+其他讲解备注：
+题干词：原词重现
+选项同义替换：if → may be · E（反向替换、解释型）
+选项同义替换：it's snowing or windy, check with us before you set out to make sure the trail's open that day. → may be closed · E（反向替换、解释型）
+本题原文：(Q20) And finally, Loser's Trail.
+[Q20答案句] This starts off following a gentle river valley but the last part is quite exposed so the snow conditions can be challenging - if it's snowing or windy, check with us before you set out to make sure the trail's open that day.
+Right, so now if you'd like to follow me, we'll get started ...
+
+整套原文：
+(Q11（单选）) Hi everyone, welcome to the Snow Centre. My name's Annie. I hope you enjoyed the bus trip from the airport - we've certainly got plenty of snow today!
+Well, you've come to New Zealand's premier snow and ski centre, and we've a whole load of activities for you during your week here.
+[原词定位词 cross-country skiing] Most visitors come here for the cross-country skiing, where you're on fairly flat ground for most of the time, rather than going down steep mountain sides.
+[Q11答案句A：leave these and go off your own = get away 解释 ➕ 态度词recommend回应（not to be missed）] There are marked trails, but you can also leave these and go off on your own and that's an experience not to be missed.
+[❌Q11干扰项C， 偷换概念，按你自己速度来 不等于 slow speed。    ❌Q11干扰项B，否定原文， you can enjoy ...] You can go at your own speed - it's great aerobic exercise if you really push yourself,&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ｜&nbsp; &nbsp; or if you prefer you can just glide gently along and enjoy the beautiful scenery.
+(Q12) [题干定位词 dog-sled trip] This afternoon, you'll be going on a dog-sled trip.
+[下文them，代词指代 本句提过的dogs] You may have seen our dogs on TV recently racing in the winter sled festival.
+[Q12答案句B 解释： if you want, you can have ... team = anyone can。 ➕ ❗️ 代词指代！！them - 上文提到过的dogs] If you want, you can have your own team for the afternoon and learn how to drive them, following behind our leader on the trail.
+[✅A/C 未提及] Or if you'd prefer, you can just sit back in the sled and enjoy the ride as a passenger.
+(Q13) [题干定位词 原词 team relay event] At the weekend, we have the team relay event, and you're all welcome to join in.
+[❌Q13干扰项C， teacher会参加，没说is led by teacher - 偷换概念] We have a local school coming along, and a lot of the teachers are taking part too.
+[✅Q13答案句A everyone = all， 近义词， 加语境 participation 是 main focus] Participation rather than winning is the main focus, and there's a medal for everyone who takes part.
+[❌Q13干扰项B，提到4，但是是4圈 4 laps，] Participants are in teams of two to four, and each team must complete four laps of the course.
+(Q14) [定位词 snow-shoe] For your final expedition, you'll head off to Mount Frenner wearing a pair of special snow shoes which allow you to walk on top of the snow.
+[❌Q14干扰项A、 mine出现了，但否定原文 - though + few] This is an area where miners once searched for gold, though there are very few traces of their work left now.
+[❌Q14干扰项B flowers出现，但没提unusual的事儿，偷换概念] When the snow melts in summer, the mountain slopes are carpeted in flowers and plants.
+[✅Q14答案句C， summit顶峰= top of a mountain 近义词] It's a long ascent（/əˈsent/&nbsp; n
+(Q15) [题干定位词 spend the night = accommodation] You'll spend the night in our hut half-way up the mountain.
+[题干动词 include 出现] That's included in your package for the stay.
+[✅Q15答案句A drinking water= water for drinking] It's got cooking facilities, firewood and water for drinking.
+For washing, we recommend you use melted snow, though, to conserve supplies.
+[❌Q15干扰项B关键词luggage出现，但要收费] We can take your luggage up on our snowmobile for you for just ten dollars a person.
+[❌Q15干扰项C：  仅有cooking facilities， meal得自己带] The hut has cooking facilities so you can make a hot meal in the evening and morning, but you need to take your own food.
+(Q16) The weather on Mount Frenner can be very stormy. Frenner
+[✅Q16答案句B：stay in = wait] In that case, stay in the hut - generally the storms don't last long.
+[❌Q16干扰项A， 未提及， 关于bus 只是说也不会运行而已。] Don't stress about getting back here to the centre in time to catch the airport bus - they'll probably not be running anyway.
+[❌Q16干扰项C，否定， only use ... real emergency] We do have an emergency locator beacon in the hut but only use that if it's a real emergency, like if someone's ill or injured.
+(Q17（配对）) Now, let me tell you something about the different ski trails you can follow during your stay here.
+Highland Trail's directly accessible from where we are now.
+[Q17答案句] This trail's been designed to give first-timers an experience they'll enjoy regardless of their age or skill, but it's also ideal for experts to practise their technique.
+(Q18) Then there's Pine Trail ... if you're nervous about skiing, leave this one to the experts!
+You follow a steep valley looking right down on the river below - scary!
+[Q18答案句] But if you've fully mastered the techniques needed for hills, it's great fun.
+(Q19) Stony Trail's a good choice once you've got a general idea of the basics.
+There are one or two tricky sections, but nothing too challenging.
+[Q19答案句] There's a shelter half-way where you can sit and take a break and enjoy the afternoon sunshine.
+(Q20) And finally, Loser's Trail.
+[Q20答案句] This starts off following a gentle river valley but the last part is quite exposed so the snow conditions can be challenging - if it's snowing or windy, check with us before you set out to make sure the trail's open that day.
+Right, so now if you'd like to follow me, we'll get started ...
+--- JISELLE MATCHING DATA V1 ---
+{"index":"13-4-2","part":2,"title":"","topicCategory":"","question":"What information does Annie give about skiing on each of the following mountain trails?","questionNumbers":[17,18,19,20],"stemTitle":"Mountain trails","optionTitle":"Information","stems":[{"id":17,"text":"Highland Trail"},{"id":18,"text":"Pine Trail"},{"id":19,"text":"Stony Trail"},{"id":20,"text":"Loser's Trail"}],"options":[{"id":"A","text":"It has a good place to stop and rest","strokes":[]},{"id":"B","text":"It is suitable for all abilities.","strokes":[]},{"id":"C","text":"lt involves crossing a river.","strokes":[]},{"id":"D","text":"It demands a lot of skill.","strokes":[]},{"id":"E","text":"It may be closed in bad weather.","strokes":[]},{"id":"F","text":"It has some very narrow sections.","strokes":[]}],"answers":{"17":"B","18":"D","19":"A","20":"E"},"attempts":{},"notes":{"17":{"evidence":"[Q17答案句] This trail's been designed to give first-timers an experience they'll enjoy regardless of their age or skill, but it's also ideal for experts to practise their technique.","reason":"","teaching":"","transcript":"(Q17（配对）) Now, let me tell you something about the different ski trails you can follow during your stay here.\nHighland Trail's directly accessible from where we are now.\n[Q17答案句] This trail's been designed to give first-timers an experience they'll enjoy regardless of their age or skill, but it's also ideal for experts to practise their technique.","transcriptFormats":[{"start":110,"end":124,"kind":"underline"},{"start":255,"end":349,"kind":"highlight"}],"stemRepeated":true,"optionParaphrases":[{"source":"regardless of their age or skill, but it's also ideal for experts to practise their technique.","option":"B","target":"suitable for all abilities","typeIds":["e19a92c1-45f3-48d5-b5b3-9ba27c795ce3"],"remark":"","wordSelection":{"text":"It is suitable for all abilities.","indices":[2,3,4,5]}}]},"18":{"evidence":"[Q18答案句] But if you've fully mastered the techniques needed for hills, it's great fun.","reason":"","teaching":"","transcript":"(Q18) Then there's Pine Trail ... if you're nervous about skiing, leave this one to the experts!\nYou follow a steep valley looking right down on the river below - scary!\n[Q18答案句] But if you've fully mastered the techniques needed for hills, it's great fun.","transcriptFormats":[{"start":19,"end":29,"kind":"underline"},{"start":179,"end":256,"kind":"highlight"}],"stemRepeated":true,"optionParaphrases":[{"source":"But if you've fully mastered the techniques needed for hills, it's great fun.","option":"D","target":"demands a lot of skill","typeIds":["2460e7a4-256f-4c80-8ced-36144267cf2a"],"remark":"","wordSelection":{"text":"It demands a lot of skill.","indices":[1,2,3,4,5]}}]},"19":{"evidence":"[Q19答案句] There's a shelter half-way where you can sit and take a break and enjoy the afternoon sunshine.","reason":"","teaching":"","transcript":"(Q19) Stony Trail's a good choice once you've got a general idea of the basics.\nThere are one or two tricky sections, but nothing too challenging.\n[Q19答案句] There's a shelter half-way where you can sit and take a break and enjoy the afternoon sunshine.","transcriptFormats":[{"start":166,"end":173,"kind":"highlight"},{"start":183,"end":250,"kind":"highlight"}],"stemRepeated":true,"optionParaphrases":[{"source":"shelter","option":"A","target":"place","typeIds":["3ff272bb-5a7b-412b-99ea-6bfbfd27a7b7"],"remark":"","wordSelection":{"text":"It has a good place to stop and rest","indices":[4]}},{"source":"where you can sit and take a break and enjoy the afternoon sunshine","option":"A","target":"rest","typeIds":["e19a92c1-45f3-48d5-b5b3-9ba27c795ce3"],"remark":"","wordSelection":{"text":"It has a good place to stop and rest","indices":[8]}}]},"20":{"evidence":"[Q20答案句] This starts off following a gentle river valley but the last part is quite exposed so the snow conditions can be challenging - if it's snowing or windy, check with us before you set out to make sure the trail's open that day.","reason":"","teaching":"","transcript":"(Q20) And finally, Loser's Trail.\n[Q20答案句] This starts off following a gentle river valley but the last part is quite exposed so the snow conditions can be challenging - if it's snowing or windy, check with us before you set out to make sure the trail's open that day.\nRight, so now if you'd like to follow me, we'll get started ...","transcriptFormats":[{"start":128,"end":167,"kind":"highlight"},{"start":170,"end":173,"kind":"highlight"},{"start":173,"end":268,"kind":"highlight"}],"optionParaphrases":[{"source":"if","option":"E","target":"may be","typeIds":["2460e7a4-256f-4c80-8ced-36144267cf2a","e19a92c1-45f3-48d5-b5b3-9ba27c795ce3"],"remark":"","wordSelection":{"text":"It may be closed in bad weather.","indices":[1,2]}},{"source":"it's snowing or windy, check with us before you set out to make sure the trail's open that day.","option":"E","target":"may be closed","typeIds":["2460e7a4-256f-4c80-8ced-36144267cf2a","e19a92c1-45f3-48d5-b5b3-9ba27c795ce3"],"remark":"","wordSelection":{"text":"It may be closed in bad weather.","indices":[3,1,2]}}],"stemRepeated":true}},"transcript":"(Q11（单选）) Hi everyone, welcome to the Snow Centre. My name's Annie. I hope you enjoyed the bus trip from the airport - we've certainly got plenty of snow today!\nWell, you've come to New Zealand's premier snow and ski centre, and we've a whole load of activities for you during your week here.\n[原词定位词 cross-country skiing] Most visitors come here for the cross-country skiing, where you're on fairly flat ground for most of the time, rather than going down steep mountain sides.\n[Q11答案句A：leave these and go off your own = get away 解释 ➕ 态度词recommend回应（not to be missed）] There are marked trails, but you can also leave these and go off on your own and that's an experience not to be missed.\n[❌Q11干扰项C， 偷换概念，按你自己速度来 不等于 slow speed。    ❌Q11干扰项B，否定原文， you can enjoy ...] You can go at your own speed - it's great aerobic exercise if you really push yourself,&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ｜&nbsp; &nbsp; or if you prefer you can just glide gently along and enjoy the beautiful scenery.\n(Q12) [题干定位词 dog-sled trip] This afternoon, you'll be going on a dog-sled trip.\n[下文them，代词指代 本句提过的dogs] You may have seen our dogs on TV recently racing in the winter sled festival.\n[Q12答案句B 解释： if you want, you can have ... team = anyone can。 ➕ ❗️ 代词指代！！them - 上文提到过的dogs] If you want, you can have your own team for the afternoon and learn how to drive them, following behind our leader on the trail.\n[✅A/C 未提及] Or if you'd prefer, you can just sit back in the sled and enjoy the ride as a passenger.\n(Q13) [题干定位词 原词 team relay event] At the weekend, we have the team relay event, and you're all welcome to join in.\n[❌Q13干扰项C， teacher会参加，没说is led by teacher - 偷换概念] We have a local school coming along, and a lot of the teachers are taking part too.\n[✅Q13答案句A everyone = all， 近义词， 加语境 participation 是 main focus] Participation rather than winning is the main focus, and there's a medal for everyone who takes part.\n[❌Q13干扰项B，提到4，但是是4圈 4 laps，] Participants are in teams of two to four, and each team must complete four laps of the course.\n(Q14) [定位词 snow-shoe] For your final expedition, you'll head off to Mount Frenner wearing a pair of special snow shoes which allow you to walk on top of the snow.\n[❌Q14干扰项A、 mine出现了，但否定原文 - though + few] This is an area where miners once searched for gold, though there are very few traces of their work left now.\n[❌Q14干扰项B flowers出现，但没提unusual的事儿，偷换概念] When the snow melts in summer, the mountain slopes are carpeted in flowers and plants.\n[✅Q14答案句C， summit顶峰= top of a mountain 近义词] It's a long ascent（/əˈsent/&nbsp; n\n(Q15) [题干定位词 spend the night = accommodation] You'll spend the night in our hut half-way up the mountain.\n[题干动词 include 出现] That's included in your package for the stay.\n[✅Q15答案句A drinking water= water for drinking] It's got cooking facilities, firewood and water for drinking.\nFor washing, we recommend you use melted snow, though, to conserve supplies.\n[❌Q15干扰项B关键词luggage出现，但要收费] We can take your luggage up on our snowmobile for you for just ten dollars a person.\n[❌Q15干扰项C：  仅有cooking facilities， meal得自己带] The hut has cooking facilities so you can make a hot meal in the evening and morning, but you need to take your own food.\n(Q16) The weather on Mount Frenner can be very stormy. Frenner\n[✅Q16答案句B：stay in = wait] In that case, stay in the hut - generally the storms don't last long.\n[❌Q16干扰项A， 未提及， 关于bus 只是说也不会运行而已。] Don't stress about getting back here to the centre in time to catch the airport bus - they'll probably not be running anyway.\n[❌Q16干扰项C，否定， only use ... real emergency] We do have an emergency locator beacon in the hut but only use that if it's a real emergency, like if someone's ill or injured.\n(Q17（配对）) Now, let me tell you something about the different ski trails you can follow during your stay here.\nHighland Trail's directly accessible from where we are now.\n[Q17答案句] This trail's been designed to give first-timers an experience they'll enjoy regardless of their age or skill, but it's also ideal for experts to practise their technique.\n(Q18) Then there's Pine Trail ... if you're nervous about skiing, leave this one to the experts!\nYou follow a steep valley looking right down on the river below - scary!\n[Q18答案句] But if you've fully mastered the techniques needed for hills, it's great fun.\n(Q19) Stony Trail's a good choice once you've got a general idea of the basics.\nThere are one or two tricky sections, but nothing too challenging.\n[Q19答案句] There's a shelter half-way where you can sit and take a break and enjoy the afternoon sunshine.\n(Q20) And finally, Loser's Trail.\n[Q20答案句] This starts off following a gentle river valley but the last part is quite exposed so the snow conditions can be challenging - if it's snowing or windy, check with us before you set out to make sure the trail's open that day.\nRight, so now if you'd like to follow me, we'll get started ...","cloud":{"questions":{"sha":"5653c2afebba69a40c8b60b9d9096714a6f08563","path":"13-4-2 匹配题 题目原文.txt"},"answers":{"sha":"f11789a0db865d4b0999871dfc415810736ab315","path":"13-4-2 匹配题 答案词.txt"}},"id":"matching-837a4ad2-7d24-4e49-9d29-7418dab01d93","topicCatalog":["生物&环境类"],"matchingTypes":[{"id":"3ff272bb-5a7b-412b-99ea-6bfbfd27a7b7","name":"近义词/平行替换","deleted":false,"updated":1796975932590},{"id":"be536ca4-a21c-4c7b-bca9-60c4bbc20735","name":"上下义替换","deleted":false,"updated":1796975938926},{"id":"2460e7a4-256f-4c80-8ced-36144267cf2a","name":"反向替换","deleted":false,"updated":1796975945132},{"id":"e19a92c1-45f3-48d5-b5b3-9ba27c795ce3","name":"解释型","deleted":false,"updated":1796975954918}],"matchingDistractorTypes":[{"id":"8d6cf402-a77e-4f3b-808a-383f4dd4f9b0","name":"选项中原词重现","deleted":false,"updated":1797167350627},{"id":"00b19048-f79f-4a69-ac99-de26cdce192b","name":"含义相近，但其他部分不符合（偷换概念）","deleted":false,"updated":1797167367181}]}
