@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "data": {
+    "rows": 2,
+    "columns": 1,
+    "fields": {
+      "A:option": {
+        "text": "Parents must supervise their children.",
+        "formats": [
+          {
+            "start": 8,
+            "end": 12,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "A:0:0": {
+        "text": "必须+照看",
+        "formats": []
+      },
+      "B:option": {
+        "text": "There are new things to see.",
+        "formats": [
+          {
+            "start": 10,
+            "end": 13,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "B:0:0": {
+        "text": "新",
+        "formats": []
+      },
+      "C:option": {
+        "text": "lt is closed today.",
+        "formats": [
+          {
+            "start": 6,
+            "end": 12,
+            "kind": "highlight"
+          },
+          {
+            "start": 13,
+            "end": 18,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "C:0:0": {
+        "text": "今天 关闭",
+        "formats": []
+      },
+      "D:option": {
+        "text": "This is only for school groups.",
+        "formats": [
+          {
+            "start": 8,
+            "end": 12,
+            "kind": "highlight"
+          },
+          {
+            "start": 24,
+            "end": 30,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "D:0:0": {
+        "text": "仅团体",
+        "formats": []
+      },
+      "E:option": {
+        "text": "There is a quiz for visitors.",
+        "formats": [
+          {
+            "start": 11,
+            "end": 15,
+            "kind": "highlight"
+          },
+          {
+            "start": 20,
+            "end": 28,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "E:0:0": {
+        "text": "游客+ 问答",
+        "formats": []
+      },
+      "F:option": {
+        "text": "It features something created by students",
+        "formats": [
+          {
+            "start": 22,
+            "end": 41,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "F:0:0": {
+        "text": "学生制作",
+        "formats": []
+      },
+      "G:option": {
+        "text": "An expert is here today.",
+        "formats": [
+          {
+            "start": 3,
+            "end": 9,
+            "kind": "highlight"
+          },
+          {
+            "start": 18,
+            "end": 23,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "G:0:0": {
+        "text": "今天有专家",
+        "formats": []
+      },
+      "H:option": {
+        "text": "There is a one-way system.",
+        "formats": [
+          {
+            "start": 11,
+            "end": 25,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "H:0:0": {
+        "text": "单向",
+        "formats": []
+      }
+    }
+  }
+}
