@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "data": {
+    "rows": 2,
+    "columns": 1,
+    "fields": {
+      "A:option": {
+        "text": "involves painting and drawing",
+        "formats": [
+          {
+            "start": 9,
+            "end": 29,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "A:0:0": {
+        "text": "画",
+        "formats": []
+      },
+      "B:option": {
+        "text": "will be led by a prize-winning author",
+        "formats": [
+          {
+            "start": 16,
+            "end": 30,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "B:0:0": {
+        "text": "赢得奖项",
+        "formats": []
+      },
+      "C:option": {
+        "text": "is aimed at children with a disability",
+        "formats": [
+          {
+            "start": 28,
+            "end": 38,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "C:0:0": {
+        "text": "残疾",
+        "formats": []
+      },
+      "D:option": {
+        "text": "involves a drama activity",
+        "formats": [
+          {
+            "start": 11,
+            "end": 25,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "D:0:0": {
+        "text": "戏剧、表演",
+        "formats": []
+      },
+      "E:option": {
+        "text": "focuses on new relationships",
+        "formats": [
+          {
+            "start": 11,
+            "end": 14,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "E:0:0": {
+        "text": "新",
+        "formats": []
+      },
+      "F:option": {
+        "text": "is aimed at a specific age group",
+        "formats": [
+          {
+            "start": 14,
+            "end": 32,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "F:0:0": {
+        "text": "数字（年龄）",
+        "formats": []
+      },
+      "G:option": {
+        "text": "explores an unhappy feeling",
+        "formats": [
+          {
+            "start": 12,
+            "end": 19,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "G:0:0": {
+        "text": "负面词",
+        "formats": []
+      },
+      "H:option": {
+        "text": "raises awareness of a particular culture",
+        "formats": [
+          {
+            "start": 22,
+            "end": 40,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "H:0:0": {
+        "text": "特定文化 particular 很爱考 ",
+        "formats": []
+      }
+    }
+  }
+}
