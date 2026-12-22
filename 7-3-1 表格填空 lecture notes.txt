@@ -1,0 +1,181 @@
+7-3-1 
+话题分类：未分类
+Complete the table below.
+Write NO MORE THAN TWO WORDS for each answer.
+
+
+
+
+Position Available	Where	Problem
+
+
+
+Receptionist	in the 3.____________	evening lectures
+
+
+
+4.____________	in the Child Care Centre	too early
+
+
+
+Clerical Assistant	in the 5.____________	evening lectures
+
+Q3 答案：Sports Centre | Sport Centre | Sport Center | Sports Center
+词性分析：短语 / 其他
+存疑：未标记
+难度：未选择
+审题预测：n.、地点类
+答案前置关注：
+答案句：There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays.
+同义替换：
+
+得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】：
+讲题路径：
+
+Q4 答案：cleaner | a cleaner
+词性分析：待核对
+存疑：未标记
+难度：未选择
+审题预测：n.、职业类
+答案前置关注：
+答案句：Um. What about cleaning? There's a position for a cleaner at the Child Care Centre.
+同义替换：
+
+得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】：
+讲题路径：看表头，预测为职业。
+注意：本题无需等回答or确认信号 这里仅作登记
+
+
+
+
+Q5 答案：Library
+词性分析：待核对
+存疑：未标记
+难度：未选择
+审题预测：n.、地点类
+答案前置关注：
+答案句：AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.Ah, here it is! No, it's in the Library, not the Lab.
+同义替换：
+
+干扰项：lab
+(仅听中)干扰项 ➡️ 否定表达：no, it's ... not the ... 
+讲题路径：
+
+Overall comments：
+
+原文：
+(Q1（notes）) AGENT: Good morning.
+
+STUDENT: Oh, good morning. Is this ... er ... room number 26?
+
+AGENT: Yes, that's right.
+
+STUDENT: So is this the Student Job Centre?
+
+AGENT: It certainly is. How can I help you?
+
+STUDENT: Well, actually I'm looking for a job - a part-time job.
+
+Do you have anything available at the moment?
+
+AGENT: Ah, yes ... Are you a registered student?
+
+I'm afraid this service is only available to full-time students.
+
+[Q1答案句] STUDENT: Yes ... I am. I'm doing a degree in Business Studies.
+
+Here's my student card.
+
+(Q2) AGENT: Which year are you in?
+
+[Q2答案句] STUDENT: Well ... I've been at uni for four years but I'm in the Third Year because I took last year off.
+
+(Q3（table）) AGENT: Right ... well, let's just have a look at what positions are available at the moment.
+
+[Q3答案句] There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays.
+
+STUDENT: That sounds like fun but unfortunately I have evening lectures - so that's not possible, I'm afraid.
+
+(Q4) Is there anything during the day?
+
+AGENT: OK, that's no good then.
+
+[Q4答案句：无需等回答or确认信号 这里仅作登记] Um. What about cleaning? There's a position for a cleaner at the Child Care Centre.
+
+STUDENT: Right ...
+
+(Q5) AGENT: But you'd need to be there at 6 am. Does that appeal?
+
+STUDENT: Six o'clock in the morning!
+
+Oh, that's far too early for me, I'm afraid.
+
+I'd never make it that early in the morning.
+
+[Q5答案句] AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.Ah, here it is! No, it's in the Library, not the Lab.
+
+Clerical Assistant required - I think it mostly involves putting the books back on the shelves.
+
+Oh no - hang on. It's for Wednesday and Friday evenings again.
+
+STUDENT: NO - I can't manage that because of the lectures.
+
+AGENT: OK, I'm getting the idea.
+
+Look, I'll just get a few details from you anyway, and then we can check through the list and see what comes up.
+
+(Q6（form）) AGENT: We'll fill in the personal details on this application form first, if that's OK?
+
+STUDENT: Yes, that's fine.
+
+AGENT: Now, what's your name again?
+
+STUDENT: Anita Newman - that's N-E-W-M-A-N.
+
+AGENT: And your address, Anita?
+
+[Q6答案句] STUDENT: I'm in one of the Halls of Residence for post-graduate students, you know, International House.
+
+(Q7) [Q7答案句] AGENT: OK - that's easy. What's your room number there?STUDENT: Room B569 - no sorry B659.
+
+I always get that wrong.
+
+I haven't been living there very long.
+
+(Q8) AGENT: Do you have any other skills?
+
+Typing, languages, that sort of thing?
+
+STUDENT: Well, I speak some Japanese.
+
+AGENT: Right, I'll make a note of that.
+
+Now - let's see what else is available.
+
+[Q8答案句] What do you think of administrative work?There is a position for an Office Assistant at the English Language Centre.
+
+STUDENT: That sounds interesting.
+
+(Q9) AGENT: It's for 3 days a week - Monday, Friday and Saturday mornings. Interested?
+
+STUDENT: Mmm. I was hoping to have Saturdays free.
+
+But I need the work so ... can you tell me what the job involves?
+
+[Q9答案句] AGENT: Yes, sure. It says here that you'll be required to deal with student enquiries and answer the phone.
+
+STUDENT: I'm sure I can handle all that without a problem.
+
+(Q10) AGENT: Great. Well, would you like me to arrange an interview for you?
+
+Say, Friday morning, around ten?
+
+STUDENT: Could we make it a bit later?
+
+[Q10答案句（确认回答是很轻的一声） 但可以继续听完] Unfortunately, I've got something to do at ten. Would that be OK?AGENT: Not a problem. How about eleven thirty?
+
+Hope it works out for you Anita.
+
+STUDENT: Me too. And thanks for all your help.
+--- JISELLE NOTES FORM DATA V1 ---
+{"id":"notes-e62f882e-a2f5-45fc-a656-985c451451e3","index":"7-3-1","part":1,"title":"","kind":"table","wordLimit":"NO MORE THAN TWO WORDS","mode":"table","intro":"","type":"表格填空","tableCells":[["Position Available","Where","Problem"],["Receptionist","in the 3.____________","evening lectures"],["4.____________","in the Child Care Centre","too early"],["Clerical Assistant","in the 5.____________","evening lectures"]],"sourceText":"","blocks":[{"lectureBlock":0,"tableStart":true,"tableMerges":[],"heading":"","body":"Position Available\tWhere\tProblem"},{"lectureBlock":0,"tableStart":false,"tableMerges":[],"heading":"","body":"Receptionist\tin the 3.____________\tevening lectures","formats":[{"start":0,"end":12,"kind":"underline"}]},{"lectureBlock":0,"tableStart":false,"tableMerges":[],"heading":"","body":"4.____________\tin the Child Care Centre\ttoo early"},{"lectureBlock":0,"tableStart":false,"tableMerges":[],"heading":"","body":"Clerical Assistant\tin the 5.____________\tevening lectures"}],"numbers":[3,4,5],"manualOnly":false,"bullets":false,"bulletsApplied":true,"questionNotes":{"3":{"answer":"Sports Centre | Sport Centre | Sport Center | Sports Center","evidence":"There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays.","note":"\n","teaching":"","transcript":"(Q3（table）) AGENT: Right ... well, let's just have a look at what positions are available at the moment.\n[Q3答案句] There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays.\nSTUDENT: That sounds like fun but unfortunately I have evening lectures - so that's not possible, I'm afraid.","transcriptFormats":[],"predictionTags":["n.","地点类"],"tags":["得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】"],"subTags":[],"hiddenDetails":[],"noteFormats":[]},"4":{"answer":"cleaner | a cleaner","evidence":"Um. What about cleaning? There's a position for a cleaner at the Child Care Centre.","note":"\n","teaching":"看表头，预测为职业。\n注意：本题无需等回答or确认信号 这里仅作登记\n\n\n","transcript":"(Q4) Is there anything during the day?\nAGENT: OK, that's no good then.\n[Q4答案句：无需等回答or确认信号 这里仅作登记] Um. What about cleaning? There's a position for a cleaner at the Child Care Centre.\nSTUDENT: Right ...","transcriptFormats":[],"predictionTags":["n.","职业类"],"teachingFormats":[],"noteFormats":[],"tags":["得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】"],"subTags":[],"hiddenDetails":[]},"5":{"answer":"Library","evidence":"AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.Ah, here it is! No, it's in the Library, not the Lab.","note":"\n","teaching":"","transcript":"(Q5) AGENT: But you'd need to be there at 6 am. Does that appeal?\nSTUDENT: Six o'clock in the morning!\nOh, that's far too early for me, I'm afraid.\nI'd never make it that early in the morning.\n[Q5答案句] AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.Ah, here it is! No, it's in the Library, not the Lab.\nClerical Assistant required - I think it mostly involves putting the books back on the shelves.\nOh no - hang on. It's for Wednesday and Friday evenings again.\nSTUDENT: NO - I can't manage that because of the lectures.\nAGENT: OK, I'm getting the idea.\nLook, I'll just get a few details from you anyway, and then we can check through the list and see what comes up.","transcriptFormats":[],"predictionTags":["n.","地点类"],"tags":["(仅听中)干扰项"],"subTags":["59dfd075-58e2-41c1-9005-b5c5e8664dc9"],"hiddenDetails":[],"pointDetails":{"59dfd075-58e2-41c1-9005-b5c5e8664dc9":"no, it's ... not the ... "},"distractorFormats":[],"distractor":"lab","noteFormats":[]}},"createdAt":"2026-12-22T07:28:17.998Z","topicCategory":"","topicUpdatedAt":"2026-12-22T07:28:22.092Z","answerWordsRaw":"3. Sports Centre | Sport Centre | Sport Center | Sports Center\n4. cleaner | a cleaner\n5. Library","answerAnalysis":{"3":{"answer":"Sports Centre | Sport Centre | Sport Center | Sports Center","pos":"短语 / 其他"},"4":{"answer":"cleaner | a cleaner","pos":"待核对"},"5":{"answer":"Library","pos":"待核对"}},"transcript":"(Q1（notes）) AGENT: Good morning.\n\nSTUDENT: Oh, good morning. Is this ... er ... room number 26?\n\nAGENT: Yes, that's right.\n\nSTUDENT: So is this the Student Job Centre?\n\nAGENT: It certainly is. How can I help you?\n\nSTUDENT: Well, actually I'm looking for a job - a part-time job.\n\nDo you have anything available at the moment?\n\nAGENT: Ah, yes ... Are you a registered student?\n\nI'm afraid this service is only available to full-time students.\n\n[Q1答案句] STUDENT: Yes ... I am. I'm doing a degree in Business Studies.\n\nHere's my student card.\n\n(Q2) AGENT: Which year are you in?\n\n[Q2答案句] STUDENT: Well ... I've been at uni for four years but I'm in the Third Year because I took last year off.\n\n(Q3（table）) AGENT: Right ... well, let's just have a look at what positions are available at the moment.\n\n[Q3答案句] There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays.\n\nSTUDENT: That sounds like fun but unfortunately I have evening lectures - so that's not possible, I'm afraid.\n\n(Q4) Is there anything during the day?\n\nAGENT: OK, that's no good then.\n\n[Q4答案句：无需等回答or确认信号 这里仅作登记] Um. What about cleaning? There's a position for a cleaner at the Child Care Centre.\n\nSTUDENT: Right ...\n\n(Q5) AGENT: But you'd need to be there at 6 am. Does that appeal?\n\nSTUDENT: Six o'clock in the morning!\n\nOh, that's far too early for me, I'm afraid.\n\nI'd never make it that early in the morning.\n\n[Q5答案句] AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.Ah, here it is! No, it's in the Library, not the Lab.\n\nClerical Assistant required - I think it mostly involves putting the books back on the shelves.\n\nOh no - hang on. It's for Wednesday and Friday evenings again.\n\nSTUDENT: NO - I can't manage that because of the lectures.\n\nAGENT: OK, I'm getting the idea.\n\nLook, I'll just get a few details from you anyway, and then we can check through the list and see what comes up.\n\n(Q6（form）) AGENT: We'll fill in the personal details on this application form first, if that's OK?\n\nSTUDENT: Yes, that's fine.\n\nAGENT: Now, what's your name again?\n\nSTUDENT: Anita Newman - that's N-E-W-M-A-N.\n\nAGENT: And your address, Anita?\n\n[Q6答案句] STUDENT: I'm in one of the Halls of Residence for post-graduate students, you know, International House.\n\n(Q7) [Q7答案句] AGENT: OK - that's easy. What's your room number there?STUDENT: Room B569 - no sorry B659.\n\nI always get that wrong.\n\nI haven't been living there very long.\n\n(Q8) AGENT: Do you have any other skills?\n\nTyping, languages, that sort of thing?\n\nSTUDENT: Well, I speak some Japanese.\n\nAGENT: Right, I'll make a note of that.\n\nNow - let's see what else is available.\n\n[Q8答案句] What do you think of administrative work?There is a position for an Office Assistant at the English Language Centre.\n\nSTUDENT: That sounds interesting.\n\n(Q9) AGENT: It's for 3 days a week - Monday, Friday and Saturday mornings. Interested?\n\nSTUDENT: Mmm. I was hoping to have Saturdays free.\n\nBut I need the work so ... can you tell me what the job involves?\n\n[Q9答案句] AGENT: Yes, sure. It says here that you'll be required to deal with student enquiries and answer the phone.\n\nSTUDENT: I'm sure I can handle all that without a problem.\n\n(Q10) AGENT: Great. Well, would you like me to arrange an interview for you?\n\nSay, Friday morning, around ten?\n\nSTUDENT: Could we make it a bit later?\n\n[Q10答案句（确认回答是很轻的一声） 但可以继续听完] Unfortunately, I've got something to do at ten. Would that be OK?AGENT: Not a problem. How about eleven thirty?\n\nHope it works out for you Anita.\n\nSTUDENT: Me too. And thanks for all your help.","srtSource":{"path":"7-3-1 英文.srt","sha":"d3fe6e26e68d9a09bf55d730b53c53b3a715395c","fetchedAt":"2026-12-22T07:29:01.601Z"},"audioData":{"parserVersion":2,"index":"7-3-1","repo":"itsjiselle/ielts-listening-questions-pdf","ref":"2d8b090ddaabdfdcb61e8ac05da03a34b55c9f3a","audioPath":"7-3-1.mp3","audioSha":"adf136fe842702eefd6aa8254e16a7f0ec1d61d3","srtPath":"7-3-1 英文.srt","srtSha":"d3fe6e26e68d9a09bf55d730b53c53b3a715395c","cues":[{"id":"0","start":100.14,"end":101.219,"text":"(Q1（notes）) AGENT: Good morning.","q":1,"invalidTime":false},{"id":"1","start":101.219,"end":106.87899999999999,"text":"STUDENT: Oh, good morning. Is this ... er ... room number 26?","q":1,"invalidTime":false},{"id":"2","start":106.87899999999999,"end":108.17,"text":"AGENT: Yes, that's right.","q":1,"invalidTime":false},{"id":"3","start":108.17,"end":110.959,"text":"STUDENT: So is this the Student Job Centre?","q":1,"invalidTime":false},{"id":"4","start":110.959,"end":113.75999999999999,"text":"AGENT: It certainly is. How can I help you?","q":1,"invalidTime":false},{"id":"5","start":113.75999999999999,"end":118.81,"text":"STUDENT: Well, actually I'm looking for a job - a part-time job.","q":1,"invalidTime":false},{"id":"6","start":118.81,"end":121.04,"text":"Do you have anything available at the moment?","q":1,"invalidTime":false},{"id":"7","start":121.04,"end":124.579,"text":"AGENT: Ah, yes ... Are you a registered student?","q":1,"invalidTime":false},{"id":"8","start":124.579,"end":127.989,"text":"I'm afraid this service is only available to full-time students.","q":1,"invalidTime":false},{"id":"9","start":127.989,"end":131.65,"text":"[Q1答案句] STUDENT: Yes ... I am. I'm doing a degree in Business Studies.","q":1,"invalidTime":false},{"id":"10","start":131.65,"end":133.78,"text":"Here's my student card.","q":1,"invalidTime":false},{"id":"11","start":133.78,"end":135.62,"text":"(Q2) AGENT: Which year are you in?","q":2,"invalidTime":false},{"id":"12","start":135.62,"end":142.15,"text":"[Q2答案句] STUDENT: Well ... I've been at uni for four years but I'm in the Third Year because I took last year off.","q":2,"invalidTime":false},{"id":"13","start":142.15,"end":148.22899999999998,"text":"(Q3（table）) AGENT: Right ... well, let's just have a look at what positions are available at the moment.","q":3,"invalidTime":false},{"id":"14","start":148.22899999999998,"end":155.66899999999998,"text":"[Q3答案句] There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays.","q":3,"invalidTime":false},{"id":"15","start":155.66899999999998,"end":163.05,"text":"STUDENT: That sounds like fun but unfortunately I have evening lectures - so that's not possible, I'm afraid.","q":3,"invalidTime":false},{"id":"16","start":163.05,"end":165.62,"text":"(Q4) Is there anything during the day?","q":4,"invalidTime":false},{"id":"17","start":165.62,"end":168.50900000000001,"text":"AGENT: OK, that's no good then.","q":4,"invalidTime":false},{"id":"18","start":168.50900000000001,"end":174.349,"text":"[Q4答案句：无需等回答or确认信号 这里仅作登记] Um. What about cleaning? There's a position for a cleaner at the Child Care Centre.","q":4,"invalidTime":false},{"id":"19","start":174.349,"end":175.189,"text":"STUDENT: Right ...","q":4,"invalidTime":false},{"id":"20","start":175.189,"end":179.22899999999998,"text":"(Q5) AGENT: But you'd need to be there at 6 am. Does that appeal?","q":5,"invalidTime":false},{"id":"21","start":179.22899999999998,"end":181.909,"text":"STUDENT: Six o'clock in the morning!","q":5,"invalidTime":false},{"id":"22","start":181.909,"end":184.58,"text":"Oh, that's far too early for me, I'm afraid.","q":5,"invalidTime":false},{"id":"23","start":184.58,"end":186.889,"text":"I'd never make it that early in the morning.","q":5,"invalidTime":false},{"id":"24","start":186.889,"end":198.50900000000001,"text":"[Q5答案句] AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.Ah, here it is! No, it's in the Library, not the Lab.","q":5,"invalidTime":false},{"id":"25","start":198.50900000000001,"end":204.449,"text":"Clerical Assistant required - I think it mostly involves putting the books back on the shelves.","q":5,"invalidTime":false},{"id":"26","start":204.449,"end":208.59,"text":"Oh no - hang on. It's for Wednesday and Friday evenings again.","q":5,"invalidTime":false},{"id":"27","start":208.59,"end":211.199,"text":"STUDENT: NO - I can't manage that because of the lectures.","q":5,"invalidTime":false},{"id":"28","start":211.199,"end":214.91899999999998,"text":"AGENT: OK, I'm getting the idea.","q":5,"invalidTime":false},{"id":"29","start":214.91899999999998,"end":263.72,"text":"Look, I'll just get a few details from you anyway, and then we can check through the list and see what comes up.","q":5,"invalidTime":false},{"id":"30","start":263.72,"end":268.67,"text":"(Q6（form）) AGENT: We'll fill in the personal details on this application form first, if that's OK?","q":6,"invalidTime":false},{"id":"31","start":268.67,"end":269.759,"text":"STUDENT: Yes, that's fine.","q":6,"invalidTime":false},{"id":"32","start":269.759,"end":271.639,"text":"AGENT: Now, what's your name again?","q":6,"invalidTime":false},{"id":"33","start":271.639,"end":276.42,"text":"STUDENT: Anita Newman - that's N-E-W-M-A-N.","q":6,"invalidTime":false},{"id":"34","start":276.42,"end":278.189,"text":"AGENT: And your address, Anita?","q":6,"invalidTime":false},{"id":"35","start":278.189,"end":282.949,"text":"[Q6答案句] STUDENT: I'm in one of the Halls of Residence for post-graduate students, you know, International House.","q":6,"invalidTime":false},{"id":"36","start":282.949,"end":291.5,"text":"(Q7) [Q7答案句] AGENT: OK - that's easy. What's your room number there?STUDENT: Room B569 - no sorry B659.","q":7,"invalidTime":false},{"id":"37","start":291.5,"end":293.1,"text":"I always get that wrong.","q":7,"invalidTime":false},{"id":"38","start":293.1,"end":294.8,"text":"I haven't been living there very long.","q":7,"invalidTime":false},{"id":"39","start":294.8,"end":296.319,"text":"(Q8) AGENT: Do you have any other skills?","q":8,"invalidTime":false},{"id":"40","start":296.319,"end":298.329,"text":"Typing, languages, that sort of thing?","q":8,"invalidTime":false},{"id":"41","start":298.329,"end":300.449,"text":"STUDENT: Well, I speak some Japanese.","q":8,"invalidTime":false},{"id":"42","start":300.449,"end":303.439,"text":"AGENT: Right, I'll make a note of that.","q":8,"invalidTime":false},{"id":"43","start":303.439,"end":306.379,"text":"Now - let's see what else is available.","q":8,"invalidTime":false},{"id":"44","start":306.379,"end":314.11,"text":"[Q8答案句] What do you think of administrative work?There is a position for an Office Assistant at the English Language Centre.","q":8,"invalidTime":false},{"id":"45","start":314.11,"end":315.779,"text":"STUDENT: That sounds interesting.","q":8,"invalidTime":false},{"id":"46","start":315.779,"end":321.24,"text":"(Q9) AGENT: It's for 3 days a week - Monday, Friday and Saturday mornings. Interested?","q":9,"invalidTime":false},{"id":"47","start":321.24,"end":325.05,"text":"STUDENT: Mmm. I was hoping to have Saturdays free.","q":9,"invalidTime":false},{"id":"48","start":325.05,"end":330.399,"text":"But I need the work so ... can you tell me what the job involves?","q":9,"invalidTime":false},{"id":"49","start":330.399,"end":336.06,"text":"[Q9答案句] AGENT: Yes, sure. It says here that you'll be required to deal with student enquiries and answer the phone.","q":9,"invalidTime":false},{"id":"50","start":336.06,"end":339.079,"text":"STUDENT: I'm sure I can handle all that without a problem.","q":9,"invalidTime":false},{"id":"51","start":339.079,"end":342.699,"text":"(Q10) AGENT: Great. Well, would you like me to arrange an interview for you?","q":10,"invalidTime":false},{"id":"52","start":342.699,"end":344.879,"text":"Say, Friday morning, around ten?","q":10,"invalidTime":false},{"id":"53","start":344.879,"end":347.29,"text":"STUDENT: Could we make it a bit later?","q":10,"invalidTime":false},{"id":"54","start":347.29,"end":354.40999999999997,"text":"[Q10答案句（确认回答是很轻的一声） 但可以继续听完] Unfortunately, I've got something to do at ten. Would that be OK?AGENT: Not a problem. How about eleven thirty?","q":10,"invalidTime":false},{"id":"55","start":354.40999999999997,"end":355.90999999999997,"text":"Hope it works out for you Anita.","q":10,"invalidTime":false},{"id":"56","start":355.90999999999997,"end":358.40999999999997,"text":"STUDENT: Me too. And thanks for all your help.","q":10,"invalidTime":false}],"matches":{"1":{"all":["[Q1答案句] STUDENT: Yes ... I am. I'm doing a degree in Business Studies."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"2":{"all":["[Q2答案句] STUDENT: Well ... I've been at uni for four years but I'm in the Third Year because I took last year off."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"3":{"all":["[Q3答案句] There's a job working at the reception desk at the Sports Centre, for three evenings a week - that's Wednesdays, Thursdays and Fridays."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"4":{"all":["[Q4答案句：无需等回答or确认信号 这里仅作登记] Um. What about cleaning? There's a position for a cleaner at the Child Care Centre."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"5":{"all":["[Q5答案句] AGENT: Mmm ... Well - there was a position going in the Computer Lab for three days a week that might be OK.Ah, here it is! No, it's in the Library, not the Lab."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"6":{"all":["[Q6答案句] STUDENT: I'm in one of the Halls of Residence for post-graduate students, you know, International House."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"7":{"all":["(Q7) [Q7答案句] AGENT: OK - that's easy. What's your room number there?STUDENT: Room B569 - no sorry B659."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"8":{"all":["[Q8答案句] What do you think of administrative work?There is a position for an Office Assistant at the English Language Centre."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"9":{"all":["[Q9答案句] AGENT: Yes, sure. It says here that you'll be required to deal with student enquiries and answer the phone."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"10":{"all":["[Q10答案句（确认回答是很轻的一声） 但可以继续听完] Unfortunately, I've got something to do at ten. Would that be OK?AGENT: Not a problem. How about eleven thirty?"],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true}}},"answerCloud":{"sha":"e9fba20a5dc2c6f6ebd7099cc5c96f9b1df8d88a","path":"7-3-1 表格填空 答案词.txt"},"topicCatalog":["生物&环境类"],"tagArchiveFiles":{"考点":"part1填空题 - 考点库标签- 考点.txt","审题预测":"part1填空题 - 考点库标签- 审题预测.txt","答案前置":"part1填空题 - 考点库标签- 答案前置.txt"},"tagCatalog":{"tags":["拼写（字母）","拼写（数字）","拼写（字母+数字）","(审题可预测)❗️干扰项：答案空类型明显","答案前置（被动语态）","答案前置（定语从句）","答案前置（介词短语 / 词组题）","答案前置（adj.+n.）","答案前置（所有格）","(听中)记录疑似答案💠(听中)关注问句-答案词」💠+等另一人确认","(听中)记录疑似答案+代词指代","(听中)记录疑似答案+空前定位/限定词【语序调换/答案前置】","(空前)限定词的同义替换","答案前置- 答案空后括号内容 - 修饰成分","(仅听中)干扰项","得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】","(空后)同义替换","答案空前 明显连接词","定位词","逻辑连接词 - 暗含的顺序词"],"children":{"答案前置- 答案空后括号内容 - 修饰成分":[],"答案前置（定语从句）":[{"id":"dab54cb8-eeaf-4864-b8ad-b245905f1883","name":"答案空在定语从句内"},{"id":"1547cd1f-63de-4dc2-9916-daba6a96277d","name":"答案空+定语从句"}],"(审题可预测)❗️干扰项：答案空类型明显":[{"id":"79b8bab4-e9c9-4e61-9684-71850a817717","name":"答案词得出方式：强调信号词"},{"id":"1b0c329b-f118-40f6-8f7d-eb7914326f98","name":"答案词得出方式：跟(限定词)同义替换"},{"id":"58cc63c5-252b-4bd4-acc5-01479b8b5646","name":"答案词得出方式：依据题目内容限定 排除错误答案"}],"答案前置（介词短语 / 词组题）":[],"答案前置（被动语态）":[{"id":"392db4eb-88df-497c-9731-1745edcddbdf","name":"... + 被动语态 + 答案空"},{"id":"b8bd2ec5-97d0-4c74-8f43-2f4583f8d8dc","name":"答案空+被动语态"}],"(听中)记录疑似答案+空前定位/限定词【语序调换/答案前置】":[],"答案空前 明显连接词":[{"id":"05597fed-0301-4e10-b01d-d6181d6aa3b7","name":"答案空前 出现表并列连接词，注意听 同义替换"},{"id":"82c44d43-412d-439f-a861-65e90a7d661e","name":"答案空前 举例 连接词"}],"(空前)限定词的同义替换":[{"id":"42751112-e7c7-42db-959c-34a928b53c22","name":"(空前)限定词(v.)的同义替换"},{"id":"92bb42f2-c6a5-4ec0-8722-4044a7a83ec4","name":"(空前)限定词(adj.)的同义替换"},{"id":"bec46afd-3d85-47e8-b5d1-5368c0e19b52","name":"(空前)限定词(adv. / prep.)的同义替换"},{"id":"edb1568d-b990-4b5a-b2ec-33d0c657552b","name":"(空前)限定词(普通n.)的同义替换"},{"id":"fe6e6587-fc21-4802-a940-7dcb4aaec767","name":"(空前)限定词(否定类)的同义替换"},{"id":"3b998d2d-9c24-4515-846e-11d4fe7211ec","name":"数量表达"},{"id":"4583a368-c516-4073-962f-5826efb22964","name":"时间表达"}],"拼写（数字）":[{"id":"8bbe8b21-88e2-4096-85e1-ee556ba44c09","name":"电话"},{"id":"d6ca606f-9a21-4d12-bc56-74767f46b1a7","name":"具体时间"},{"id":"6d179315-a54c-46a9-9893-7946ece8f2d0","name":"日期(数字+月份词)"},{"id":"67e4546d-3861-41e6-88ce-2ac6a44f7677","name":"价格"},{"id":"6115cab2-926d-4ba0-bf0c-6d253fd3e6c6","name":"年龄"},{"id":"88352cf3-e5f7-4093-abf4-042f156f1e1e","name":"reference number"}],"得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】":[],"(仅听中)干扰项":[{"id":"59dfd075-58e2-41c1-9005-b5c5e8664dc9","name":"否定表达"},{"id":"2e9b7dbf-1666-462b-b8a0-d9f849713ef9","name":"强调信号词"},{"id":"9c392b9f-bee1-4f65-bd85-d99b915f799f","name":"不符合限定词（却可能是 but后跟出的，所以but后不一定是正确答案， 也可能是无关信息）"}],"定位词":[{"id":"be5bbb56-6a5c-4cfb-b9e8-753d8cdb6612","name":"(审题)空前无实义词，跟上一行/小标题"},{"id":"32a3ec2d-618d-4bd6-9ec2-79493fdaf3a0","name":"(审题)紧挨空前是限定词， 再往前是名词时， 需要再往前面找 分级标题 作为限定词（因为非分级标题的名词可能会后置）"},{"id":"f541be10-0566-4e32-a764-6006c2c36b69","name":"(审题)「空前无实词，且上一行以答案词结尾」"},{"id":"23fcf204-37ba-47ff-83ff-fad4b86b8c9c","name":"(审题)。画空后定位词or限定词 in case语序调换/答案前置。  （除了明显的 数字、字母拼写考点的题之外，  其实如果答案空所在句，后面也有 普通名词类，  也需要画出来，作为定位词）"},{"id":"f382c226-2c15-4269-9989-add6007a6b92","name":"空前专有名词"},{"id":"7d0ecd95-b6a7-4932-8882-ac9133354999","name":"空前普通名词（原词）"},{"id":"2125d956-3112-439a-b641-a62a62581a91","name":"空前普通名词（同义替换）"},{"id":"a94d46a4-9aab-45c4-b8c7-ab7225b83b6b","name":"涉及语序调换，空后内容先出现"},{"id":"8146e362-8d82-47e0-a48b-5f1952e68721","name":"空前小标题/表头"},{"id":"60f873b4-6766-49a1-a3f6-e39e43d72fe8","name":"(听中) 关注问句"}],"(听中)记录疑似答案💠(听中)关注问句-答案词」💠+等另一人确认":[]},"order":["拼写（字母）","拼写（数字）","拼写（字母+数字）","(审题可预测)❗️干扰项：答案空类型明显","答案前置（被动语态）","答案前置（定语从句）","答案前置（介词短语 / 词组题）","答案前置（adj.+n.）","答案前置（所有格）","(听中)记录疑似答案💠(听中)关注问句-答案词」💠+等另一人确认","(听中)记录疑似答案+代词指代","(听中)记录疑似答案+空前定位/限定词【语序调换/答案前置】","(空前)限定词的同义替换","答案前置- 答案空后括号内容 - 修饰成分","(仅听中)干扰项","得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】","(空后)同义替换","答案空前 明显连接词","定位词","逻辑连接词 - 暗含的顺序词"]},"predictionCatalog":["专有名词（等拼写）","数字","数字+字母 组合（邮编等）","n.","可数名词 - 单数","可数名词 - 复数","不可数名词","动名词","adj.","v.","地点类","职业类","学科类","电话","具体时间","日期(数字+月份词 / 星期)","价格","衣物类","日期","媒介/渠道类","时间类","活动类","邮编","时长（数字+时间单位）","可数名词 - 单数（元音音素开头）","某种方式","星期词","身体部位类","月份词","运动类","日期(数字+月份词)","食物类"],"frontingCatalog":["被动语态","定语从句","介词短语 n.+prep+答案空 / 答案空+prep.+n.","空格附近 adj","答案空后括号 作为修饰成分","答案空在定语从句内","答案空+定语从句","adj.+ 答案空","答案空+n.","答案空 + be + adj.","adj.+答案空 / 答案空+n.","词组题（答案空与前或后内容 构成词组）","所有格","(审题) 答案空后出现普通名词or限定词  预测有语序调换"],"predictionParents":{"电话":"数字","具体时间":"数字","日期":"数字","价格":"数字","日期(数字+月份词)":"数字","可数名词 - 单数":"n.","可数名词 - 复数":"n.","不可数名词":"n.","动名词":"n.","时长（数字+ 时间单位）":"数字+字母/word 组合","时长（数字+时间单位）":"数字+字母/word 组合","邮编":"数字+字母/word 组合","可数名词 - 单数（元音音素开头）":"n.","星期词":"时间类","月份词":"时间类"},"frontingParents":{"答案空在定语从句内":"定语从句","答案空+定语从句":"定语从句","adj.+ 答案空":"空格附近 adj","答案空+n.":"空格附近 adj","答案空 + be + adj.":"空格附近 adj"}}
