@@ -1,0 +1,28 @@
+8-1-2 多选题
+
+话题分类：
+Questions 16–18
+Choose THREE letters, A-G.
+
+Which THREE things can students have with them in the museum?
+
+A. food
+B. water
+C. cameras
+D. books
+E. bags
+F. pens
+G. worksheets
+
+Questions 19–20
+Choose TWO letters, A-E.
+
+Which TWO activities can students do after the tour at present?
+
+A. build model dinosaurs
+B. watch films
+C. draw dinosaurs
+D. find dinosaur eggs
+E. play computer games
+--- JISELLE MULTIPLE V1 ---
+{"index":"8-1-2","part":2,"title":"","type":"多选题","topicCategory":"","groups":[{"start":16,"count":3,"options":["food","water","cameras","books","bags","pens","worksheets"],"stem":"Which THREE things can students have with them in the museum?"},{"start":19,"count":2,"options":["build model dinosaurs","watch films","draw dinosaurs","find dinosaur eggs","play computer games"],"stem":"Which TWO activities can students do after the tour at present?"}]}
