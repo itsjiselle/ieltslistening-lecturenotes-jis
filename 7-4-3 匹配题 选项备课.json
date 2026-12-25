@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "data": {
+    "rows": 2,
+    "columns": 1,
+    "fields": {
+      "A:0:0": {
+        "text": "会包括",
+        "formats": []
+      },
+      "B:0:0": {
+        "text": "可能",
+        "formats": []
+      },
+      "C:0:0": {
+        "text": "不包括",
+        "formats": []
+      }
+    }
+  }
+}
