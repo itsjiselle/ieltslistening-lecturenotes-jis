@@ -1,0 +1,8 @@
+8-1-2 多选题
+
+话题分类：
+Q16–18 CFG
+
+Q19–20 BE
+--- JISELLE MULTIPLE V1 ---
+{"index":"8-1-2","part":2,"title":"","type":"多选题","topicCategory":"","groups":[{"start":16,"count":3,"answer":"CFG"},{"start":19,"count":2,"answer":"BE"}]}
