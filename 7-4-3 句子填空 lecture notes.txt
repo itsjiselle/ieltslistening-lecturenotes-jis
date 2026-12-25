@@ -1,0 +1,133 @@
+7-4-3 
+话题分类：未分类
+Complete the sentences below.
+Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.
+
+
+
+
+• The presentation will last 15 minutes.
+• There will be 21.____________ minutes for questions.
+• The presentation will not be 22.____________
+
+Q21 答案：5 | five
+词性分析：数词
+存疑：未标记
+难度：未选择
+审题预测：数字
+答案前置关注：
+答案句：JULIE: And five minutes for questions?
+同义替换：
+
+讲题路径：空后内容做定位词 审题时都要画上
+
+Q22 答案：assessed
+词性分析：待核对
+存疑：未标记
+难度：未选择
+审题预测：
+答案前置关注：
+答案句：TREVOR: And is this one going to be assessed?JULIE: No ... not this time round ... because it's the first one ... you know.
+同义替换：
+
+得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】：
+讲题路径：审题 被动语态 
+
+Overall comments：
+
+原文：
+(Q21（句子填空）) JULIE: Remind me, Trevor ... how long is the presentation?
+
+TREVOR: Dr White said three per hour.
+
+JULIE: So about twenty minutes?
+
+TREVOR: Well ... it'll be fifteen minutes per presentation.
+
+[Q21答案句] JULIE: And five minutes for questions?
+
+[Q22答案句] TREVOR: And is this one going to be assessed?JULIE: No ... not this time round ... because it's the first one ... you know.
+
+TREVOR: Good news.
+
+(Q23（Matching）) JULIE: Well, Trevor, what are we going to include?
+
+TREVOR: Well ... Do you think we ought to give some historical background?
+
+JULIE: Oh no ... definitely not ... we won't have time!
+
+[Q23定位句] TREVOR: OK ... but I think we ought to say something about the geographical location ... cos not a lot of people know where the islands are ...
+
+[Q23答案句] JULIE: Yes ... OK ... I'll take notes, shall I?TREVOR: Yeah, that'll be a help ...
+
+JULIE: So ... geographical location ...
+
+(Q24) TREVOR: Then we ought to give an overview of the whole education system.
+
+JULIE: Shouldn't we say something about the economy ... you know agricultural produce ... minerals and so forth?
+
+[Q24答案句] TREVOR: Well ... Dr White said we shouldn't go into that sort of detail.
+
+JULIE: But it's pretty important when you think about it ... you know because it does influence the education system ...
+
+TREVOR: Look ... let's think about that one later shall we?
+
+Let's see how we're doing for time ...
+
+(Q25) [Q25答案句] JULIE: OK ... so ... general overview of education.TREVOR: Of course ...&nbsp;
+
+(Q26) and then the role of English language ...
+
+[Q26答案句] JULIE: Nope ... that goes in the Language Policy Seminar ... don't you remember?TREVOR: Are you sure?JULIE: Positive.
+
+TREVOR: All right ... so those are the topics we're going to be ... to be covering ...
+
+(Q27（table）) JULIE: We need to think about what to prepare ...
+
+Dr White said he wanted us to use plenty of visuals and things and we might as well try them out when we're not being assessed ...
+
+TREVOR: Well, the most important thing is the overhead projector ...
+
+[Q27答案句] JULIE: No problem ... we'll get that from the media room ... must remember to book it ...
+
+(Q28) TREVOR: Well ... we'll need a map of course.
+
+JULIE: Probably two ... one of the islands ... large scale.
+
+TREVOR: And one of West Africa.
+
+JULIE: Well, the West African one is no problem ...
+
+[Q28答案句] There's one in the Resources Room.
+
+TREVOR: Oh yeah, of course, the resources room; the islands are going to be more of a problem.
+
+(Q29) JULIE: Tell you what ... there's a very clear map of Santiago in that tourist brochure I showed you last week. Don't you remember it?
+
+TREVOR: Oh yeah ... that's right; we can just use the tourist brochure.
+
+JULIE: We also need statistics ... on several different things.
+
+TREVOR: Literacy rates.
+
+JULIE: Yes, and school places.
+
+TREVOR: How about the encyclopaedia?
+
+JULIE: Nah ... not up-to-date enough!
+
+[Q29答案句] TREVOR: Mmm ... why don't we call the embassy?
+
+JULIE: Oh ... someone's enthusiastic!
+
+TREVOR: Well ... if something's worth doing ...
+
+JULIE: I know ... it's worth doing well ... OK.
+
+(Q30) [Q30答案句] TREVOR: We can find out statistics on school places from them as well.
+
+JULIE: Might as well.
+
+TREVOR: Look, Julie, it's almost time for our tutorials ... we can meet again on Monday ... but we need to prepare some stuff before then ...
+--- JISELLE NOTES FORM DATA V1 ---
+{"id":"notes-3db67a1b-cdb7-41e4-9f8f-1a093550a5f0","index":"7-4-3","part":3,"title":"","kind":"sentence","wordLimit":"NO MORE THAN TWO WORDS AND/OR A NUMBER","mode":"headings","intro":"","type":"句子填空","tableCells":null,"sourceText":"• The presentation will last 15.____________ minutes.\n• There will be 21 minutes for questions.\n• The presentation will not be 22","blocks":[{"heading":"","subheading":"","body":"• The presentation will last 15 minutes.\n• There will be 21.____________ minutes for questions.\n• The presentation will not be 22.____________","formats":[{"start":81,"end":94,"kind":"highlight"},{"start":120,"end":123,"kind":"highlight"}],"layout":null,"columnWidths":null}],"numbers":[21,22],"manualOnly":true,"bullets":false,"bulletsApplied":true,"questionNotes":{"15":{"answer":"","evidence":"","note":"","teaching":"","transcript":""},"21":{"answer":"5 | five","evidence":"JULIE: And five minutes for questions?","note":"\n","teaching":"空后内容做定位词 审题时都要画上","transcript":"(Q21（句子填空）) JULIE: Remind me, Trevor ... how long is the presentation?\nTREVOR: Dr White said three per hour.\nJULIE: So about twenty minutes?\nTREVOR: Well ... it'll be fifteen minutes per presentation.\n[Q21答案句] JULIE: And five minutes for questions?","transcriptFormats":[],"predictionTags":["数字"],"teachingFormats":[],"noteFormats":[]},"22":{"answer":"assessed","evidence":"TREVOR: And is this one going to be assessed?JULIE: No ... not this time round ... because it's the first one ... you know.","note":"\n","teaching":"审题 被动语态 ","transcript":"[Q22答案句] TREVOR: And is this one going to be assessed?JULIE: No ... not this time round ... because it's the first one ... you know.\nTREVOR: Good news.","transcriptFormats":[],"teachingFormats":[],"noteFormats":[],"tags":["得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】"],"subTags":[],"hiddenDetails":[]}},"createdAt":"2026-12-25T08:51:49.348Z","topicCategory":"","topicUpdatedAt":"2026-12-25T08:52:07.801Z","attempts":{"22":"lecture notes+音频对应 同步"},"answerWordsRaw":"21. 5 | five\n22. assessed","answerAnalysis":{"21":{"answer":"5 | five","pos":"数词"},"22":{"answer":"assessed","pos":"待核对"}},"transcript":"(Q21（句子填空）) JULIE: Remind me, Trevor ... how long is the presentation?\n\nTREVOR: Dr White said three per hour.\n\nJULIE: So about twenty minutes?\n\nTREVOR: Well ... it'll be fifteen minutes per presentation.\n\n[Q21答案句] JULIE: And five minutes for questions?\n\n[Q22答案句] TREVOR: And is this one going to be assessed?JULIE: No ... not this time round ... because it's the first one ... you know.\n\nTREVOR: Good news.\n\n(Q23（Matching）) JULIE: Well, Trevor, what are we going to include?\n\nTREVOR: Well ... Do you think we ought to give some historical background?\n\nJULIE: Oh no ... definitely not ... we won't have time!\n\n[Q23定位句] TREVOR: OK ... but I think we ought to say something about the geographical location ... cos not a lot of people know where the islands are ...\n\n[Q23答案句] JULIE: Yes ... OK ... I'll take notes, shall I?TREVOR: Yeah, that'll be a help ...\n\nJULIE: So ... geographical location ...\n\n(Q24) TREVOR: Then we ought to give an overview of the whole education system.\n\nJULIE: Shouldn't we say something about the economy ... you know agricultural produce ... minerals and so forth?\n\n[Q24答案句] TREVOR: Well ... Dr White said we shouldn't go into that sort of detail.\n\nJULIE: But it's pretty important when you think about it ... you know because it does influence the education system ...\n\nTREVOR: Look ... let's think about that one later shall we?\n\nLet's see how we're doing for time ...\n\n(Q25) [Q25答案句] JULIE: OK ... so ... general overview of education.TREVOR: Of course ...&nbsp;\n\n(Q26) and then the role of English language ...\n\n[Q26答案句] JULIE: Nope ... that goes in the Language Policy Seminar ... don't you remember?TREVOR: Are you sure?JULIE: Positive.\n\nTREVOR: All right ... so those are the topics we're going to be ... to be covering ...\n\n(Q27（table）) JULIE: We need to think about what to prepare ...\n\nDr White said he wanted us to use plenty of visuals and things and we might as well try them out when we're not being assessed ...\n\nTREVOR: Well, the most important thing is the overhead projector ...\n\n[Q27答案句] JULIE: No problem ... we'll get that from the media room ... must remember to book it ...\n\n(Q28) TREVOR: Well ... we'll need a map of course.\n\nJULIE: Probably two ... one of the islands ... large scale.\n\nTREVOR: And one of West Africa.\n\nJULIE: Well, the West African one is no problem ...\n\n[Q28答案句] There's one in the Resources Room.\n\nTREVOR: Oh yeah, of course, the resources room; the islands are going to be more of a problem.\n\n(Q29) JULIE: Tell you what ... there's a very clear map of Santiago in that tourist brochure I showed you last week. Don't you remember it?\n\nTREVOR: Oh yeah ... that's right; we can just use the tourist brochure.\n\nJULIE: We also need statistics ... on several different things.\n\nTREVOR: Literacy rates.\n\nJULIE: Yes, and school places.\n\nTREVOR: How about the encyclopaedia?\n\nJULIE: Nah ... not up-to-date enough!\n\n[Q29答案句] TREVOR: Mmm ... why don't we call the embassy?\n\nJULIE: Oh ... someone's enthusiastic!\n\nTREVOR: Well ... if something's worth doing ...\n\nJULIE: I know ... it's worth doing well ... OK.\n\n(Q30) [Q30答案句] TREVOR: We can find out statistics on school places from them as well.\n\nJULIE: Might as well.\n\nTREVOR: Look, Julie, it's almost time for our tutorials ... we can meet again on Monday ... but we need to prepare some stuff before then ...","srtSource":{"path":"7-4-3 英文.srt","sha":"074cfde42575c64ce6837c57d4991318c3c7e9a6","fetchedAt":"2026-12-25T09:02:19.710Z"},"audioData":{"parserVersion":2,"index":"7-4-3","repo":"itsjiselle/ielts-listening-questions-pdf","ref":"f1025dd648cadef8b01e9e73863d14e3edb212a7","audioPath":"7-4-3.mp3","audioSha":"88bfb2f832156e269f683aee5ba5988bd140dddf","srtPath":"7-4-3 英文.srt","srtSha":"074cfde42575c64ce6837c57d4991318c3c7e9a6","cues":[{"id":"0","start":51.789,"end":54.689,"text":"(Q21（句子填空）) JULIE: Remind me, Trevor ... how long is the presentation?","q":21,"invalidTime":false},{"id":"1","start":54.689,"end":57.09,"text":"TREVOR: Dr White said three per hour.","q":21,"invalidTime":false},{"id":"2","start":57.09,"end":59.17,"text":"JULIE: So about twenty minutes?","q":21,"invalidTime":false},{"id":"3","start":59.17,"end":62.14,"text":"TREVOR: Well ... it'll be fifteen minutes per presentation.","q":21,"invalidTime":false},{"id":"4","start":62.14,"end":64.588,"text":"[Q21答案句] JULIE: And five minutes for questions?","q":21,"invalidTime":false},{"id":"5","start":64.588,"end":70.9,"text":"[Q22答案句] TREVOR: And is this one going to be assessed?JULIE: No ... not this time round ... because it's the first one ... you know.","q":22,"invalidTime":false},{"id":"6","start":70.9,"end":72.879,"text":"TREVOR: Good news.","q":22,"invalidTime":false},{"id":"7","start":72.879,"end":75.65,"text":"(Q23（Matching）) JULIE: Well, Trevor, what are we going to include?","q":23,"invalidTime":false},{"id":"8","start":75.65,"end":79.25,"text":"TREVOR: Well ... Do you think we ought to give some historical background?","q":23,"invalidTime":false},{"id":"9","start":79.25,"end":82.09,"text":"JULIE: Oh no ... definitely not ... we won't have time!","q":23,"invalidTime":false},{"id":"10","start":82.09,"end":89.76,"text":"[Q23定位句] TREVOR: OK ... but I think we ought to say something about the geographical location ... cos not a lot of people know where the islands are ...","q":23,"invalidTime":false},{"id":"11","start":89.76,"end":95.087,"text":"[Q23答案句] JULIE: Yes ... OK ... I'll take notes, shall I?TREVOR: Yeah, that'll be a help ...","q":23,"invalidTime":false},{"id":"12","start":95.087,"end":99.721,"text":"JULIE: So ... geographical location ...","q":23,"invalidTime":false},{"id":"13","start":99.721,"end":103.59100000000001,"text":"(Q24) TREVOR: Then we ought to give an overview of the whole education system.","q":24,"invalidTime":false},{"id":"14","start":103.59100000000001,"end":110.12,"text":"JULIE: Shouldn't we say something about the economy ... you know agricultural produce ... minerals and so forth?","q":24,"invalidTime":false},{"id":"15","start":110.12,"end":113.95,"text":"[Q24答案句] TREVOR: Well ... Dr White said we shouldn't go into that sort of detail.","q":24,"invalidTime":false},{"id":"16","start":113.95,"end":119.459,"text":"JULIE: But it's pretty important when you think about it ... you know because it does influence the education system ...","q":24,"invalidTime":false},{"id":"17","start":119.459,"end":122.12,"text":"TREVOR: Look ... let's think about that one later shall we?","q":24,"invalidTime":false},{"id":"18","start":122.12,"end":123.709,"text":"Let's see how we're doing for time ...","q":24,"invalidTime":false},{"id":"19","start":123.709,"end":130.473,"text":"(Q25) [Q25答案句] JULIE: OK ... so ... general overview of education.TREVOR: Of course ...&nbsp;","q":25,"invalidTime":false},{"id":"20","start":130.473,"end":133.21,"text":"(Q26) and then the role of English language ...","q":26,"invalidTime":false},{"id":"21","start":133.21,"end":139.819,"text":"[Q26答案句] JULIE: Nope ... that goes in the Language Policy Seminar ... don't you remember?TREVOR: Are you sure?JULIE: Positive.","q":26,"invalidTime":false},{"id":"22","start":139.819,"end":184.02,"text":"TREVOR: All right ... so those are the topics we're going to be ... to be covering ...","q":26,"invalidTime":false},{"id":"23","start":184.02,"end":186.93,"text":"(Q27（table）) JULIE: We need to think about what to prepare ...","q":27,"invalidTime":false},{"id":"24","start":186.93,"end":193.25900000000001,"text":"Dr White said he wanted us to use plenty of visuals and things and we might as well try them out when we're not being assessed ...","q":27,"invalidTime":false},{"id":"25","start":193.25900000000001,"end":196.34,"text":"TREVOR: Well, the most important thing is the overhead projector ...","q":27,"invalidTime":false},{"id":"26","start":196.34,"end":200.99,"text":"[Q27答案句] JULIE: No problem ... we'll get that from the media room ... must remember to book it ...","q":27,"invalidTime":false},{"id":"27","start":200.99,"end":203.199,"text":"(Q28) TREVOR: Well ... we'll need a map of course.","q":28,"invalidTime":false},{"id":"28","start":203.199,"end":207.099,"text":"JULIE: Probably two ... one of the islands ... large scale.","q":28,"invalidTime":false},{"id":"29","start":207.099,"end":208.789,"text":"TREVOR: And one of West Africa.","q":28,"invalidTime":false},{"id":"30","start":208.789,"end":211.11,"text":"JULIE: Well, the West African one is no problem ...","q":28,"invalidTime":false},{"id":"31","start":211.11,"end":212.66899999999998,"text":"[Q28答案句] There's one in the Resources Room.","q":28,"invalidTime":false},{"id":"32","start":212.66899999999998,"end":218.37,"text":"TREVOR: Oh yeah, of course, the resources room; the islands are going to be more of a problem.","q":28,"invalidTime":false},{"id":"33","start":218.37,"end":225.25,"text":"(Q29) JULIE: Tell you what ... there's a very clear map of Santiago in that tourist brochure I showed you last week. Don't you remember it?","q":29,"invalidTime":false},{"id":"34","start":225.25,"end":229.389,"text":"TREVOR: Oh yeah ... that's right; we can just use the tourist brochure.","q":29,"invalidTime":false},{"id":"35","start":229.389,"end":233.439,"text":"JULIE: We also need statistics ... on several different things.","q":29,"invalidTime":false},{"id":"36","start":233.439,"end":234.639,"text":"TREVOR: Literacy rates.","q":29,"invalidTime":false},{"id":"37","start":234.639,"end":236.4,"text":"JULIE: Yes, and school places.","q":29,"invalidTime":false},{"id":"38","start":236.4,"end":238.15,"text":"TREVOR: How about the encyclopaedia?","q":29,"invalidTime":false},{"id":"39","start":238.15,"end":240.3,"text":"JULIE: Nah ... not up-to-date enough!","q":29,"invalidTime":false},{"id":"40","start":240.3,"end":243,"text":"[Q29答案句] TREVOR: Mmm ... why don't we call the embassy?","q":29,"invalidTime":false},{"id":"41","start":243,"end":245.53,"text":"JULIE: Oh ... someone's enthusiastic!","q":29,"invalidTime":false},{"id":"42","start":245.53,"end":247.629,"text":"TREVOR: Well ... if something's worth doing ...","q":29,"invalidTime":false},{"id":"43","start":247.629,"end":250.639,"text":"JULIE: I know ... it's worth doing well ... OK.","q":29,"invalidTime":false},{"id":"44","start":250.639,"end":254.25900000000001,"text":"(Q30) [Q30答案句] TREVOR: We can find out statistics on school places from them as well.","q":30,"invalidTime":false},{"id":"45","start":254.25900000000001,"end":255.819,"text":"JULIE: Might as well.","q":30,"invalidTime":false},{"id":"46","start":255.819,"end":258.319,"text":"TREVOR: Look, Julie, it's almost time for our tutorials ... we can meet again on Monday ... but we need to prepare some stuff before then ...","q":30,"invalidTime":false}],"matches":{"21":{"all":["[Q21答案句] JULIE: And five minutes for questions?"],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"22":{"all":["[Q22答案句] TREVOR: And is this one going to be assessed?JULIE: No ... not this time round ... because it's the first one ... you know."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"23":{"all":["[Q23答案句] JULIE: Yes ... OK ... I'll take notes, shall I?TREVOR: Yeah, that'll be a help ..."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"24":{"all":["[Q24答案句] TREVOR: Well ... Dr White said we shouldn't go into that sort of detail."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"25":{"all":["(Q25) [Q25答案句] JULIE: OK ... so ... general overview of education.TREVOR: Of course ...&nbsp;"],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"26":{"all":["[Q26答案句] JULIE: Nope ... that goes in the Language Policy Seminar ... don't you remember?TREVOR: Are you sure?JULIE: Positive."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"27":{"all":["[Q27答案句] JULIE: No problem ... we'll get that from the media room ... must remember to book it ..."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"28":{"all":["[Q28答案句] There's one in the Resources Room."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"29":{"all":["[Q29答案句] TREVOR: Mmm ... why don't we call the embassy?"],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"30":{"all":["(Q30) [Q30答案句] TREVOR: We can find out statistics on school places from them as well."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true}}},"answerCloud":{"sha":"88ddf0970114dd3f6b24bbf16c9c2fb18e3613df","path":"7-4-3 句子填空 答案词.txt"},"topicCatalog":["生物&环境类"],"tagArchiveFiles":{"考点":"part1填空题 - 考点库标签- 考点.txt","审题预测":"part1填空题 - 考点库标签- 审题预测.txt","答案前置":"part1填空题 - 考点库标签- 答案前置.txt"},"tagCatalog":{"tags":["拼写（字母）","拼写（数字）","拼写（字母+数字）","(审题可预测)❗️干扰项：答案空类型明显","答案前置（被动语态）","答案前置（定语从句）","答案前置（介词短语 / 词组题）","答案前置（adj.+n.）","答案前置（所有格）","(听中)记录疑似答案💠(听中)关注问句-答案词」💠+等另一人确认","(听中)记录疑似答案+代词指代","(听中)记录疑似答案+空前定位/限定词【语序调换/答案前置】","(空前)限定词的同义替换","答案前置- 答案空后括号内容 - 修饰成分","(仅听中)干扰项","得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】","(空后)同义替换","答案空前 明显连接词","定位词","逻辑连接词 - 暗含的顺序词"],"children":{"答案前置- 答案空后括号内容 - 修饰成分":[],"答案前置（定语从句）":[{"id":"dab54cb8-eeaf-4864-b8ad-b245905f1883","name":"答案空在定语从句内"},{"id":"1547cd1f-63de-4dc2-9916-daba6a96277d","name":"答案空+定语从句"}],"(审题可预测)❗️干扰项：答案空类型明显":[{"id":"79b8bab4-e9c9-4e61-9684-71850a817717","name":"答案词得出方式：强调信号词"},{"id":"1b0c329b-f118-40f6-8f7d-eb7914326f98","name":"答案词得出方式：跟(限定词)同义替换"},{"id":"58cc63c5-252b-4bd4-acc5-01479b8b5646","name":"答案词得出方式：依据题目内容限定 排除错误答案"}],"答案前置（介词短语 / 词组题）":[],"答案前置（被动语态）":[{"id":"392db4eb-88df-497c-9731-1745edcddbdf","name":"... + 被动语态 + 答案空"},{"id":"b8bd2ec5-97d0-4c74-8f43-2f4583f8d8dc","name":"答案空+被动语态"}],"(听中)记录疑似答案+空前定位/限定词【语序调换/答案前置】":[],"答案空前 明显连接词":[{"id":"05597fed-0301-4e10-b01d-d6181d6aa3b7","name":"答案空前 出现表并列连接词，注意听 同义替换"},{"id":"82c44d43-412d-439f-a861-65e90a7d661e","name":"答案空前 举例 连接词"}],"(空前)限定词的同义替换":[{"id":"42751112-e7c7-42db-959c-34a928b53c22","name":"(空前)限定词(v.)的同义替换"},{"id":"92bb42f2-c6a5-4ec0-8722-4044a7a83ec4","name":"(空前)限定词(adj.)的同义替换"},{"id":"bec46afd-3d85-47e8-b5d1-5368c0e19b52","name":"(空前)限定词(adv. / prep.)的同义替换"},{"id":"edb1568d-b990-4b5a-b2ec-33d0c657552b","name":"(空前)限定词(普通n.)的同义替换"},{"id":"fe6e6587-fc21-4802-a940-7dcb4aaec767","name":"(空前)限定词(否定类)的同义替换"},{"id":"3b998d2d-9c24-4515-846e-11d4fe7211ec","name":"数量表达"},{"id":"4583a368-c516-4073-962f-5826efb22964","name":"时间表达"}],"拼写（数字）":[{"id":"8bbe8b21-88e2-4096-85e1-ee556ba44c09","name":"电话"},{"id":"d6ca606f-9a21-4d12-bc56-74767f46b1a7","name":"具体时间"},{"id":"6d179315-a54c-46a9-9893-7946ece8f2d0","name":"日期(数字+月份词)"},{"id":"67e4546d-3861-41e6-88ce-2ac6a44f7677","name":"价格"},{"id":"6115cab2-926d-4ba0-bf0c-6d253fd3e6c6","name":"年龄"},{"id":"88352cf3-e5f7-4093-abf4-042f156f1e1e","name":"reference number"}],"得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】":[],"(仅听中)干扰项":[{"id":"59dfd075-58e2-41c1-9005-b5c5e8664dc9","name":"否定表达"},{"id":"2e9b7dbf-1666-462b-b8a0-d9f849713ef9","name":"强调信号词"},{"id":"9c392b9f-bee1-4f65-bd85-d99b915f799f","name":"不符合限定词（却可能是 but后跟出的，所以but后不一定是正确答案， 也可能是无关信息）"}],"定位词":[{"id":"be5bbb56-6a5c-4cfb-b9e8-753d8cdb6612","name":"(审题)空前无实义词，跟上一行/小标题"},{"id":"32a3ec2d-618d-4bd6-9ec2-79493fdaf3a0","name":"(审题)紧挨空前是限定词， 再往前是名词时， 需要再往前面找 分级标题 作为限定词（因为非分级标题的名词可能会后置）"},{"id":"f541be10-0566-4e32-a764-6006c2c36b69","name":"(审题)「空前无实词，且上一行以答案词结尾」"},{"id":"23fcf204-37ba-47ff-83ff-fad4b86b8c9c","name":"(审题)。画空后定位词or限定词 in case语序调换/答案前置。  （除了明显的 数字、字母拼写考点的题之外，  其实如果答案空所在句，后面也有 普通名词类，  也需要画出来，作为定位词）"},{"id":"f382c226-2c15-4269-9989-add6007a6b92","name":"空前专有名词"},{"id":"7d0ecd95-b6a7-4932-8882-ac9133354999","name":"空前普通名词（原词）"},{"id":"2125d956-3112-439a-b641-a62a62581a91","name":"空前普通名词（同义替换）"},{"id":"a94d46a4-9aab-45c4-b8c7-ab7225b83b6b","name":"涉及语序调换，空后内容先出现"},{"id":"8146e362-8d82-47e0-a48b-5f1952e68721","name":"空前小标题/表头"},{"id":"60f873b4-6766-49a1-a3f6-e39e43d72fe8","name":"(听中) 关注问句"}],"(听中)记录疑似答案💠(听中)关注问句-答案词」💠+等另一人确认":[]},"order":["拼写（字母）","拼写（数字）","拼写（字母+数字）","(审题可预测)❗️干扰项：答案空类型明显","答案前置（被动语态）","答案前置（定语从句）","答案前置（介词短语 / 词组题）","答案前置（adj.+n.）","答案前置（所有格）","(听中)记录疑似答案💠(听中)关注问句-答案词」💠+等另一人确认","(听中)记录疑似答案+代词指代","(听中)记录疑似答案+空前定位/限定词【语序调换/答案前置】","(空前)限定词的同义替换","答案前置- 答案空后括号内容 - 修饰成分","(仅听中)干扰项","得出答案方式非常直观（跟定位 /“一定一考”），重点考【拼写掌握】","(空后)同义替换","答案空前 明显连接词","定位词","逻辑连接词 - 暗含的顺序词"]},"predictionCatalog":["专有名词（等拼写）","数字","数字+字母 组合（邮编等）","n.","可数名词 - 单数","可数名词 - 复数","不可数名词","动名词","adj.","v.","地点类","职业类","学科教育类","电话","具体时间","日期(数字+月份词 / 星期)","价格","衣物类","日期","媒介/渠道类","时间类","活动类","邮编","时长（数字+时间单位）","可数名词 - 单数（元音音素开头）","某种方式","星期词","身体部位类","月份词","运动类","日期(数字+月份词)","食物类"],"frontingCatalog":["被动语态","定语从句","介词短语 n.+prep+答案空 / 答案空+prep.+n.","空格附近 adj","答案空后括号 作为修饰成分","答案空在定语从句内","答案空+定语从句","adj.+ 答案空","答案空+n.","答案空 + be + adj.","adj.+答案空 / 答案空+n.","词组题（答案空与前或后内容 构成词组）","所有格","(审题) 答案空后出现普通名词or限定词  预测有语序调换"],"predictionParents":{"电话":"数字","具体时间":"数字","日期":"数字","价格":"数字","日期(数字+月份词)":"数字","可数名词 - 单数":"n.","可数名词 - 复数":"n.","不可数名词":"n.","动名词":"n.","时长（数字+ 时间单位）":"数字+字母/word 组合","时长（数字+时间单位）":"数字+字母/word 组合","邮编":"数字+字母/word 组合","可数名词 - 单数（元音音素开头）":"n.","星期词":"时间类","月份词":"时间类"},"frontingParents":{"答案空在定语从句内":"定语从句","答案空+定语从句":"定语从句","adj.+ 答案空":"空格附近 adj","答案空+n.":"空格附近 adj","答案空 + be + adj.":"空格附近 adj"}}
