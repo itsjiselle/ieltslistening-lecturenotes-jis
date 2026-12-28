@@ -1,0 +1,170 @@
+7-1-3 lecture notes
+未命名主题
+话题分类：未分类
+题型：Part 3 单选题
+
+Q24 Janice thinks that employers should encourage workers who are
+考点位置：题干
+正确答案：A
+存疑：未标记
+A. potential leaders. ✅
+原文依据：What managers should be targeting is those employees who can take the lead in a situation and are not afraid to accept the idea of responsibility.
+讲解备注：take the lead  = leaders
+考点：同义替换（解释型）
+B. open to new ideas. ❌
+原文依据：to accept the idea of responsibility
+讲解备注：不能因为idea原词出现就选。 idea 在这里指观念、理念， 去寻找能够接受responsibility这一「理念」的employee， 跟是否open to new无关
+考点：❌排除依据：仅提及，不符合 选项 限定
+C. good at teamwork. ❌
+讲题路径：◾️ employers：题干 同义替换 manager = employer
+
+Q25 Janice suggests that managers may find it difficult to
+考点位置：题干
+正确答案：B
+存疑：未标记
+B. balance conflicting needs. ✅
+原文依据：JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other.
+讲解备注：强调信号词： but I think one of the most important xxx is ...
+consider A on one hand and B on the other = balance
+individual needs vs. group co-operation and conformity = conflicting
+考点：正确答案引出- 强调表达
+A. form successful groups. ❌
+讲解备注：[Q25答案句]
+C. deal with uncooperative workers. ❌
+原文依据：JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other.
+讲解备注：co-operation 可能认为听到原词，但没有提到 deal with 这类的workers
+讲题路径：◾️ difficult：= hard
+
+Q26 Janice believes employers should look for job applicants who
+考点位置：题干
+正确答案：A
+存疑：未标记
+A. can think independently. ✅
+原文依据：When the personnel department is choosing between applicants they need to look for someone who's broken the mould and can think for themselves.
+讲解备注：[Q26答案句A]
+B. will obey the system. ❌
+原文依据：Instead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.
+讲解备注：will do as they're told  语义上 不符合 obey
+考点：❌排除依据：仅提及，不符合 选项 限定
+C. can solve problems. ❌
+原文依据：Instead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.
+讲解备注：原词 换了个语序而已， 并且 和B并列出现
+
+Q27 Janice believes managers should
+考点位置：题干
+正确答案：B
+存疑：未标记
+B. encourage co-operation early on. ✅
+原文依据：What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately.
+讲解备注：some of incentives = encourage 
+right at the beginning = early on
+C. increase financial incentives. ❌
+原文依据：JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.
+
+Also the incentive should be something the individual actually wants, and this isn't always just money.
+讲解备注：[Q27干扰项C incentive 原词]
+[Q27干扰项C： money = financial， not always ...]
+rewards = incentive
+考点：❌排除依据：仅提及，不符合 选项 限定
+A. demonstrate good behaviour. ❌
+
+原文：
+(Q21（笔记填空）) TUTOR: Well, you've both been looking at different styles of managing individuals in companies and the workplace.
+
+How's the research going, Philip?
+
+PHILIP: Well, I've been looking at why individualism, I mean individual differences, are such an important area of management studies.
+
+When you think about any organization, be it a family business or a multinational company, they are all fundamentally a group of people working together.
+
+But it's what these individuals contribute to their places of work that makes you realize how important they are.
+
+Of course they bring different ideas, but it's also their attitudes and their experiences of learning.
+
+Diversity is important in these areas too.
+
+TUTOR: So why do people behave so differently from one another at work?
+
+PHILIP: There are lots of reasons but research has shown a lot of it comes down to personality.
+
+And the other factor is gender.
+
+It's a well-known fact that men and women do lots of things in different ways, and the workplace is no different.
+
+TUTOR: Did you look at the effects of this variation on companies?
+
+PHILIP: Yes, I did. On the positive side, exposure to such diversity helps encourage creativity which is generally an asset to a company.
+
+But unfortunately individual differences are also the root of conflict between staff and they can lead to difficulties for management, which can sometimes be serious.
+
+TUTOR: Thanks, Philip. So now I guess the two main things to remember here are to identify individual talent and then to utilize it.
+
+(Q24) So Janice, you were looking at identifying different talents in workers.
+
+Do you think this is easy for managers to do?
+
+JANICE: Well, currently teamwork is in fashion in the workplace and in my opinion the importance of the individual is generally neglected.
+
+[Q24答案句：A] What managers should be targeting is those employees who can take the lead in a situation and are not afraid to accept the idea of responsibility.
+
+(Q25) TUTOR: That's true Janice but unfortunately many managers think the entire notion of encouraging individuality amongst their staff is far too hard.
+
+[Q25答案句] JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other.
+
+It requires creative thinking on the part of management to avoid tension.
+
+(Q26) TUTOR: So Janice, what kind of people do you think companies should be looking for?
+
+JANICE: Well, it has to start from the very beginning when companies are looking for new employees.
+
+[Q26答案句A] When the personnel department is choosing between applicants they need to look for someone who's broken the mould and can think for themselves.
+
+Instead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.
+
+I'm not convinced these qualities are actually the most important.
+
+(Q27) TUTOR: So do you think being a good team player is overrated?
+
+JANICE: NO, it's not overrated.
+
+You do need to learn the rules and learn them fast.
+
+No individual can get around this if you're working in an organization.
+
+TUTOR: So how should managers deal with this?
+
+[Q27干扰项C incentive 原词] JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.
+
+[Q27答案句B] What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately.
+
+[Q27干扰项C： money = financial， not always ...] Also the incentive should be something the individual actually wants, and this isn't always just money.
+
+(Q28（句子填空）) TUTOR: To come back to you, Philip.
+
+You were saying that recognition of good performers is essential.
+
+What else should managers be looking for?
+
+[Q28答案句] PHILIP: Well, managing people means you not only have an understanding of your employees, but you also recognise the culture of the organization.
+
+In fact, for some organizations creativity and individuality may be the last thing they want to see during working hours!
+
+TUTOR: Very true.
+
+(Q29) PHILIP: Yes, but managing people isn't as easy as it looks.
+
+[Q29答案句， increase 定位] For example, change in the workplace can be quite tricky, especially if there's a need to increase profit.
+
+(Q30) [关注逻辑连接词 and 过渡到吓一条] And at times like these managers may have to give priority to profit rather than individual staff needs.
+
+TUTOR: Yes, and that creates difficult situations for people.
+
+[Q30答案句] PHILIP: Yes but what's important is that managers are able to deal with quite high levels of personal stress.
+
+During times of change they should be thinking not only about the strain on their staff but take time out to think of themselves.
+
+TUTOR: Absolutely. So what are the implications of that for ...
+
+以下数据用于恢复排版、标记与选项顺序，请勿修改。
+--- JISELLE NOTES DATA V1 ---
+{"version":1,"sets":[{"id":"set-0b159021-f043-4c1a-9363-a0b2d507293d","index":"7-1-3","title":"未命名主题","type":"单选题","moduleId":"part3-single","source":"itsjiselle/ielts-listening-questions-pdf / 7-1-3 英文.srt","transcript":"(Q21（笔记填空）) TUTOR: Well, you've both been looking at different styles of managing individuals in companies and the workplace.\n\nHow's the research going, Philip?\n\nPHILIP: Well, I've been looking at why individualism, I mean individual differences, are such an important area of management studies.\n\nWhen you think about any organization, be it a family business or a multinational company, they are all fundamentally a group of people working together.\n\nBut it's what these individuals contribute to their places of work that makes you realize how important they are.\n\nOf course they bring different ideas, but it's also their attitudes and their experiences of learning.\n\nDiversity is important in these areas too.\n\nTUTOR: So why do people behave so differently from one another at work?\n\nPHILIP: There are lots of reasons but research has shown a lot of it comes down to personality.\n\nAnd the other factor is gender.\n\nIt's a well-known fact that men and women do lots of things in different ways, and the workplace is no different.\n\nTUTOR: Did you look at the effects of this variation on companies?\n\nPHILIP: Yes, I did. On the positive side, exposure to such diversity helps encourage creativity which is generally an asset to a company.\n\nBut unfortunately individual differences are also the root of conflict between staff and they can lead to difficulties for management, which can sometimes be serious.\n\nTUTOR: Thanks, Philip. So now I guess the two main things to remember here are to identify individual talent and then to utilize it.\n\n(Q24) So Janice, you were looking at identifying different talents in workers.\n\nDo you think this is easy for managers to do?\n\nJANICE: Well, currently teamwork is in fashion in the workplace and in my opinion the importance of the individual is generally neglected.\n\n[Q24答案句：A] What managers should be targeting is those employees who can take the lead in a situation and are not afraid to accept the idea of responsibility.\n\n(Q25) TUTOR: That's true Janice but unfortunately many managers think the entire notion of encouraging individuality amongst their staff is far too hard.\n\n[Q25答案句] JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other.\n\nIt requires creative thinking on the part of management to avoid tension.\n\n(Q26) TUTOR: So Janice, what kind of people do you think companies should be looking for?\n\nJANICE: Well, it has to start from the very beginning when companies are looking for new employees.\n\n[Q26答案句A] When the personnel department is choosing between applicants they need to look for someone who's broken the mould and can think for themselves.\n\nInstead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.\n\nI'm not convinced these qualities are actually the most important.\n\n(Q27) TUTOR: So do you think being a good team player is overrated?\n\nJANICE: NO, it's not overrated.\n\nYou do need to learn the rules and learn them fast.\n\nNo individual can get around this if you're working in an organization.\n\nTUTOR: So how should managers deal with this?\n\n[Q27干扰项C incentive 原词] JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.\n\n[Q27答案句B] What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately.\n\n[Q27干扰项C： money = financial， not always ...] Also the incentive should be something the individual actually wants, and this isn't always just money.\n\n(Q28（句子填空）) TUTOR: To come back to you, Philip.\n\nYou were saying that recognition of good performers is essential.\n\nWhat else should managers be looking for?\n\n[Q28答案句] PHILIP: Well, managing people means you not only have an understanding of your employees, but you also recognise the culture of the organization.\n\nIn fact, for some organizations creativity and individuality may be the last thing they want to see during working hours!\n\nTUTOR: Very true.\n\n(Q29) PHILIP: Yes, but managing people isn't as easy as it looks.\n\n[Q29答案句， increase 定位] For example, change in the workplace can be quite tricky, especially if there's a need to increase profit.\n\n(Q30) [关注逻辑连接词 and 过渡到吓一条] And at times like these managers may have to give priority to profit rather than individual staff needs.\n\nTUTOR: Yes, and that creates difficult situations for people.\n\n[Q30答案句] PHILIP: Yes but what's important is that managers are able to deal with quite high levels of personal stress.\n\nDuring times of change they should be thinking not only about the strain on their staff but take time out to think of themselves.\n\nTUTOR: Absolutely. So what are the implications of that for ...","qs":[{"id":24,"stem":"Janice thinks that employers should encourage workers who are","h":[],"focus":"题干","answer":"A","order":["A","B","C"],"teaching":"◾️ employers：题干 同义替换 manager = employer","caution":"","options":[{"id":"A","text":"potential leaders.","evidence":"What managers should be targeting is those employees who can take the lead in a situation and are not afraid to accept the idea of responsibility.","note":"take the lead  = leaders","tags":["同义替换（解释型）"],"highlights":[],"eh":[],"verdict":"correct","manualVerdict":true,"needsAnswerReview":false,"singleTrap":false,"evidenceFormats":[],"subTags":[]},{"id":"B","text":"open to new ideas.","evidence":"to accept the idea of responsibility","note":"不能因为idea原词出现就选。 idea 在这里指观念、理念， 去寻找能够接受responsibility这一「理念」的employee， 跟是否open to new无关","tags":["❌排除依据：仅提及，不符合 选项 限定"],"highlights":[],"eh":[],"verdict":"wrong","manualVerdict":true,"needsAnswerReview":false,"evidenceFormats":[],"subTags":[]},{"id":"C","text":"good at teamwork.","evidence":"","note":"","tags":[],"highlights":[],"eh":[],"verdict":"wrong","manualVerdict":true,"needsAnswerReview":false}],"srtMatches":{"all":["[Q24答案句：A] What managers should be targeting is those employees who can take the lead in a situation and are not afraid to accept the idea of responsibility."],"options":{"A":["[Q24答案句：A] What managers should be targeting is those employees who can take the lead in a situation and are not afraid to accept the idea of responsibility."],"B":[],"C":[]},"roles":{"A":["correct"],"B":[],"C":[]},"ambiguous":false},"formats":[{"start":19,"end":28,"kind":"underline"},{"start":36,"end":45,"kind":"underline"}],"glossary":[{"id":"7b6715f6-8b11-45db-b4d4-ffb060b7a231","kind":"teaching","target":"stem","start":19,"end":28,"term":"employers","meaning":"题干 同义替换 manager = employer"}]},{"id":25,"stem":"Janice suggests that managers may find it difficult to","h":[],"focus":"题干","answer":"B","order":["B","A","C"],"teaching":"◾️ difficult：= hard","caution":"","options":[{"id":"A","text":"form successful groups.","evidence":"","note":"[Q25答案句]","tags":[],"highlights":[],"eh":[],"verdict":"wrong","manualVerdict":true,"needsAnswerReview":false,"evidenceFormats":[],"subTags":[],"formats":[{"start":0,"end":4,"kind":"underline"},{"start":16,"end":22,"kind":"underline"}]},{"id":"B","text":"balance conflicting needs.","evidence":"JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other.","note":"强调信号词： but I think one of the most important xxx is ...\nconsider A on one hand and B on the other = balance\nindividual needs vs. group co-operation and conformity = conflicting","tags":["正确答案引出- 强调表达"],"highlights":[],"eh":[],"verdict":"correct","manualVerdict":true,"needsAnswerReview":false,"singleTrap":false,"formats":[{"start":20,"end":25,"kind":"underline"},{"start":0,"end":7,"kind":"underline"}],"evidenceFormats":[{"start":18,"end":73,"kind":"bold"},{"start":18,"end":73,"kind":"violet"}],"subTags":[]},{"id":"C","text":"deal with uncooperative workers.","evidence":"JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other.","note":"co-operation 可能认为听到原词，但没有提到 deal with 这类的workers","tags":[],"highlights":[],"eh":[],"verdict":"wrong","manualVerdict":true,"needsAnswerReview":false,"formats":[{"start":0,"end":9,"kind":"underline"}],"evidenceFormats":[{"start":151,"end":163,"kind":"strike"}],"subTags":[]}],"srtMatches":{"all":["[Q25答案句] JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other."],"options":{"A":[],"B":[],"C":[]},"roles":{"A":[],"B":[],"C":[]},"ambiguous":true},"formats":[{"start":21,"end":29,"kind":"underline"},{"start":42,"end":51,"kind":"underline"}],"glossary":[{"id":"50bbb303-84f3-44db-afa1-ba219025992c","kind":"teaching","target":"stem","start":42,"end":51,"term":"difficult","meaning":"= hard"}]},{"id":26,"stem":"Janice believes employers should look for job applicants who","h":[],"focus":"题干","answer":"A","order":["A","B","C"],"teaching":"","caution":"","options":[{"id":"A","text":"can think independently.","evidence":"When the personnel department is choosing between applicants they need to look for someone who's broken the mould and can think for themselves.","note":"[Q26答案句A]","tags":[],"highlights":[],"eh":[],"verdict":"correct","manualVerdict":true,"needsAnswerReview":false,"singleTrap":false},{"id":"B","text":"will obey the system.","evidence":"Instead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.","note":"will do as they're told  语义上 不符合 obey","tags":["❌排除依据：仅提及，不符合 选项 限定"],"highlights":[],"eh":[],"verdict":"wrong","manualVerdict":true,"needsAnswerReview":false,"audioSelection":{"srtSha":"31a02015b2c6eeff7ab670b68ca6293279847f68","cues":[{"id":"25","start":280.649,"end":291.769,"text":"Instead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.","q":26,"invalidTime":false}],"updatedAt":"2026-12-28T05:48:55.338Z"},"evidenceFormats":[{"start":120,"end":147,"kind":"violet"}],"subTags":[],"singleTrap":true},{"id":"C","text":"can solve problems.","evidence":"Instead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.","note":"原词 换了个语序而已， 并且 和B并列出现","tags":[],"highlights":[],"eh":[],"verdict":"wrong","manualVerdict":true,"needsAnswerReview":false,"singleTrap":true,"audioSelection":{"srtSha":"31a02015b2c6eeff7ab670b68ca6293279847f68","cues":[{"id":"25","start":280.649,"end":291.769,"text":"Instead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.","q":26,"invalidTime":false}],"updatedAt":"2026-12-28T05:50:13.363Z"},"evidenceFormats":[{"start":104,"end":118,"kind":"highlight"}],"subTags":[]}],"srtMatches":{"all":["[Q26答案句A] When the personnel department is choosing between applicants they need to look for someone who's broken the mould and can think for themselves."],"options":{"A":["[Q26答案句A] When the personnel department is choosing between applicants they need to look for someone who's broken the mould and can think for themselves."],"B":[],"C":[]},"roles":{"A":["correct"],"B":[],"C":[]},"ambiguous":false}},{"id":27,"stem":"Janice believes managers should","h":[],"focus":"题干","answer":"B","order":["B","C","A"],"teaching":"","caution":"","options":[{"id":"A","text":"demonstrate good behaviour.","evidence":"","note":"","tags":[],"highlights":[],"eh":[],"verdict":"wrong","manualVerdict":true,"needsAnswerReview":false},{"id":"B","text":"encourage co-operation early on.","evidence":"What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately.","note":"some of incentives = encourage \nright at the beginning = early on","tags":[],"highlights":[],"eh":[],"verdict":"correct","manualVerdict":true,"needsAnswerReview":false,"singleTrap":false,"evidenceFormats":[{"start":43,"end":65,"kind":"highlight"}],"subTags":[],"audioSelection":{"srtSha":"31a02015b2c6eeff7ab670b68ca6293279847f68","cues":[{"id":"32","start":313.1,"end":322.75,"text":"[Q27干扰项C incentive 原词] JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.","q":27,"invalidTime":false},{"id":"33","start":322.75,"end":330.149,"text":"[Q27答案句B] What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately.","q":27,"invalidTime":false}],"updatedAt":"2026-12-28T05:57:15.273Z"}},{"id":"C","text":"increase financial incentives.","evidence":"JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.\n\nAlso the incentive should be something the individual actually wants, and this isn't always just money.","note":"[Q27干扰项C incentive 原词]\n[Q27干扰项C： money = financial， not always ...]\nrewards = incentive","tags":["❌排除依据：仅提及，不符合 选项 限定"],"highlights":[],"eh":[],"verdict":"wrong","manualVerdict":true,"needsAnswerReview":false,"evidenceFormats":[],"subTags":[]}],"srtMatches":{"all":["[Q27干扰项C incentive 原词] JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.","[Q27答案句B] What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately.","[Q27干扰项C： money = financial， not always ...] Also the incentive should be something the individual actually wants, and this isn't always just money."],"options":{"A":[],"B":["[Q27答案句B] What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately."],"C":["[Q27干扰项C incentive 原词] JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.","[Q27干扰项C： money = financial， not always ...] Also the incentive should be something the individual actually wants, and this isn't always just money."]},"roles":{"A":[],"B":["correct"],"C":["wrong"]},"ambiguous":false},"formats":[{"start":16,"end":24,"kind":"underline"}]}],"topicCategory":"","topicUpdatedAt":"2026-12-25T09:55:29.185Z","singleTranscript":{"srtSha":"31a02015b2c6eeff7ab670b68ca6293279847f68","cues":[{"id":"0","start":44.7,"end":52.25,"text":"(Q21（笔记填空）) TUTOR: Well, you've both been looking at different styles of managing individuals in companies and the workplace.","q":21,"invalidTime":false},{"id":"1","start":52.25,"end":54.299,"text":"How's the research going, Philip?","q":21,"invalidTime":false},{"id":"2","start":54.299,"end":63.75,"text":"PHILIP: Well, I've been looking at why individualism, I mean individual differences, are such an important area of management studies.","q":21,"invalidTime":false},{"id":"3","start":63.75,"end":73.7,"text":"When you think about any organization, be it a family business or a multinational company, they are all fundamentally a group of people working together.","q":21,"invalidTime":false},{"id":"4","start":73.7,"end":79.42,"text":"But it's what these individuals contribute to their places of work that makes you realize how important they are.","q":21,"invalidTime":false},{"id":"5","start":79.42,"end":85.519,"text":"Of course they bring different ideas, but it's also their attitudes and their experiences of learning.","q":21,"invalidTime":false},{"id":"6","start":85.519,"end":88.67,"text":"Diversity is important in these areas too.","q":21,"invalidTime":false},{"id":"7","start":88.67,"end":93.59899999999999,"text":"TUTOR: So why do people behave so differently from one another at work?","q":21,"invalidTime":false},{"id":"8","start":93.59899999999999,"end":99.769,"text":"PHILIP: There are lots of reasons but research has shown a lot of it comes down to personality.","q":21,"invalidTime":false},{"id":"9","start":99.769,"end":101.9,"text":"And the other factor is gender.","q":21,"invalidTime":false},{"id":"10","start":101.9,"end":109.15,"text":"It's a well-known fact that men and women do lots of things in different ways, and the workplace is no different.","q":21,"invalidTime":false},{"id":"11","start":109.15,"end":112.35900000000001,"text":"TUTOR: Did you look at the effects of this variation on companies?","q":21,"invalidTime":false},{"id":"12","start":112.35900000000001,"end":121.92,"text":"PHILIP: Yes, I did. On the positive side, exposure to such diversity helps encourage creativity which is generally an asset to a company.","q":21,"invalidTime":false},{"id":"13","start":121.92,"end":195.06,"text":"But unfortunately individual differences are also the root of conflict between staff and they can lead to difficulties for management, which can sometimes be serious.","q":21,"invalidTime":false},{"id":"14","start":195.06,"end":205.219,"text":"TUTOR: Thanks, Philip. So now I guess the two main things to remember here are to identify individual talent and then to utilize it.","q":21,"invalidTime":false},{"id":"15","start":205.219,"end":210.099,"text":"(Q24) So Janice, you were looking at identifying different talents in workers.","q":24,"invalidTime":false},{"id":"16","start":210.099,"end":213.349,"text":"Do you think this is easy for managers to do?","q":24,"invalidTime":false},{"id":"17","start":213.349,"end":222.81900000000002,"text":"JANICE: Well, currently teamwork is in fashion in the workplace and in my opinion the importance of the individual is generally neglected.","q":24,"invalidTime":false},{"id":"18","start":222.81900000000002,"end":232.449,"text":"[Q24答案句：A] What managers should be targeting is those employees who can take the lead in a situation and are not afraid to accept the idea of responsibility.","q":24,"invalidTime":false},{"id":"19","start":232.449,"end":242.55,"text":"(Q25) TUTOR: That's true Janice but unfortunately many managers think the entire notion of encouraging individuality amongst their staff is far too hard.","q":25,"invalidTime":false},{"id":"20","start":242.55,"end":255.62,"text":"[Q25答案句] JANICE: Yes, that may be true but I think one of the most important tasks of managers is to consider the needs of the individual on one hand and group co-operation and conformity on the other.","q":25,"invalidTime":false},{"id":"21","start":255.62,"end":260.298,"text":"It requires creative thinking on the part of management to avoid tension.","q":25,"invalidTime":false},{"id":"22","start":260.298,"end":265.72,"text":"(Q26) TUTOR: So Janice, what kind of people do you think companies should be looking for?","q":26,"invalidTime":false},{"id":"23","start":265.72,"end":271.25,"text":"JANICE: Well, it has to start from the very beginning when companies are looking for new employees.","q":26,"invalidTime":false},{"id":"24","start":271.25,"end":280.649,"text":"[Q26答案句A] When the personnel department is choosing between applicants they need to look for someone who's broken the mould and can think for themselves.","q":26,"invalidTime":false},{"id":"25","start":280.649,"end":291.769,"text":"Instead, people making these decisions often use a range of psychological tests to see if a person is a problem solver, or will do as they're told.","q":26,"invalidTime":false},{"id":"26","start":291.769,"end":295.959,"text":"I'm not convinced these qualities are actually the most important.","q":26,"invalidTime":false},{"id":"27","start":295.959,"end":299.85,"text":"(Q27) TUTOR: So do you think being a good team player is overrated?","q":27,"invalidTime":false},{"id":"28","start":299.85,"end":303,"text":"JANICE: NO, it's not overrated.","q":27,"invalidTime":false},{"id":"29","start":303,"end":306.16,"text":"You do need to learn the rules and learn them fast.","q":27,"invalidTime":false},{"id":"30","start":306.16,"end":310.3,"text":"No individual can get around this if you're working in an organization.","q":27,"invalidTime":false},{"id":"31","start":310.3,"end":313.1,"text":"TUTOR: So how should managers deal with this?","q":27,"invalidTime":false},{"id":"32","start":313.1,"end":322.75,"text":"[Q27干扰项C incentive 原词] JANICE: Rewards. When an individual demonstrates the behaviour the organisation expects, some kind of incentive can be given.","q":27,"invalidTime":false},{"id":"33","start":322.75,"end":330.149,"text":"[Q27答案句B] What's important here is that this happens right at the beginning so new recruits learn the rules of the system immediately.","q":27,"invalidTime":false},{"id":"34","start":330.149,"end":337,"text":"[Q27干扰项C： money = financial， not always ...] Also the incentive should be something the individual actually wants, and this isn't always just money.","q":27,"invalidTime":false},{"id":"35","start":337,"end":340.1,"text":"(Q28（句子填空）) TUTOR: To come back to you, Philip.","q":28,"invalidTime":false},{"id":"36","start":340.1,"end":344.55,"text":"You were saying that recognition of good performers is essential.","q":28,"invalidTime":false},{"id":"37","start":344.55,"end":346.699,"text":"What else should managers be looking for?","q":28,"invalidTime":false},{"id":"38","start":346.699,"end":357,"text":"[Q28答案句] PHILIP: Well, managing people means you not only have an understanding of your employees, but you also recognise the culture of the organization.","q":28,"invalidTime":false},{"id":"39","start":357,"end":364.35,"text":"In fact, for some organizations creativity and individuality may be the last thing they want to see during working hours!","q":28,"invalidTime":false},{"id":"40","start":364.35,"end":365.5,"text":"TUTOR: Very true.","q":28,"invalidTime":false},{"id":"41","start":365.5,"end":369.36,"text":"(Q29) PHILIP: Yes, but managing people isn't as easy as it looks.","q":29,"invalidTime":false},{"id":"42","start":369.36,"end":376.55,"text":"[Q29答案句， increase 定位] For example, change in the workplace can be quite tricky, especially if there's a need to increase profit.","q":29,"invalidTime":false},{"id":"43","start":376.55,"end":384.509,"text":"(Q30) [关注逻辑连接词 and 过渡到吓一条] And at times like these managers may have to give priority to profit rather than individual staff needs.","q":30,"invalidTime":false},{"id":"44","start":384.509,"end":387.93,"text":"TUTOR: Yes, and that creates difficult situations for people.","q":30,"invalidTime":false},{"id":"45","start":387.93,"end":395,"text":"[Q30答案句] PHILIP: Yes but what's important is that managers are able to deal with quite high levels of personal stress.","q":30,"invalidTime":false},{"id":"46","start":395,"end":402.769,"text":"During times of change they should be thinking not only about the strain on their staff but take time out to think of themselves.","q":30,"invalidTime":false},{"id":"47","start":402.769,"end":405.269,"text":"TUTOR: Absolutely. So what are the implications of that for ...","q":30,"invalidTime":false}]},"srtSource":{"path":"7-1-3 英文.srt","sha":"31a02015b2c6eeff7ab670b68ca6293279847f68","fetchedAt":"2026-12-25T09:56:34.074Z"},"audioDirty":true}],"customTags":["❌否定排除 - 否定信号词","同义替换（近义词/平行替换）","同义替换（上下义）","同义替换（反向&否定）","同义替换（解释型）","❌排除依据: 仅提及 不符合题干限定","❌排除依据: Not Given","❌排除依据：仅提及，不符合 选项 限定","❌否定排除 - 语义","排除依据(考点在选项)： 偷换概念","考点-p3感受词替换","考点-p3态度类替换","正确答案引出- 强调表达","干扰项并列出现"],"tagOrder":["考点在题干","考点在选项","❌否定排除 - 否定信号词","同义替换（近义词/平行替换）","同义替换（上下义）","同义替换（反向&否定）","同义替换（解释型）","❌排除依据: 仅提及 不符合题干限定","❌排除依据: Not Given","❌排除依据：仅提及，不符合 选项 限定","❌否定排除 - 语义","排除依据(考点在选项)： 偷换概念","考点-p3感受词替换","考点-p3态度类替换","正确答案引出- 强调表达","干扰项并列出现"],"tagChildren":{"考点在题干":[{"id":"2420d87d-936b-468b-a119-63c7e1bfef50","name":"时间"},{"id":"b66a9bdc-5b16-4786-870d-662364e20c8a","name":"程度&数量"},{"id":"2a40e190-03cf-4107-b839-2f94fefb71c8","name":"具体v/adj限定"},{"id":"45ed9b76-678d-4f1e-ae9e-27ad013885ac","name":"介词限定"},{"id":"907c554a-596c-465b-8849-d862ee590ae7","name":"题干不完整，与选项构成完整句，题干末尾词"},{"id":"6f903fc9-2727-4939-be07-85fe9e92a8cc","name":"part3态度词"},{"id":"5ec2051e-506d-466e-9eba-b45d4fff0227","name":"part3情绪词"},{"id":"b9f4b935-91a8-40e5-8eae-973bf44055b0","name":"人名(part2)"},{"id":"c0067cbd-d738-4a0e-81e2-d240da32a82f","name":"人名(part3)"}],"❌排除依据: 仅提及 不符合题干限定":[{"id":"1c3da70b-6e79-4c56-b5e3-e4524bbe5752","name":"时间"},{"id":"0f0d6b20-4cdc-421b-ac00-c6c108035d7f","name":"程度&数量"},{"id":"f63bba97-5518-4c07-976e-6fd2dc4d60dc","name":"实义adj/v"},{"id":"21d068a5-7c0b-44c8-9533-145dd11903ea","name":"介词限定"},{"id":"92c78461-5838-48c1-8748-370f7333b425","name":"主语"},{"id":"c612bd25-40c0-4ca6-969d-f36b079f156c","name":"part3 态度词"}],"考点-p3态度类替换":[{"id":"5c0fcdab-b031-42e2-8a37-58a797a90903","name":"同意"},{"id":"97b4d6b3-2fcd-4ec7-ae83-759777eef2e5","name":"不确定/有可能"},{"id":"5179eadd-c7e3-4d5b-bfce-cdebf553b9ed","name":"不同意"}]},"topicCategories":["生物&环境类"]}
