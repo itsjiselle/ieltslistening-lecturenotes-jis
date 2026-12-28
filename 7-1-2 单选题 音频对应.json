@@ -1,0 +1,588 @@
+{
+  "version": 1,
+  "index": "7-1-2",
+  "audioData": {
+    "parserVersion": 2,
+    "index": "7-1-2",
+    "repo": "itsjiselle/ielts-listening-questions-pdf",
+    "ref": "828d356d66f9e93018f170b3178d75d9596dfc19",
+    "audioPath": "7-1-2.mp3",
+    "audioSha": "3ac7005cb2503dd80fd71b9aea0f45b98634bfb5",
+    "srtPath": "7-1-2 英文.srt",
+    "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+    "cues": [
+      {
+        "id": "0",
+        "start": 0.21,
+        "end": 3.693,
+        "text": "(Q11（单选）) Thank you all for coming to my talk this evening.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "1",
+        "start": 3.693,
+        "end": 6.931,
+        "text": "It's nice to see so many people in the audience.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "2",
+        "start": 6.931,
+        "end": 15.311,
+        "text": "For those of you who don't know very much about PS Camping, let me start by giving you some background information about the company.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "3",
+        "start": 15.311,
+        "end": 19.113,
+        "text": "The company started twenty-five years ago.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "4",
+        "start": 19.113,
+        "end": 30.861,
+        "text": "[Q11答案句] It actually opened as a retail chain selling camping equipment, and then twenty years ago, it bought a small number of campsites in the UK, and began offering camping holidays.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "5",
+        "start": 30.861,
+        "end": 38.37,
+        "text": "The company grew rapidly and has been providing holidays in continental Europe for the last fifteen years.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "6",
+        "start": 38.37,
+        "end": 44.755,
+        "text": "(Q12) If you book a camping holiday with us, you'll have a choice of over three hundred sites.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "7",
+        "start": 44.755,
+        "end": 52.504,
+        "text": "In Italy we now have some 64 sites that we either own, or have exclusive use of.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "8",
+        "start": 52.504,
+        "end": 60.422,
+        "text": "[Q12答案句] France is where we have the majority of sites, and we currently have a project to expand into Switzerland.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "9",
+        "start": 60.422,
+        "end": 68.391,
+        "text": "We also have a number of sites in Northern Spain, particularly in the mountainous region of Picos de Europa.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "10",
+        "start": 68.391,
+        "end": 75.917,
+        "text": "We've upgraded all these Spanish sites, and improved them considerably from their original three-star rating.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "11",
+        "start": 75.917,
+        "end": 80.889,
+        "text": "(Q13) We believe our holidays offer superb facilities for the whole family.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "12",
+        "start": 80.889,
+        "end": 90.245,
+        "text": "Parents who want their children to be fully occupied for all or part of the day can take advantage of our children's activities.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "13",
+        "start": 90.245,
+        "end": 95.06700000000001,
+        "text": "These are organised by our well-qualified and enthusiastic staff.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "14",
+        "start": 95.06700000000001,
+        "end": 103.804,
+        "text": "Each day kicks off with a sports match, perhaps football, or volleyball, followed by an hour of drama for everyone.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "15",
+        "start": 103.804,
+        "end": 109.39099999999999,
+        "text": "This may include singing or dancing, mime or other activities.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "16",
+        "start": 109.39099999999999,
+        "end": 118.55799999999999,
+        "text": "[Q13答案句] In the afternoon, there's a different art activity for each day of the week including a poster competition or model making.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "17",
+        "start": 118.55799999999999,
+        "end": 128.505,
+        "text": "(Q14) What's more, our sites are truly child-friendly, and, with this in mind, we operate a no-noise rule in the evenings.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "18",
+        "start": 128.505,
+        "end": 141.745,
+        "text": "[Q14答案句] Children's evening activities usually finish at 9.30, or occasionally 10, and from 10.30 holiday-makers are expected to be quiet in the areas where there are tents.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "19",
+        "start": 141.745,
+        "end": 151.185,
+        "text": "(Q15) We want nothing to go wrong on a PS Camping holiday, but if it does, we also want all customers to be insured.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "20",
+        "start": 151.185,
+        "end": 158.65699999999998,
+        "text": "If you haven't organised an annual insurance policy of your own,&nbsp; you'll need to take out the low-cost cover we offer.&nbsp;",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "21",
+        "start": 158.65699999999998,
+        "end": 163.038,
+        "text": "[Q15答案句] and we require that you arrange this when you make your holiday reservation.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "22",
+        "start": 163.038,
+        "end": 169.087,
+        "text": "(Q16) There are many advantages to choosing PS Camping, and to recommending it to others.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "23",
+        "start": 169.087,
+        "end": 181.113,
+        "text": "As a regular customer, you'll be kept informed of special offers, and your friends can benefit from ten per cent off their holiday, or book a luxury tent for the price of a standard one.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "24",
+        "start": 181.113,
+        "end": 189.372,
+        "text": "[Q16答案句] In return, we'll send you a thank-you present, which you can choose from a list of high-quality items.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "25",
+        "start": 189.372,
+        "end": 194.015,
+        "text": "(Q17（配对）) When it comes to our tents, these are equipped to the highest standard.",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "26",
+        "start": 194.015,
+        "end": 204.185,
+        "text": "We really do think of every essential detail, from an oven and cooking rings fuelled by bottled gas, to mirrors in the bedroom areas.",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "27",
+        "start": 204.185,
+        "end": 215.863,
+        "text": "If you don't want to cook indoors, you can borrow a barbecue if you ask in advance for one to be made available, and there's even a picnic blanket to sit on outside your tent.",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "28",
+        "start": 215.863,
+        "end": 223.352,
+        "text": "(Q18) Inside, a box of games and toys can be found, and children's tents can be hired if required.",
+        "q": 18,
+        "invalidTime": false
+      },
+      {
+        "id": "29",
+        "start": 223.352,
+        "end": 235.957,
+        "text": "(Q19) All tents have a fridge, and if you want to spend the day on the beach, for example, ask for a specially designed PS Camping cool box, which will keep your food and drinks chilled.",
+        "q": 19,
+        "invalidTime": false
+      },
+      {
+        "id": "30",
+        "start": 235.957,
+        "end": 248.263,
+        "text": "(Q20) There are excellent washing facilities at all our sites, with washing machines and clothes lines in the central areas, along with mops and buckets in case your tent needs cleaning during your stay.",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "31",
+        "start": 248.263,
+        "end": 250.763,
+        "text": "All sites have a cafe and/or a shop for those who'd rather 'eat in' than dine at a local restaurant.",
+        "q": 20,
+        "invalidTime": false
+      }
+    ],
+    "matches": {
+      "11": {
+        "all": [
+          "[Q11答案句] It actually opened as a retail chain selling camping equipment, and then twenty years ago, it bought a small number of campsites in the UK, and began offering camping holidays."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "12": {
+        "all": [
+          "[Q12答案句] France is where we have the majority of sites, and we currently have a project to expand into Switzerland."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "13": {
+        "all": [
+          "[Q13答案句] In the afternoon, there's a different art activity for each day of the week including a poster competition or model making."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "14": {
+        "all": [
+          "[Q14答案句] Children's evening activities usually finish at 9.30, or occasionally 10, and from 10.30 holiday-makers are expected to be quiet in the areas where there are tents."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "15": {
+        "all": [
+          "[Q15答案句] and we require that you arrange this when you make your holiday reservation."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "16": {
+        "all": [
+          "[Q16答案句] In return, we'll send you a thank-you present, which you can choose from a list of high-quality items."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": 11,
+      "options": [
+        {
+          "id": "A",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "5",
+                "start": 30.861,
+                "end": 38.37,
+                "text": "The company grew rapidly and has been providing holidays in continental Europe for the last fifteen years.",
+                "q": 11,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:28:17.027Z"
+          }
+        },
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "3",
+                "start": 15.311,
+                "end": 19.113,
+                "text": "The company started twenty-five years ago.",
+                "q": 11,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:28:12.186Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "options": [
+        {
+          "id": "B",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "7",
+                "start": 44.755,
+                "end": 52.504,
+                "text": "In Italy we now have some 64 sites that we either own, or have exclusive use of.",
+                "q": 12,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:34:53.120Z"
+          }
+        },
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "8",
+                "start": 52.504,
+                "end": 60.422,
+                "text": "[Q12答案句] France is where we have the majority of sites, and we currently have a project to expand into Switzerland.",
+                "q": 12,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:35:05.993Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "options": [
+        {
+          "id": "A",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "14",
+                "start": 95.06700000000001,
+                "end": 103.804,
+                "text": "Each day kicks off with a sports match, perhaps football, or volleyball, followed by an hour of drama for everyone.",
+                "q": 13,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:37:41.826Z"
+          }
+        },
+        {
+          "id": "B",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "14",
+                "start": 95.06700000000001,
+                "end": 103.804,
+                "text": "Each day kicks off with a sports match, perhaps football, or volleyball, followed by an hour of drama for everyone.",
+                "q": 13,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:43:59.301Z"
+          }
+        },
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "16",
+                "start": 109.39099999999999,
+                "end": 118.55799999999999,
+                "text": "[Q13答案句] In the afternoon, there's a different art activity for each day of the week including a poster competition or model making.",
+                "q": 13,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:37:46.494Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "options": []
+    },
+    {
+      "id": 15,
+      "options": [
+        {
+          "id": "A",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "20",
+                "start": 151.185,
+                "end": 158.65699999999998,
+                "text": "If you haven't organised an annual insurance policy of your own,&nbsp; you'll need to take out the low-cost cover we offer.&nbsp;",
+                "q": 15,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:47:40.483Z"
+          }
+        },
+        {
+          "id": "B",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "20",
+                "start": 151.185,
+                "end": 158.65699999999998,
+                "text": "If you haven't organised an annual insurance policy of your own,&nbsp; you'll need to take out the low-cost cover we offer.&nbsp;",
+                "q": 15,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:47:43.372Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "options": [
+        {
+          "id": "B",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "23",
+                "start": 169.087,
+                "end": 181.113,
+                "text": "As a regular customer, you'll be kept informed of special offers, and your friends can benefit from ten per cent off their holiday, or book a luxury tent for the price of a standard one.",
+                "q": 16,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:52:56.541Z"
+          }
+        },
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "2d6382f54a7d01a727ada90d9646aede293992b2",
+            "cues": [
+              {
+                "id": "23",
+                "start": 169.087,
+                "end": 181.113,
+                "text": "As a regular customer, you'll be kept informed of special offers, and your friends can benefit from ten per cent off their holiday, or book a luxury tent for the price of a standard one.",
+                "q": 16,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-28T09:50:12.615Z"
+          }
+        }
+      ]
+    }
+  ]
+}
