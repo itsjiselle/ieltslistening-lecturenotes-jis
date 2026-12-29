@@ -415,6 +415,20 @@
   "questions": [
     {
       "id": 11,
+      "stemSelection": {
+        "srtSha": "030ee8b0aad75ed83e517fb33624d230f7cf73be",
+        "cues": [
+          {
+            "id": "3",
+            "start": 59.399,
+            "end": 67.9,
+            "text": "This is where people promise to donate money to the charity if you achieve your goal, in this case to walk a certain number of miles.",
+            "q": 11,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T04:15:30.521Z"
+      },
       "options": [
         {
           "id": "A",
@@ -454,10 +468,38 @@
     },
     {
       "id": 12,
+      "stemSelection": {
+        "srtSha": "030ee8b0aad75ed83e517fb33624d230f7cf73be",
+        "cues": [
+          {
+            "id": "6",
+            "start": 81.17,
+            "end": 93.799,
+            "text": "We require you to raise sponsorship money of at least $3,200, paying $250 of it up front as a deposit and the rest in stages throughout the year.",
+            "q": 12,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T04:15:51.849Z"
+      },
       "options": []
     },
     {
       "id": 13,
+      "stemSelection": {
+        "srtSha": "030ee8b0aad75ed83e517fb33624d230f7cf73be",
+        "cues": [
+          {
+            "id": "10",
+            "start": 118.03999999999999,
+            "end": 125.42,
+            "text": "[Q13答案句] Each of the walkers' sponsorship money will go to help an individual special needs pupil in one of the mountain schools.",
+            "q": 13,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T04:17:20.481Z"
+      },
       "options": [
         {
           "id": "A",
@@ -514,6 +556,20 @@
     },
     {
       "id": 14,
+      "stemSelection": {
+        "srtSha": "030ee8b0aad75ed83e517fb33624d230f7cf73be",
+        "cues": [
+          {
+            "id": "14",
+            "start": 155.84,
+            "end": 168.02,
+            "text": "Now, the Semira Mountains are among the highest in the world but you mustn't be too daunted, we will mainly be trekking in the foothills only, although there will be spectacular views even in the foothills.",
+            "q": 14,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T04:17:56.929Z"
+      },
       "options": [
         {
           "id": "A",
@@ -536,6 +592,20 @@
     },
     {
       "id": 15,
+      "stemSelection": {
+        "srtSha": "030ee8b0aad75ed83e517fb33624d230f7cf73be",
+        "cues": [
+          {
+            "id": "18",
+            "start": 185,
+            "end": 188.199,
+            "text": "Your bedding and so forth will be carried by them.",
+            "q": 15,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T04:19:26.798Z"
+      },
       "options": [
         {
           "id": "B",
@@ -558,6 +628,20 @@
     },
     {
       "id": 16,
+      "stemSelection": {
+        "srtSha": "030ee8b0aad75ed83e517fb33624d230f7cf73be",
+        "cues": [
+          {
+            "id": "23",
+            "start": 207.59,
+            "end": 216.789,
+            "text": "[Q16答案句] The area has been famous for centuries for making beautiful carpets, although recently there has been a trend to move into weaving blankets and wood carving.",
+            "q": 16,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T04:19:32.987Z"
+      },
       "options": [
         {
           "id": "B",
