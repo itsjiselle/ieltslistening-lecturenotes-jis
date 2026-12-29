@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "index": "7-4-2",
+  "audioData": {
+    "parserVersion": 2,
+    "index": "7-4-2",
+    "repo": "itsjiselle/ielts-listening-questions-pdf",
+    "ref": "280c0498668555ff1876b566fbbc67d70b714647",
+    "audioPath": "7-4-2.mp3",
+    "audioSha": "2ee1b5d1d8d54012bc422fe63a4e1d5bc5c14137",
+    "srtPath": "7-4-2 英文.srt",
+    "srtSha": "7c227c10af393e4a0194891f662ef4b34ea7043a",
+    "cues": [
+      {
+        "id": "0",
+        "start": 0.161,
+        "end": 5.326,
+        "text": "(Q11（单选）) Welcome to all of you.., can everybody see and hear me?... Good...",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "1",
+        "start": 5.326,
+        "end": 10.032,
+        "text": "I'm Sally, your guide for this tour of the Bicentennial Park...",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "2",
+        "start": 10.032,
+        "end": 14.628,
+        "text": "[Q11答案句] I hope that you're all wearing your most comfortable shoes and that you can keep up the pace.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "3",
+        "start": 14.628,
+        "end": 19.431,
+        "text": "(Q12) So let's get under way on our tour around this wonderful park.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "4",
+        "start": 19.431,
+        "end": 23.545,
+        "text": "I'll start today with some general background information.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "5",
+        "start": 23.545,
+        "end": 28.283,
+        "text": "There used to be a lot of factories in this area until the 1960s.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "6",
+        "start": 28.283,
+        "end": 40.408,
+        "text": "[Q12答案句 B] Creating the park required the demolition of lots of derelict buildings on the site, so most of the exciting park space all around you was originally warehouses and storehouses.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "7",
+        "start": 40.408,
+        "end": 52.112,
+        "text": "(Q13) The idea of building a public park here was first discussed when a property developer proposed a high-rise housing development, but the local community wasn't happy.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "8",
+        "start": 52.112,
+        "end": 57,
+        "text": "[Q13答案句A] If the land was to be cleaned up, they wanted to use the site for recreation.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "9",
+        "start": 57,
+        "end": 66.141,
+        "text": "[Q13干扰项 B C， 并列] Residents wanted open space for outdoor activities, rather than housing or even an indoor sports complex.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "10",
+        "start": 66.141,
+        "end": 69.334,
+        "text": "(Q14) Now to the Bicentennial Park itself.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "11",
+        "start": 69.334,
+        "end": 75.96000000000001,
+        "text": "[Q14干扰项A] It has two areas, a nature reserve and a formal park with man-made features and gardens.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "12",
+        "start": 75.96000000000001,
+        "end": 83.576,
+        "text": "[Q14答案句B] The tall blue-and-white building in front of us is called The Tower and is the centre point for the formal gardens.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "13",
+        "start": 83.576,
+        "end": 91.98,
+        "text": "It stands twelve metres high, so follow me up the stairs to where we can take advantage of the fantastic views.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "14",
+        "start": 91.98,
+        "end": 100.894,
+        "text": "(Q15（Map）) Well, here we are at the top of The Tower, and we're going to look at the view from each direction.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "15",
+        "start": 100.894,
+        "end": 106.444,
+        "text": "Out to the east, the large buildings about a kilometre away are on the Olympic site.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "16",
+        "start": 106.444,
+        "end": 116.769,
+        "text": "There's an indoor arena for gymnastics, a stadium for track and field and a swimming pool for races and synchronised swimming and also diving.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "17",
+        "start": 116.769,
+        "end": 121.957,
+        "text": "If you look carefully down there, you can see the train lines.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "18",
+        "start": 121.957,
+        "end": 126.30199999999999,
+        "text": "The Olympic site has its own station to encourage the use of public transport.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "19",
+        "start": 126.30199999999999,
+        "end": 131.033,
+        "text": "[Q15答案句] There is also a car park, but it only holds a limited number of cars.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "20",
+        "start": 131.033,
+        "end": 135.127,
+        "text": "(Q16) The formal park has some specially-created water features.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "21",
+        "start": 135.127,
+        "end": 140.64600000000002,
+        "text": "If you look out here to the south, you can see a circular ornamental pond.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "22",
+        "start": 140.64600000000002,
+        "end": 147.808,
+        "text": "[Q16答案句] And around to the west, you can relax and sit on a bench to smell the flowers in the rose garden,",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "23",
+        "start": 147.808,
+        "end": 159.79399999999998,
+        "text": "(Q17) and finally up to the north, if you look in front of you now, there's a lake with a small island in the centre, you can hire rowing boats at the boat shed, which you can't see from here,",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "24",
+        "start": 159.79399999999998,
+        "end": 165.402,
+        "text": "[Q17答案句] but if you look through the trees, you can see the café, which has lovely views across the water.",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "25",
+        "start": 165.402,
+        "end": 168.555,
+        "text": "OK, let's climb down now.",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "26",
+        "start": 168.555,
+        "end": 175.74,
+        "text": "(Q18（表格填空）) We will go now and have a look at the nature reserve section, of the park, which has opened up natural wetland to the public.",
+        "q": 18,
+        "invalidTime": false
+      },
+      {
+        "id": "27",
+        "start": 175.74,
+        "end": 182.269,
+        "text": "The Mangroves have been made more accessible to visitors by the boardwalk built during the park's upgrade.",
+        "q": 18,
+        "invalidTime": false
+      },
+      {
+        "id": "28",
+        "start": 182.269,
+        "end": 192.084,
+        "text": "[Q18答案句] You'd think that people would come here to look at the unusual plant life of the area, but in fact it's more often used for cycling and is very popular with the local clubs.",
+        "q": 18,
+        "invalidTime": false
+      },
+      {
+        "id": "29",
+        "start": 192.084,
+        "end": 200.875,
+        "text": "(Q19) This is the far end of the park and over there you can see the Frog Pond, a natural feature here long before the park was designed.",
+        "q": 19,
+        "invalidTime": false
+      },
+      {
+        "id": "30",
+        "start": 200.875,
+        "end": 206.348,
+        "text": "Just next to it we have our outdoor classroom, a favourite spot for school parties.",
+        "q": 19,
+        "invalidTime": false
+      },
+      {
+        "id": "31",
+        "start": 206.348,
+        "end": 211.617,
+        "text": "[Q19答案句] The area is now most often used by primary schools for biology lessons.",
+        "q": 19,
+        "invalidTime": false
+      },
+      {
+        "id": "32",
+        "start": 211.617,
+        "end": 215.817,
+        "text": "(Q20) And finally let's pass by the Waterbird Refuge.",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "33",
+        "start": 215.817,
+        "end": 226.43099999999998,
+        "text": "[Q20答案句] This area is in a sheltered part of the estuary, that's why the park's viewing shelter is a favourite spot for bird watchers who can use it to spy through binoculars.",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "34",
+        "start": 226.43099999999998,
+        "end": 233.48,
+        "text": "You can watch a variety of water birds, but most visitors expect to see black swans when they come to the shelter.",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "35",
+        "start": 233.48,
+        "end": 236.514,
+        "text": "You might spot one yourself right now!",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "36",
+        "start": 236.514,
+        "end": 239.014,
+        "text": "Well, here we are back at our starting point, the Visitor Centre.",
+        "q": 20,
+        "invalidTime": false
+      }
+    ],
+    "matches": {
+      "11": {
+        "all": [
+          "[Q11答案句] I hope that you're all wearing your most comfortable shoes and that you can keep up the pace."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "12": {
+        "all": [
+          "[Q12答案句 B] Creating the park required the demolition of lots of derelict buildings on the site, so most of the exciting park space all around you was originally warehouses and storehouses."
+        ],
+        "options": {
+          "A": [],
+          "B": [
+            "[Q12答案句 B] Creating the park required the demolition of lots of derelict buildings on the site, so most of the exciting park space all around you was originally warehouses and storehouses."
+          ],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [
+            "correct"
+          ],
+          "C": []
+        },
+        "ambiguous": false
+      },
+      "13": {
+        "all": [
+          "[Q13答案句A] If the land was to be cleaned up, they wanted to use the site for recreation.",
+          "[Q13干扰项 B C， 并列] Residents wanted open space for outdoor activities, rather than housing or even an indoor sports complex."
+        ],
+        "options": {
+          "A": [
+            "[Q13答案句A] If the land was to be cleaned up, they wanted to use the site for recreation."
+          ],
+          "B": [
+            "[Q13干扰项 B C， 并列] Residents wanted open space for outdoor activities, rather than housing or even an indoor sports complex."
+          ],
+          "C": []
+        },
+        "roles": {
+          "A": [
+            "correct"
+          ],
+          "B": [
+            "wrong"
+          ],
+          "C": []
+        },
+        "ambiguous": false
+      },
+      "14": {
+        "all": [
+          "[Q14干扰项A] It has two areas, a nature reserve and a formal park with man-made features and gardens.",
+          "[Q14答案句B] The tall blue-and-white building in front of us is called The Tower and is the centre point for the formal gardens."
+        ],
+        "options": {
+          "A": [
+            "[Q14干扰项A] It has two areas, a nature reserve and a formal park with man-made features and gardens."
+          ],
+          "B": [
+            "[Q14答案句B] The tall blue-and-white building in front of us is called The Tower and is the centre point for the formal gardens."
+          ],
+          "C": []
+        },
+        "roles": {
+          "A": [
+            "wrong"
+          ],
+          "B": [
+            "correct"
+          ],
+          "C": []
+        },
+        "ambiguous": false
+      },
+      "15": {
+        "all": [
+          "[Q15答案句] There is also a car park, but it only holds a limited number of cars."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "16": {
+        "all": [
+          "[Q16答案句] And around to the west, you can relax and sit on a bench to smell the flowers in the rose garden,"
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "17": {
+        "all": [
+          "[Q17答案句] but if you look through the trees, you can see the café, which has lovely views across the water."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "18": {
+        "all": [
+          "[Q18答案句] You'd think that people would come here to look at the unusual plant life of the area, but in fact it's more often used for cycling and is very popular with the local clubs."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "19": {
+        "all": [
+          "[Q19答案句] The area is now most often used by primary schools for biology lessons."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "20": {
+        "all": [
+          "[Q20答案句] This area is in a sheltered part of the estuary, that's why the park's viewing shelter is a favourite spot for bird watchers who can use it to spy through binoculars."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": 11,
+      "options": [
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "7c227c10af393e4a0194891f662ef4b34ea7043a",
+            "cues": [
+              {
+                "id": "2",
+                "start": 10.032,
+                "end": 14.628,
+                "text": "[Q11答案句] I hope that you're all wearing your most comfortable shoes and that you can keep up the pace.",
+                "q": 11,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T04:50:48.266Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "stemSelection": {
+        "srtSha": "7c227c10af393e4a0194891f662ef4b34ea7043a",
+        "cues": [
+          {
+            "id": "5",
+            "start": 23.545,
+            "end": 28.283,
+            "text": "There used to be a lot of factories in this area until the 1960s.",
+            "q": 12,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T04:55:08.730Z"
+      },
+      "options": []
+    },
+    {
+      "id": 13,
+      "stemSelection": {
+        "srtSha": "7c227c10af393e4a0194891f662ef4b34ea7043a",
+        "cues": [
+          {
+            "id": "7",
+            "start": 40.408,
+            "end": 52.112,
+            "text": "(Q13) The idea of building a public park here was first discussed when a property developer proposed a high-rise housing development, but the local community wasn't happy.",
+            "q": 13,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T04:55:29.366Z"
+      },
+      "options": [
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "7c227c10af393e4a0194891f662ef4b34ea7043a",
+            "cues": [
+              {
+                "id": "9",
+                "start": 57,
+                "end": 66.141,
+                "text": "[Q13干扰项 B C， 并列] Residents wanted open space for outdoor activities, rather than housing or even an indoor sports complex.",
+                "q": 13,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T04:56:53.737Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "stemSelection": {
+        "srtSha": "7c227c10af393e4a0194891f662ef4b34ea7043a",
+        "cues": [
+          {
+            "id": "12",
+            "start": 75.96000000000001,
+            "end": 83.576,
+            "text": "[Q14答案句B] The tall blue-and-white building in front of us is called The Tower and is the centre point for the formal gardens.",
+            "q": 14,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T04:58:40.963Z"
+      },
+      "options": [
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "7c227c10af393e4a0194891f662ef4b34ea7043a",
+            "cues": [
+              {
+                "id": "10",
+                "start": 66.141,
+                "end": 69.334,
+                "text": "(Q14) Now to the Bicentennial Park itself.",
+                "q": 14,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T04:47:41.893Z"
+          }
+        }
+      ]
+    }
+  ]
+}
