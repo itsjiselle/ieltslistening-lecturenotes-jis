@@ -1,0 +1,561 @@
+{
+  "version": 1,
+  "index": "8-4-2",
+  "audioData": {
+    "parserVersion": 2,
+    "index": "8-4-2",
+    "repo": "itsjiselle/ielts-listening-questions-pdf",
+    "ref": "f15a0335da32fc2ff079a3f3380182eb8b064f74",
+    "audioPath": "8-4-2.mp3",
+    "audioSha": "b456d882bc97c16925c3aa4c969a5672a6ced375",
+    "srtPath": "8-4-2 英文.srt",
+    "srtSha": "e21a89e3feb26fe61df4e655206e6b68f4734937",
+    "cues": [
+      {
+        "id": "0",
+        "start": 0.108,
+        "end": 3.588,
+        "text": "(Q11（单选）) Good morning and welcome again to Your City Today.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "1",
+        "start": 3.588,
+        "end": 8.71,
+        "text": "With me today is Graham Campbell, a councillor from the city council.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "2",
+        "start": 8.71,
+        "end": 14.063,
+        "text": "He will be telling us about the plan to improve the fast-growing suburb of Red Hill.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "3",
+        "start": 14.063,
+        "end": 16.198,
+        "text": "Good morning Graham and welcome to the show.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "4",
+        "start": 16.198,
+        "end": 17.163,
+        "text": "Good morning, Carol.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "5",
+        "start": 17.163,
+        "end": 23.407,
+        "text": "Now, Graham, I understand that there has been a lot of community consultation for the new plan?",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "6",
+        "start": 23.407,
+        "end": 27.824,
+        "text": "Yes, we've tried to address some of the concerns that local groups told us about.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "7",
+        "start": 27.824,
+        "end": 35.914,
+        "text": "People we've heard from are mainly worried about traffic in the area, and, in particular, the increasing speed of cars near schools.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "8",
+        "start": 35.914,
+        "end": 41.841,
+        "text": "[Q11答案句] They feel that it is only a matter of time before there is an accident as a lot of the children walk to the school.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "9",
+        "start": 41.841,
+        "end": 48.996,
+        "text": "(Q12) So we're trying to do something about that. Another area of concern is the overhead power lines.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "10",
+        "start": 48.996,
+        "end": 54.871,
+        "text": "These are very old and a lot of people we spoke to asked if something could be done about them.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "11",
+        "start": 54.871,
+        "end": 63.691,
+        "text": "[Q12答案句] Well, I'm happy to report that the power company have agreed to move the power lines underground at a cost of $800,000.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "12",
+        "start": 63.691,
+        "end": 68.057,
+        "text": "I think that will really improve the look of the area, as well as being safer.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "13",
+        "start": 68.057,
+        "end": 74.53999999999999,
+        "text": "(Q13) That's good to know, but will that mean an increase in rates for the local businesses in that area?",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "14",
+        "start": 74.53999999999999,
+        "end": 81.05799999999999,
+        "text": "[Q13答案句] Well, the power company have agreed to bear the cost of this themselves after a lot of discussion with the council.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "15",
+        "start": 81.05799999999999,
+        "end": 89.483,
+        "text": "[Q13干扰项⭕️] This is wonderful news as the council now has some extra funds for us to put into other things like tree planting and art work.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "16",
+        "start": 89.483,
+        "end": 94.76599999999999,
+        "text": "(Q14（地图）) Now, we've also put together a map which we've sent out to all the residents in the area.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "17",
+        "start": 94.76599999999999,
+        "end": 97.92699999999999,
+        "text": "And on the map we've marked the proposed changes.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "18",
+        "start": 97.92699999999999,
+        "end": 105.259,
+        "text": "[Q14答案句] Firstly, we'll plant mature pine trees to provide shelter and shade just to the right of the supermarket in Days Road.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "19",
+        "start": 105.259,
+        "end": 112.388,
+        "text": "(Q15) [Q15答案句] In order to address the traffic problems, the pavements on the corner of Carberry and Thomas Street will be widened.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "20",
+        "start": 112.388,
+        "end": 116.822,
+        "text": "This will help to reduce the speed of vehicles entering Thomas Street.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "21",
+        "start": 116.822,
+        "end": 121.677,
+        "text": "(Q16) We think it's very important to separate the local residential streets from the main road.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "22",
+        "start": 121.677,
+        "end": 127.171,
+        "text": "[Q16答案句] So the roadway at the entry of Thomas Street from Days Road will be painted red.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "23",
+        "start": 127.171,
+        "end": 132.193,
+        "text": "This should mark it more clearly and act as a signal for traffic to slow down.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "24",
+        "start": 132.193,
+        "end": 137.97899999999998,
+        "text": "(Q17) One way of making sure that the pedestrians are safe is to increase signage at the intersections.",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "25",
+        "start": 137.97899999999998,
+        "end": 146.07999999999998,
+        "text": "[Q17答案句] A 'keep clear' sign will be erected at the junction of Evelyn Street and Hill Street, to enable traffic to exit at all times.&nbsp;",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "26",
+        "start": 146.07999999999998,
+        "end": 155.41899999999998,
+        "text": "(Q18) [Q18答案句] Something we're planning to do to help control the flow of traffic in the area is to install traffic lights half way down Hill Street where it crosses Days Road.",
+        "q": 18,
+        "invalidTime": false
+      },
+      {
+        "id": "27",
+        "start": 155.41899999999998,
+        "end": 162.102,
+        "text": "(Q19) Now, we haven't only thought about the cars and traffic, of course, there's also something for the children.",
+        "q": 19,
+        "invalidTime": false
+      },
+      {
+        "id": "28",
+        "start": 162.102,
+        "end": 176.502,
+        "text": "[Q19答案句] We're going to get school children in the area to research a local story, the life of a local sports hero perhaps, and an artist will incorporate that story into paintings on the wall of a building on the other side of Hill Street from the supermarket.",
+        "q": 19,
+        "invalidTime": false
+      },
+      {
+        "id": "29",
+        "start": 176.502,
+        "end": 185.227,
+        "text": "(Q20) [Q20答案句] And finally, we've agreed to build a new children's playground which will be at the other end of Hill Street close to the intersection with Carberry Street.",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "30",
+        "start": 185.227,
+        "end": 189.292,
+        "text": "Wonderful, now, what's the next stage?",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "31",
+        "start": 189.292,
+        "end": 191.792,
+        "text": "Well, the final plan...",
+        "q": 20,
+        "invalidTime": false
+      }
+    ],
+    "matches": {
+      "11": {
+        "all": [
+          "[Q11答案句] They feel that it is only a matter of time before there is an accident as a lot of the children walk to the school."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "12": {
+        "all": [
+          "[Q12答案句] Well, I'm happy to report that the power company have agreed to move the power lines underground at a cost of $800,000."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "13": {
+        "all": [
+          "[Q13答案句] Well, the power company have agreed to bear the cost of this themselves after a lot of discussion with the council.",
+          "[Q13干扰项⭕️] This is wonderful news as the council now has some extra funds for us to put into other things like tree planting and art work."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "14": {
+        "all": [
+          "[Q14答案句] Firstly, we'll plant mature pine trees to provide shelter and shade just to the right of the supermarket in Days Road."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "15": {
+        "all": [
+          "(Q15) [Q15答案句] In order to address the traffic problems, the pavements on the corner of Carberry and Thomas Street will be widened."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "16": {
+        "all": [
+          "[Q16答案句] So the roadway at the entry of Thomas Street from Days Road will be painted red."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "17": {
+        "all": [
+          "[Q17答案句] A 'keep clear' sign will be erected at the junction of Evelyn Street and Hill Street, to enable traffic to exit at all times.&nbsp;"
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "18": {
+        "all": [
+          "(Q18) [Q18答案句] Something we're planning to do to help control the flow of traffic in the area is to install traffic lights half way down Hill Street where it crosses Days Road."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "19": {
+        "all": [
+          "[Q19答案句] We're going to get school children in the area to research a local story, the life of a local sports hero perhaps, and an artist will incorporate that story into paintings on the wall of a building on the other side of Hill Street from the supermarket."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "20": {
+        "all": [
+          "(Q20) [Q20答案句] And finally, we've agreed to build a new children's playground which will be at the other end of Hill Street close to the intersection with Carberry Street."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": 11,
+      "stemSelection": {
+        "srtSha": "e21a89e3feb26fe61df4e655206e6b68f4734937",
+        "cues": [
+          {
+            "id": "5",
+            "start": 17.163,
+            "end": 23.407,
+            "text": "Now, Graham, I understand that there has been a lot of community consultation for the new plan?",
+            "q": 11,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T08:44:26.268Z"
+      },
+      "options": [
+        {
+          "id": "B",
+          "selection": {
+            "srtSha": "e21a89e3feb26fe61df4e655206e6b68f4734937",
+            "cues": [
+              {
+                "id": "7",
+                "start": 27.824,
+                "end": 35.914,
+                "text": "People we've heard from are mainly worried about traffic in the area, and, in particular, the increasing speed of cars near schools.",
+                "q": 11,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T08:45:15.982Z"
+          }
+        },
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "e21a89e3feb26fe61df4e655206e6b68f4734937",
+            "cues": [
+              {
+                "id": "7",
+                "start": 27.824,
+                "end": 35.914,
+                "text": "People we've heard from are mainly worried about traffic in the area, and, in particular, the increasing speed of cars near schools.",
+                "q": 11,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T08:45:27.440Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "stemSelection": {
+        "srtSha": "e21a89e3feb26fe61df4e655206e6b68f4734937",
+        "cues": [
+          {
+            "id": "9",
+            "start": 41.841,
+            "end": 48.996,
+            "text": "(Q12) So we're trying to do something about that. Another area of concern is the overhead power lines.",
+            "q": 12,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T09:06:07.354Z"
+      },
+      "options": []
+    },
+    {
+      "id": 13,
+      "stemSelection": {
+        "srtSha": "e21a89e3feb26fe61df4e655206e6b68f4734937",
+        "cues": [
+          {
+            "id": "13",
+            "start": 68.057,
+            "end": 74.53999999999999,
+            "text": "(Q13) That's good to know, but will that mean an increase in rates for the local businesses in that area?",
+            "q": 13,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T09:09:10.217Z"
+      },
+      "options": [
+        {
+          "id": "A",
+          "selection": {
+            "srtSha": "e21a89e3feb26fe61df4e655206e6b68f4734937",
+            "cues": [
+              {
+                "id": "14",
+                "start": 74.53999999999999,
+                "end": 81.05799999999999,
+                "text": "[Q13答案句] Well, the power company have agreed to bear the cost of this themselves after a lot of discussion with the council.",
+                "q": 13,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T09:25:05.927Z"
+          }
+        },
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "e21a89e3feb26fe61df4e655206e6b68f4734937",
+            "cues": [
+              {
+                "id": "13",
+                "start": 68.057,
+                "end": 74.53999999999999,
+                "text": "(Q13) That's good to know, but will that mean an increase in rates for the local businesses in that area?",
+                "q": 13,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T09:25:49.652Z"
+          }
+        }
+      ]
+    }
+  ]
+}
