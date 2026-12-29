@@ -1,0 +1,720 @@
+{
+  "version": 1,
+  "index": "8-2-2",
+  "audioData": {
+    "parserVersion": 2,
+    "index": "8-2-2",
+    "repo": "itsjiselle/ielts-listening-questions-pdf",
+    "ref": "280c0498668555ff1876b566fbbc67d70b714647",
+    "audioPath": "8-2-2.mp3",
+    "audioSha": "7433ccef9d4d257f780ce8fb3535529bec94b71e",
+    "srtPath": "8-2-2 英文.srt",
+    "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+    "cues": [
+      {
+        "id": "0",
+        "start": 0.453,
+        "end": 3.405,
+        "text": "(Q11（单选）) Welcome to Green Vale Agricultural Park.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "1",
+        "start": 3.405,
+        "end": 8.568,
+        "text": "As you know, we have only been open a week so you are amongst our first visitors.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "2",
+        "start": 8.568,
+        "end": 15.41,
+        "text": "We have lots of fascinating indoor and outdoor exhibits on our huge complex, spreading hundreds of hectares.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "3",
+        "start": 15.41,
+        "end": 26.83,
+        "text": "[Q11答案句：B， as well as = and] Our remit is to give educational opportunities to the wider public as well as to offer research sites for a wide variety of agriculturists and other scientists.",
+        "q": 11,
+        "invalidTime": false
+      },
+      {
+        "id": "4",
+        "start": 26.83,
+        "end": 30.426,
+        "text": "(Q12（Map）) Let's start by seeing what there is to do.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "5",
+        "start": 30.426,
+        "end": 39.113,
+        "text": "As you can see here on our giant wall plan, we are now situated in the Reception block. oh.. here.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "6",
+        "start": 39.113,
+        "end": 44.067,
+        "text": "As you walk out of the main door into the park there is a path you can follow.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "7",
+        "start": 44.067,
+        "end": 54.645,
+        "text": "If you follow this route you will immediately come into the Rare Breeds section, where we keep a wide variety of animals which I shall be telling you a little more about later.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "8",
+        "start": 54.645,
+        "end": 66.851,
+        "text": "[Q12答案句] Next to this.., moving east.., is the large grazing area for the rare breeds.Then further east.., in the largest section of our Park is the Forest Area.",
+        "q": 12,
+        "invalidTime": false
+      },
+      {
+        "id": "9",
+        "start": 66.851,
+        "end": 73.587,
+        "text": "(Q13) South of the grazing area and in fact just next to the Reception block is our Experimental Crop Area.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "10",
+        "start": 73.587,
+        "end": 86.684,
+        "text": "[Q13答案句] In the middle of the Park... this circular area is our lake These two small rectangular shapes here.., are the Fish Farms where we rear fish for sale.",
+        "q": 13,
+        "invalidTime": false
+      },
+      {
+        "id": "11",
+        "start": 86.684,
+        "end": 93.213,
+        "text": "(Q14) To the east of those is the marsh area which attracts a great many migrant birds.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "12",
+        "start": 93.213,
+        "end": 101.231,
+        "text": "[Q14答案句] In the south-eastern corner, beyond the marsh, is our Market Garden area, growing vegetables and flowers.",
+        "q": 14,
+        "invalidTime": false
+      },
+      {
+        "id": "13",
+        "start": 101.231,
+        "end": 106.47800000000001,
+        "text": "(Q15) All these areas can be visited by the general public for almost all the year..,",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "14",
+        "start": 106.47800000000001,
+        "end": 113.128,
+        "text": "although... please take note of the large signs at the entrance to each area which tell..,",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "15",
+        "start": 113.128,
+        "end": 123.658,
+        "text": "[Q15答案句：C] which tell you when certain areas are being used for particular controlled experiments and are therefore temporarily out of bounds to the public.",
+        "q": 15,
+        "invalidTime": false
+      },
+      {
+        "id": "16",
+        "start": 123.658,
+        "end": 132.507,
+        "text": "(Q16) You can see for yourself what a huge area the park covers and a key question is always, how can we move around?",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "17",
+        "start": 132.507,
+        "end": 139.562,
+        "text": "[Q16干扰项： 排除B&C， ban] Well you have a choice of means.., all environmentally friendly.., cars are banned in the park.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "18",
+        "start": 139.562,
+        "end": 151.162,
+        "text": "[Q16答案句A： on foot = walk， tram原词] We have bicycles which you can hire behind the Reception block.., here.., the healthy ones of you can go on foot and finally there's our electric tram, powered from solar cells.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "19",
+        "start": 151.162,
+        "end": 154.742,
+        "text": "You find more information about this at the front entrance.",
+        "q": 16,
+        "invalidTime": false
+      },
+      {
+        "id": "20",
+        "start": 154.742,
+        "end": 158.367,
+        "text": "(Q17) A good place to start on your tour is the Rare Breeds section.",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "21",
+        "start": 158.367,
+        "end": 163.649,
+        "text": "[Q17答案句：C] We keep goats, sheep and hens and other kinds of poultry.",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "22",
+        "start": 163.649,
+        "end": 170.458,
+        "text": "[Q17干扰项A，排除horses，干扰项B：排除cows] We are also thinking of bringing in cows and horses but we do not, as yet, have facilities for these bigger animals.",
+        "q": 17,
+        "invalidTime": false
+      },
+      {
+        "id": "23",
+        "start": 170.458,
+        "end": 178.53199999999998,
+        "text": "(Q18) The animals are fed in public twice a day and a short lecture given on their feeding habits and nutritional needs.",
+        "q": 18,
+        "invalidTime": false
+      },
+      {
+        "id": "24",
+        "start": 178.53199999999998,
+        "end": 184.424,
+        "text": "These are very popular with the public but of course we mustn't lose sight of the main purpose of having this section,",
+        "q": 18,
+        "invalidTime": false
+      },
+      {
+        "id": "25",
+        "start": 184.424,
+        "end": 194.565,
+        "text": "[Q18答案句：B] not as such to preserve rare animals but to maintain the diversity of breeds to broaden the gene pool for agricultural development.",
+        "q": 18,
+        "invalidTime": false
+      },
+      {
+        "id": "26",
+        "start": 194.565,
+        "end": 200.188,
+        "text": "(Q19) Green Vale changes with the seasons with different events happening at different times of the year.&nbsp;",
+        "q": 19,
+        "invalidTime": false
+      },
+      {
+        "id": "27",
+        "start": 200.188,
+        "end": 212.46699999999998,
+        "text": "[Q19干扰项A、B： 原因1:并列出现（geese = wild birds）， 原因2: May 不等于 present time,时间不符] May will be perhaps our most spectacular month with the arrival of the Canada geese and when our fruit trees will be in full blossom, but there are interesting events on all year round..,",
+        "q": 19,
+        "invalidTime": false
+      },
+      {
+        "id": "28",
+        "start": 212.46699999999998,
+        "end": 219.346,
+        "text": "[Q19答案句：C] for example John Havers, our expert fly fisherman is currently giving displays on the lake.",
+        "q": 19,
+        "invalidTime": false
+      },
+      {
+        "id": "29",
+        "start": 219.346,
+        "end": 226.703,
+        "text": "(Q20) Each of the sections has its own seasonal calendar.., please consult the summary board at the main entrance.",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "30",
+        "start": 226.703,
+        "end": 232.024,
+        "text": "And the final section, as we return to the Reception blocks, is the orchard.",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "31",
+        "start": 232.024,
+        "end": 238.89,
+        "text": "[Q20答案句：A， wildlife = animals] Do take time to browse round our shop.., there is a wide selection of books on wildlife, some of them written by local authors,",
+        "q": 20,
+        "invalidTime": false
+      },
+      {
+        "id": "32",
+        "start": 238.89,
+        "end": 241.39,
+        "text": "[Q20干扰项C： history对，但是 不是关于park， 而是animals] and the history of farming, including organic farming, something which the park will be diversifying into in the coming months.",
+        "q": 20,
+        "invalidTime": false
+      }
+    ],
+    "matches": {
+      "11": {
+        "all": [
+          "[Q11答案句：B， as well as = and] Our remit is to give educational opportunities to the wider public as well as to offer research sites for a wide variety of agriculturists and other scientists."
+        ],
+        "options": {
+          "A": [],
+          "B": [
+            "[Q11答案句：B， as well as = and] Our remit is to give educational opportunities to the wider public as well as to offer research sites for a wide variety of agriculturists and other scientists."
+          ],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [
+            "correct"
+          ],
+          "C": []
+        },
+        "ambiguous": false
+      },
+      "12": {
+        "all": [
+          "[Q12答案句] Next to this.., moving east.., is the large grazing area for the rare breeds.Then further east.., in the largest section of our Park is the Forest Area."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "13": {
+        "all": [
+          "[Q13答案句] In the middle of the Park... this circular area is our lake These two small rectangular shapes here.., are the Fish Farms where we rear fish for sale."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "14": {
+        "all": [
+          "[Q14答案句] In the south-eastern corner, beyond the marsh, is our Market Garden area, growing vegetables and flowers."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "15": {
+        "all": [
+          "[Q15答案句：C] which tell you when certain areas are being used for particular controlled experiments and are therefore temporarily out of bounds to the public."
+        ],
+        "options": {
+          "A": [],
+          "B": [],
+          "C": [
+            "[Q15答案句：C] which tell you when certain areas are being used for particular controlled experiments and are therefore temporarily out of bounds to the public."
+          ]
+        },
+        "roles": {
+          "A": [],
+          "B": [],
+          "C": [
+            "correct"
+          ]
+        },
+        "ambiguous": false
+      },
+      "16": {
+        "all": [
+          "[Q16干扰项： 排除B&C， ban] Well you have a choice of means.., all environmentally friendly.., cars are banned in the park.",
+          "[Q16答案句A： on foot = walk， tram原词] We have bicycles which you can hire behind the Reception block.., here.., the healthy ones of you can go on foot and finally there's our electric tram, powered from solar cells."
+        ],
+        "options": {
+          "A": [
+            "[Q16答案句A： on foot = walk， tram原词] We have bicycles which you can hire behind the Reception block.., here.., the healthy ones of you can go on foot and finally there's our electric tram, powered from solar cells."
+          ],
+          "B": [],
+          "C": []
+        },
+        "roles": {
+          "A": [
+            "correct"
+          ],
+          "B": [],
+          "C": []
+        },
+        "ambiguous": true
+      },
+      "17": {
+        "all": [
+          "[Q17答案句：C] We keep goats, sheep and hens and other kinds of poultry.",
+          "[Q17干扰项A，排除horses，干扰项B：排除cows] We are also thinking of bringing in cows and horses but we do not, as yet, have facilities for these bigger animals."
+        ],
+        "options": {
+          "A": [
+            "[Q17干扰项A，排除horses，干扰项B：排除cows] We are also thinking of bringing in cows and horses but we do not, as yet, have facilities for these bigger animals."
+          ],
+          "B": [
+            "[Q17干扰项A，排除horses，干扰项B：排除cows] We are also thinking of bringing in cows and horses but we do not, as yet, have facilities for these bigger animals."
+          ],
+          "C": [
+            "[Q17答案句：C] We keep goats, sheep and hens and other kinds of poultry."
+          ]
+        },
+        "roles": {
+          "A": [
+            "wrong"
+          ],
+          "B": [
+            "wrong"
+          ],
+          "C": [
+            "correct"
+          ]
+        },
+        "ambiguous": false
+      },
+      "18": {
+        "all": [
+          "[Q18答案句：B] not as such to preserve rare animals but to maintain the diversity of breeds to broaden the gene pool for agricultural development."
+        ],
+        "options": {
+          "A": [],
+          "B": [
+            "[Q18答案句：B] not as such to preserve rare animals but to maintain the diversity of breeds to broaden the gene pool for agricultural development."
+          ],
+          "C": []
+        },
+        "roles": {
+          "A": [],
+          "B": [
+            "correct"
+          ],
+          "C": []
+        },
+        "ambiguous": false
+      },
+      "19": {
+        "all": [
+          "[Q19干扰项A、B： 原因1:并列出现（geese = wild birds）， 原因2: May 不等于 present time,时间不符] May will be perhaps our most spectacular month with the arrival of the Canada geese and when our fruit trees will be in full blossom, but there are interesting events on all year round..,",
+          "[Q19答案句：C] for example John Havers, our expert fly fisherman is currently giving displays on the lake."
+        ],
+        "options": {
+          "A": [
+            "[Q19干扰项A、B： 原因1:并列出现（geese = wild birds）， 原因2: May 不等于 present time,时间不符] May will be perhaps our most spectacular month with the arrival of the Canada geese and when our fruit trees will be in full blossom, but there are interesting events on all year round..,"
+          ],
+          "B": [
+            "[Q19干扰项A、B： 原因1:并列出现（geese = wild birds）， 原因2: May 不等于 present time,时间不符] May will be perhaps our most spectacular month with the arrival of the Canada geese and when our fruit trees will be in full blossom, but there are interesting events on all year round..,"
+          ],
+          "C": [
+            "[Q19答案句：C] for example John Havers, our expert fly fisherman is currently giving displays on the lake."
+          ]
+        },
+        "roles": {
+          "A": [
+            "wrong"
+          ],
+          "B": [
+            "wrong"
+          ],
+          "C": [
+            "correct"
+          ]
+        },
+        "ambiguous": false
+      },
+      "20": {
+        "all": [
+          "[Q20答案句：A， wildlife = animals] Do take time to browse round our shop.., there is a wide selection of books on wildlife, some of them written by local authors,",
+          "[Q20干扰项C： history对，但是 不是关于park， 而是animals] and the history of farming, including organic farming, something which the park will be diversifying into in the coming months."
+        ],
+        "options": {
+          "A": [
+            "[Q20答案句：A， wildlife = animals] Do take time to browse round our shop.., there is a wide selection of books on wildlife, some of them written by local authors,"
+          ],
+          "B": [],
+          "C": [
+            "[Q20干扰项C： history对，但是 不是关于park， 而是animals] and the history of farming, including organic farming, something which the park will be diversifying into in the coming months."
+          ]
+        },
+        "roles": {
+          "A": [
+            "correct"
+          ],
+          "B": [],
+          "C": [
+            "wrong"
+          ]
+        },
+        "ambiguous": false
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": 11,
+      "stemSelection": {
+        "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+        "cues": [
+          {
+            "id": "3",
+            "start": 15.41,
+            "end": 26.83,
+            "text": "[Q11答案句：B， as well as = and] Our remit is to give educational opportunities to the wider public as well as to offer research sites for a wide variety of agriculturists and other scientists.",
+            "q": 11,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T05:43:53.372Z"
+      },
+      "options": []
+    },
+    {
+      "id": 15,
+      "options": [
+        {
+          "id": "A",
+          "selection": {
+            "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+            "cues": [
+              {
+                "id": "13",
+                "start": 101.231,
+                "end": 106.47800000000001,
+                "text": "(Q15) All these areas can be visited by the general public for almost all the year..,",
+                "q": 15,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T05:49:37.601Z"
+          }
+        },
+        {
+          "id": "B",
+          "selection": {
+            "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+            "cues": [
+              {
+                "id": "13",
+                "start": 101.231,
+                "end": 106.47800000000001,
+                "text": "(Q15) All these areas can be visited by the general public for almost all the year..,",
+                "q": 15,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T05:50:13.988Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "stemSelection": {
+        "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+        "cues": [
+          {
+            "id": "16",
+            "start": 123.658,
+            "end": 132.507,
+            "text": "(Q16) You can see for yourself what a huge area the park covers and a key question is always, how can we move around?",
+            "q": 16,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T05:59:40.598Z"
+      },
+      "options": [
+        {
+          "id": "A",
+          "selection": {
+            "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+            "cues": [
+              {
+                "id": "18",
+                "start": 139.562,
+                "end": 151.162,
+                "text": "[Q16答案句A： on foot = walk， tram原词] We have bicycles which you can hire behind the Reception block.., here.., the healthy ones of you can go on foot and finally there's our electric tram, powered from solar cells.",
+                "q": 16,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T06:02:39.152Z"
+          }
+        },
+        {
+          "id": "B",
+          "selection": {
+            "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+            "cues": [
+              {
+                "id": "17",
+                "start": 132.507,
+                "end": 139.562,
+                "text": "[Q16干扰项： 排除B&C， ban] Well you have a choice of means.., all environmentally friendly.., cars are banned in the park.",
+                "q": 16,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T06:00:13.354Z"
+          }
+        },
+        {
+          "id": "C",
+          "selection": {
+            "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+            "cues": [
+              {
+                "id": "17",
+                "start": 132.507,
+                "end": 139.562,
+                "text": "[Q16干扰项： 排除B&C， ban] Well you have a choice of means.., all environmentally friendly.., cars are banned in the park.",
+                "q": 16,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T06:01:48.239Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "options": [
+        {
+          "id": "A",
+          "selection": {
+            "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+            "cues": [
+              {
+                "id": "22",
+                "start": 163.649,
+                "end": 170.458,
+                "text": "[Q17干扰项A，排除horses，干扰项B：排除cows] We are also thinking of bringing in cows and horses but we do not, as yet, have facilities for these bigger animals.",
+                "q": 17,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T06:13:44.311Z"
+          }
+        },
+        {
+          "id": "B",
+          "selection": {
+            "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+            "cues": [
+              {
+                "id": "22",
+                "start": 163.649,
+                "end": 170.458,
+                "text": "[Q17干扰项A，排除horses，干扰项B：排除cows] We are also thinking of bringing in cows and horses but we do not, as yet, have facilities for these bigger animals.",
+                "q": 17,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T06:13:46.328Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "options": []
+    },
+    {
+      "id": 19,
+      "stemSelection": {
+        "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+        "cues": [
+          {
+            "id": "27",
+            "start": 200.188,
+            "end": 212.46699999999998,
+            "text": "[Q19干扰项A、B： 原因1:并列出现（geese = wild birds）， 原因2: May 不等于 present time,时间不符] May will be perhaps our most spectacular month with the arrival of the Canada geese and when our fruit trees will be in full blossom, but there are interesting events on all year round..,",
+            "q": 19,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T07:42:57.767Z"
+      },
+      "options": []
+    },
+    {
+      "id": 20,
+      "stemSelection": {
+        "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+        "cues": [
+          {
+            "id": "31",
+            "start": 232.024,
+            "end": 238.89,
+            "text": "[Q20答案句：A， wildlife = animals] Do take time to browse round our shop.., there is a wide selection of books on wildlife, some of them written by local authors,",
+            "q": 20,
+            "invalidTime": false
+          }
+        ],
+        "updatedAt": "2026-12-29T07:42:45.452Z"
+      },
+      "options": [
+        {
+          "id": "B",
+          "selection": {
+            "srtSha": "af159a1a235caf0aa73924db7702c3364e6a7348",
+            "cues": [
+              {
+                "id": "31",
+                "start": 232.024,
+                "end": 238.89,
+                "text": "[Q20答案句：A， wildlife = animals] Do take time to browse round our shop.., there is a wide selection of books on wildlife, some of them written by local authors,",
+                "q": 20,
+                "invalidTime": false
+              }
+            ],
+            "updatedAt": "2026-12-29T07:34:59.818Z"
+          }
+        }
+      ]
+    }
+  ]
+}
